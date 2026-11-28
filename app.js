@@ -102,7 +102,8 @@
     const s = session(sid), d = dayCfg(s.day);
     const isFinal = /final/i.test(s.name);
     const isPrelim = !isFinal && s.rows.some(r => r.round === "Prelims");  // non-prelim/final meets keep morning/afternoon/evening
-    const title = isFinal ? `${d.label} finals${maybeOnly ? " — if he qualifies" : ""}` : isPrelim ? `${d.label} prelims` : `${d.label} · ${s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening"} session`;
+    const part = s.start < 720 ? "Morning" : s.start < 960 ? "Afternoon" : "Evening";
+    const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if he qualifies" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
     const wu = s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
     return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div></header>`;
   }
