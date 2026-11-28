@@ -37,6 +37,10 @@ Live at https://riptides-on-deck.github.io (GitHub Pages, public, no sign-in, `n
   "about 1 hour before" and a WARNING in the log.
 - `app.js` picks the current/next meet by date, lists past meets at the bottom, and re-polls
   `heats.json` every 2 minutes.
+- **Not every meet is prelims/finals.** Many are timed finals only. Anything finals-specific
+  (the Team "Finals watch" tab, cutoffs, "if he qualifies") must appear only when the meet has
+  `prelim_final` events. The coach calls morning sessions **"Prelims"**: a non-finals session
+  containing Prelims rows is titled "<Day> prelims", and other sessions say morning/afternoon/evening.
 - Swimmer identity key: `TEAM|last|first|age` (`swimmer_key()`); used to join psych, relays and heats.
 
 ## Pipeline (`.github/workflows/main.yml`)

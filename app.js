@@ -101,7 +101,8 @@
   function sessionHeader(sid, maybeOnly) {
     const s = session(sid), d = dayCfg(s.day);
     const isFinal = /final/i.test(s.name);
-    const title = isFinal ? `${d.label} finals${maybeOnly ? " — if he qualifies" : ""}` : `${d.label} · ${s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening"} session`;
+    const isPrelim = !isFinal && s.rows.some(r => r.round === "Prelims");  // non-prelim/final meets keep morning/afternoon/evening
+    const title = isFinal ? `${d.label} finals${maybeOnly ? " — if he qualifies" : ""}` : isPrelim ? `${d.label} prelims` : `${d.label} · ${s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening"} session`;
     const wu = s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
     return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div></header>`;
   }
@@ -188,7 +189,10 @@
     renderDayTabs(days, days, false);
     $("#next-up").innerHTML = "";
     const d = +state.day, di = items.filter(i => i.day === d);
-    const tabs = [["schedule", "Schedule"], ["finals", "Finals watch"], ["relays", "Relays"], ["checkin", "Check-in list"]];
+    // Finals watch only for meets that have prelims/finals; timed-finals meets don't get the tab
+    const hasFinals = Object.values(M.events).some(e => e.type === "prelim_final" && e.final);
+    const tabs = [["schedule", "Schedule"], ...(hasFinals ? [["finals", "Finals watch"]] : []), ["relays", "Relays"], ["checkin", "Check-in list"]];
+    if (!tabs.some(([k]) => k === state.teamTab)) state.teamTab = "schedule";
     let html = `<div class="sub-tabs">${tabs.map(([k, l]) => `<button data-tt="${k}" class="${state.teamTab === k ? "on" : ""}">${l}</button>`).join("")}</div>`;
 
     if (state.teamTab === "schedule") {
