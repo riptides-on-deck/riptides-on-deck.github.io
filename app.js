@@ -25,6 +25,7 @@
   const session = id => M.sessions.find(s => s.id === id);
   const ev = n => M.events[String(n)];
   const needsCheckin = e => !M.checkin_events_match || new RegExp(M.checkin_events_match, "i").test(e.name);
+  const RELAY_NOTE = "Relay lineup is from psych sheet; relay entries may change";
   const checkinFor = it => (it.kind === "swim" && needsCheckin(it.e)) ? (M.meet.checkin[String(it.row.day)] || "") : "";
 
   // ---------- heat-sheet lookups (real data only) ----------
@@ -113,7 +114,7 @@
       const legs = it.rel.legs.map(l => esc(l.name)).join(", ");
       return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
         <div class="d">${esc(M.meet.team)} “${esc(it.rel.relay)}” relay · seed <b>${esc(it.rel.seed)}</b> (${ord(it.rel.rank)} of ${it.rel.of})</div>
-        <div class="d">${legs}</div><div class="tags">${spotTags(it)}</div></div></div>`;
+        <div class="d">${legs}</div><div class="relay-note">${RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div></div></div>`;
     }
     if (it.kind === "final") {
       const fi = it, c = fi.cut;
@@ -213,7 +214,7 @@
             return `<div class="team-ev"><div class="h"><b>Ev ${num} · ${esc(shortEv(e.name))}</b><span>~${fmt(row.start)} est.</span></div><ul>${
               list.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
                 const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
-                if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}</span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
+                if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
                 if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
                 return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
               }).join("")}</ul></div>`;
