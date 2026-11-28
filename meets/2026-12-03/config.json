@@ -1,0 +1,122 @@
+{
+  "_generated": "Written automatically from the invite and timeline. Don't edit; re-upload PDFs instead.",
+  "slug": "2026-12-03",
+  "title": "Swim & Tri Speedo Winter Champs",
+  "dates": "Dec 3–6, 2026",
+  "start": "2026-12-03",
+  "end": "2026-12-06",
+  "course": "SCY",
+  "venue": "Christiansburg Aquatic Center",
+  "address": "595 N. Franklin St. Christiansburg, VA 24073",
+  "team": "VABR",
+  "team_name": "VABR Riptides",
+  "days": {
+    "1": {
+      "date": "2026-12-03",
+      "label": "Thursday",
+      "short": "Thu"
+    },
+    "2": {
+      "date": "2026-12-04",
+      "label": "Friday",
+      "short": "Fri"
+    },
+    "3": {
+      "date": "2026-12-05",
+      "label": "Saturday",
+      "short": "Sat"
+    },
+    "4": {
+      "date": "2026-12-06",
+      "label": "Sunday",
+      "short": "Sun"
+    }
+  },
+  "sessions": {
+    "1": {
+      "warmup": "4:45 PM",
+      "warmup_end": "5:35 PM",
+      "start_override": "5:45 PM",
+      "note": "Distance session: bring your own timer and lap counter."
+    },
+    "2": {
+      "warmup": "4:45 PM",
+      "warmup_end": "5:35 PM",
+      "start_override": "5:45 PM"
+    },
+    "3": {
+      "warmup": "7:30 AM"
+    },
+    "4": {
+      "warmup": "7:30 AM"
+    },
+    "5": {
+      "warmup": "12:30 PM",
+      "warmup_note": "no earlier than"
+    },
+    "6": {
+      "warmup": "4:30 PM",
+      "warmup_note": "not before"
+    },
+    "7": {
+      "warmup": "4:30 PM",
+      "warmup_note": "not before"
+    },
+    "8": {
+      "warmup": "8:30 AM"
+    },
+    "9": {
+      "warmup": "8:30 AM"
+    },
+    "10": {
+      "warmup": "12:45 PM",
+      "warmup_note": "no earlier than"
+    },
+    "11": {
+      "warmup": "4:30 PM",
+      "warmup_note": "not before"
+    },
+    "12": {
+      "warmup": "4:30 PM",
+      "warmup_note": "not before"
+    },
+    "13": {
+      "warmup": "7:30 AM"
+    },
+    "14": {
+      "warmup": "7:30 AM"
+    },
+    "15": {
+      "warmup": "12:00 PM",
+      "warmup_note": "no earlier than"
+    },
+    "16": {
+      "warmup": "3:30 PM",
+      "warmup_note": "not before"
+    },
+    "17": {
+      "warmup": "3:30 PM",
+      "warmup_note": "not before"
+    }
+  },
+  "checkin": {
+    "1": "Thursday events: check in by 5:00 PM Thursday",
+    "2": "Friday events: check in by 6:00 PM Thursday",
+    "3": "Saturday events: check in by 6:00 PM Friday",
+    "4": "Sunday events: check in by 6:00 PM Saturday"
+  },
+  "checkin_events_match": "\\b(400 (Yard )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?)$",
+  "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer). Coach confirms; swimmers not checked in are not seeded.",
+  "fast_to_slow_events": [
+    1,
+    2,
+    115,
+    116
+  ],
+  "notes": [
+    "Warm-up times are pool-open times from the meet invite. Club warm-up slots and lanes come from the host by email.",
+    "All times of day are estimates from the host's timeline. Heats and lanes appear only once the host posts heat sheets and the coach uploads them.",
+    "Parents and spectators sit in the stands. Only swimmers, coaches and officials on deck."
+  ],
+  "has_invite": true
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VABR Riptides On Deck</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap head">
+    <img class="logo" src="logo-192.png" alt="VABR Riptides logo" width="64" height="64">
+    <div>
+      <div class="brand">VABR Riptides <span>On Deck</span></div>
+      <h1 id="meet-title">Loading…</h1>
+      <div id="meet-sub" class="sub"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="mode" role="tablist">
+    <button data-mode="swimmer" class="on" role="tab">Swimmer</button>
+    <button data-mode="team" role="tab">Team</button>
+  </div>
+
+  <section id="swimmer-pick" class="pick">
+    <label for="swimmer">Select a swimmer</label>
+    <select id="swimmer"><option value="">— Choose a swimmer —</option></select>
+  </section>
+
+  <div id="status" class="status"></div>
+  <div id="next-up"></div>
+  <nav id="days" class="days"></nav>
+  <div id="view"></div>
+
+  <section class="notes">
+    <h3>Good to know</h3>
+    <ul id="notes"></ul>
+    <p class="fine" id="build-info"></p>
+    <div id="other-meets"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

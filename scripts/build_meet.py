@@ -1,0 +1,270 @@
+#!/usr/bin/env python3
+"""Build a team's meet data from the host's HY-TEK PDFs.
+
+Inputs  (meets/<slug>/):  config.json (hand-edited from the invite),
+                          source/timeline.pdf (Session Report), source/psych.pdf (Psych Sheet)
+Output: meets/<slug>/meet.json
+
+No heats or lanes are guessed here. Heats and lanes only come from real heat
+sheets (see update_heats.py). Event start times come from the host's timeline
+and are shown on the site as estimates.
+
+Usage: build_meet.py meets/2026-swim-tri-winter-champs
+"""
+import json, re, sys, datetime
+from pathlib import Path
+import pdfplumber
+
+TEAM = r"[A-Za-z0-9$&'. ]{1,30}?-[A-Z]{2}"
+TIME = r"NT|NS|\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2}"
+
+
+def mins(t):
+    """'05:30 PM' -> minutes after midnight."""
+    m = re.match(r"(\d{1,2}):(\d{2})\s*([AP]M)", t.strip(), re.I)
+    h, mi, ap = int(m.group(1)), int(m.group(2)), m.group(3).upper()
+    return (h % 12 + (12 if ap == "PM" else 0)) * 60 + mi
+
+
+def secs(t):
+    """Swim time -> seconds (None for NT)."""
+    if not t or not re.match(r"[\d:.]+$", t):
+        return None
+    p = t.split(":")
+    return float(p[0]) * 60 + float(p[1]) if len(p) == 2 else float(p[0])
+
+
+# ---------------------------------------------------------------- timeline
+RE_SESSION = re.compile(r"Session:\s*(\d+)\s+(.+?)\s*$")
+RE_DAY = re.compile(r"Day of Meet:\s*(\d+)\s+Starts at\s+(\d{1,2}:\d{2}\s*[AP]M)", re.I)
+RE_ROW = re.compile(r"^(Prelims|Finals-S|Finals-1|Finals|Semis)\s+(\d+)\s+(.+?)\s+(\d+)\s+(\d+)\s+u?\s*(\d{1,2}:\d{2}\s*[AP]M)")
+RE_BREAK = re.compile(r"Break:\s*(\d+)\s*Min", re.I)
+RE_FINISH = re.compile(r"Finish Time\s+(\d{1,2}:\d{2}\s*[AP]M)")
+
+
+def parse_timeline(path):
+    sessions, cur = [], None
+    with pdfplumber.open(path) as pdf:
+        lines = [l.strip() for p in pdf.pages for l in (p.extract_text() or "").splitlines()]
+    for l in lines:
+        if m := RE_SESSION.search(l):
+            name = m.group(2)
+            pool = "Deep End" if re.search(r"deep", name, re.I) else "Shallow End" if re.search(r"shallow", name, re.I) else ""
+            cur = {"id": int(m.group(1)), "name": name, "pool": pool, "rows": [], "pending_break": 0}
+            sessions.append(cur)
+        elif cur and (m := RE_DAY.search(l)):
+            cur["day"], cur["start"] = int(m.group(1)), mins(m.group(2))
+        elif cur and (m := RE_ROW.match(l)):
+            cur["rows"].append({"round": m.group(1), "event": int(m.group(2)), "name": m.group(3).strip(),
+                                "entries": int(m.group(4)), "heats": int(m.group(5)), "start": mins(m.group(6)),
+                                "break_before": cur.pop("pending_break", 0)})
+            cur["pending_break"] = 0
+        elif cur and (m := RE_BREAK.search(l)):
+            cur["pending_break"] = int(m.group(1))
+        elif cur and (m := RE_FINISH.search(l)):
+            cur["finish"] = mins(m.group(1))
+    for s in sessions:
+        s.pop("pending_break", None)
+        rows = s["rows"]
+        for i, r in enumerate(rows):  # how long this event runs, for spreading heats later
+            end = rows[i + 1]["start"] - rows[i + 1]["break_before"] if i + 1 < len(rows) else s.get("finish", r["start"])
+            r["duration"] = max(end - r["start"], 0)
+    return sessions
+
+
+# ---------------------------------------------------------------- psych sheet
+RE_EV = re.compile(r"^(?:\S*#)?(\d+)\s+(?:\.\.\.\s*\()?((?:Girls|Boys|Mixed|Women|Men)\b.+?(?:Yard|Meter).+?)\)?$")
+RE_IND = re.compile(rf"^(\d+)\s+(.+?)\s+(\d{{1,2}})\s+({TEAM})\s+({TIME})$")
+RE_REL = re.compile(rf"^(\d+)\s+({TEAM})\s+([A-Z])\s+({TIME})$")
+RE_LEG = re.compile(r"([A-Z][A-Za-z'\-. ]*?, [A-Za-z'\-. ()]+?)\s*(\d{1,2})(?=\s|[A-Z]|$)")
+
+
+def parse_psych(path):
+    events, ev, last_relay = {}, None, None
+    with pdfplumber.open(path) as pdf:
+        meet_line = (pdf.pages[0].extract_text() or "").splitlines()[1]
+        for page in pdf.pages:
+            w = page.width
+            for i in range(3):
+                text = page.crop((i * w / 3, 0, (i + 1) * w / 3, page.height)).extract_text(x_tolerance=1.5) or ""
+                for l in text.splitlines():
+                    l = re.sub(r"\s+#\s*$", "", l.strip())  # '#' bleeding in from the next column's header
+                    if m := RE_EV.match(l):
+                        num = int(m.group(1))
+                        ev = events.setdefault(num, {"event": num, "name": m.group(2).strip(), "relay": "Relay" in l,
+                                                     "entries": []})
+                        last_relay = None
+                    elif ev is None:
+                        continue
+                    elif not ev["relay"] and (m := RE_IND.match(l)):
+                        ev["entries"].append({"rank": int(m.group(1)), "name": m.group(2), "age": int(m.group(3)),
+                                              "team": m.group(4), "seed": m.group(5)})
+                    elif ev["relay"] and (m := RE_REL.match(l)):
+                        last_relay = {"rank": int(m.group(1)), "team": m.group(2), "relay": m.group(3),
+                                      "seed": m.group(4), "legs": []}
+                        ev["entries"].append(last_relay)
+                    elif ev["relay"] and last_relay is not None and (legs := RE_LEG.findall(l)):
+                        last_relay["legs"] += [{"name": n.strip(), "age": int(a)} for n, a in legs]
+    meet = re.sub(r"\s*-\s*-\s*.*$", "", meet_line).strip()
+    return meet, events
+
+
+# ---------------------------------------------------------------- helpers
+def split_name(full):
+    """'Cooper, Nolan R' -> ('Cooper', 'Nolan')."""
+    last, _, rest = full.partition(",")
+    first = rest.strip()
+    first = re.sub(r"\s+[A-Z]$", "", first)  # drop middle initial
+    return last.strip(), first
+
+
+def swimmer_key(name, age, team):
+    last, first = split_name(name)
+    first = re.sub(r"\s*\(.*?\)", "", first).split(" ")[0]
+    return f"{team.split('-')[0]}|{last.lower()}|{first.lower()}|{age}"
+
+
+def finals_rule(ev_name, finalists):
+    """How many from this swimmer's age band make it back. 11-12 events are scored by single age."""
+    if re.search(r"\b11-12\b", ev_name):
+        return {"per_age": True, "count": finalists // 2}
+    return {"per_age": False, "count": finalists}
+
+
+# ---------------------------------------------------------------- build
+def build(meet_dir):
+    meet_dir = Path(meet_dir)
+    cfg = json.loads((meet_dir / "config.json").read_text())
+    team = cfg["team"]
+    sessions = parse_timeline(meet_dir / "source" / "timeline.pdf")
+    meet_name, psych = parse_psych(meet_dir / "source" / "psych.pdf")
+
+    # apply start-time overrides from the invite (shift the whole session)
+    for s in sessions:
+        sc = cfg["sessions"].get(str(s["id"]), {})
+        s["start_timeline"] = s["start"]
+        if sc.get("start_override"):
+            shift = mins(sc["start_override"]) - s["start"]
+            s["start"] += shift
+            for r in s["rows"]:
+                r["start"] += shift
+            if "finish" in s:
+                s["finish"] += shift
+        s.update({k: v for k, v in sc.items() if k != "start_override"})
+
+    # every appearance of every event across sessions
+    appear = {}
+    for s in sessions:
+        for r in s["rows"]:
+            appear.setdefault(r["event"], []).append({**r, "session": s["id"], "day": s["day"], "pool": s["pool"]})
+
+    events = {}
+    for num, apps in sorted(appear.items()):
+        rounds = {a["round"]: a for a in apps}
+        e = {"event": num, "name": apps[0]["name"], "relay": "Relay" in apps[0]["name"]}
+        if "Prelims" in rounds:
+            e["type"] = "prelim_final"
+            e["swim"] = rounds["Prelims"]
+            e["final"] = rounds.get("Finals")
+        elif "Finals-S" in rounds:
+            e["type"] = "timed_final_top_heat_at_night"
+            e["swim"] = rounds["Finals-S"]
+            e["final"] = rounds.get("Finals-1")
+        else:
+            e["type"] = "timed_final"
+            e["swim"] = apps[0]
+            e["final"] = None
+        e["fast_to_slow"] = num in cfg.get("fast_to_slow_events", [])
+        if num in psych:
+            e["field"] = len(psych[num]["entries"])
+        if e["final"]:
+            e["finals_rule"] = finals_rule(e["name"], e["final"]["entries"])
+        events[num] = e
+
+    # finals cutoffs from the psych sheet (seed of the last qualifier, by age band where it applies)
+    def cutoff(num, age=None, count=None):
+        ent = [x for x in psych[num]["entries"] if x["seed"] not in ("NT", "NS")]
+        rule = events[num].get("finals_rule")
+        if not rule:
+            return None
+        if rule["per_age"] and age is not None:
+            ent = [x for x in ent if x["age"] == age]
+        n = count or rule["count"]
+        return ent[n - 1]["seed"] if len(ent) >= n else None
+
+    def place_in_band(num, x):
+        rule = events[num].get("finals_rule")
+        pool = psych[num]["entries"]
+        if rule and rule["per_age"]:
+            pool = [y for y in pool if y.get("age") == x["age"]]
+        return pool.index(x) + 1, len(pool)
+
+    for num, e in events.items():
+        if e.get("finals_rule") and num in psych:
+            r = e["finals_rule"]
+            if r["per_age"]:
+                ages = sorted({x["age"] for x in psych[num]["entries"]})
+                e["cutoffs"] = {str(a): {"finals": cutoff(num, a), "a_final": None} for a in ages}
+            else:
+                e["cutoffs"] = {"all": {"finals": cutoff(num),
+                                        "a_final": cutoff(num, count=r["count"] // 2) if r["count"] >= 18 else None}}
+
+    # team swimmers
+    swimmers = {}
+    for num, pe in sorted(psych.items()):
+        if num not in events:
+            continue
+        for x in pe["entries"]:
+            if x["team"].split("-")[0] != team:
+                continue
+            if pe["relay"]:
+                continue
+            k = swimmer_key(x["name"], x["age"], x["team"])
+            last, first = split_name(x["name"])
+            sw = swimmers.setdefault(k, {"id": k, "name": f"{first} {last}", "sort": f"{last}, {first}",
+                                         "age": x["age"], "entries": [], "relays": []})
+            band_place, band_n = place_in_band(num, x)
+            sw["entries"].append({"event": num, "seed": x["seed"], "rank": x["rank"], "of": len(pe["entries"]),
+                                  "band_rank": band_place, "band_of": band_n})
+
+    relays = []
+    for num, pe in sorted(psych.items()):
+        if not pe["relay"] or num not in events:
+            continue
+        for x in pe["entries"]:
+            if x["team"].split("-")[0] != team:
+                continue
+            r = {"event": num, "relay": x["relay"], "seed": x["seed"], "rank": x["rank"], "of": len(pe["entries"]),
+                 "legs": [{"name": " ".join(reversed(split_name(l["name"]))), "age": l["age"],
+                           "id": swimmer_key(l["name"], l["age"], x["team"])} for l in x["legs"]]}
+            relays.append(r)
+            for leg in r["legs"]:
+                if leg["id"] in swimmers:
+                    swimmers[leg["id"]]["relays"].append({"event": num, "relay": x["relay"]})
+
+    out = {
+        "generated": datetime.datetime.now().isoformat(timespec="minutes"),
+        "meet": {k: cfg.get(k) for k in ("slug", "title", "dates", "start", "end", "course", "venue", "address", "team",
+                                         "team_name", "days", "checkin", "notes", "has_invite")},
+        "checkin_events_match": cfg.get("checkin_events_match"),
+        "checkin_note": cfg.get("checkin_note"),
+        "host_meet_name": meet_name,
+        "sessions": [{k: s.get(k) for k in ("id", "name", "pool", "day", "start", "start_timeline", "finish",
+                                             "warmup", "warmup_end", "warmup_note", "note", "rows")} for s in sessions],
+        "events": {str(k): v for k, v in events.items()},
+        "swimmers": sorted(swimmers.values(), key=lambda s: s["sort"]),
+        "relays": relays,
+    }
+    path = meet_dir / "meet.json"
+    if path.exists():  # keep the old timestamp when nothing else changed (avoids empty commits)
+        old = json.loads(path.read_text())
+        if {**old, "generated": None} == {**out, "generated": None}:
+            out["generated"] = old["generated"]
+    path.write_text(json.dumps(out, indent=1))
+    return out
+
+
+if __name__ == "__main__":
+    o = build(sys.argv[1])
+    print(f"{len(o['swimmers'])} {o['meet']['team']} swimmers, {sum(len(s['entries']) for s in o['swimmers'])} swims, "
+          f"{len(o['relays'])} relays, {len(o['events'])} events, {len(o['sessions'])} sessions")
