@@ -1,0 +1,55 @@
+name: VABR Riptides On Deck — update heat sheets and publish
+
+# Runs whenever anything is pushed to main (e.g. a PDF uploaded to incoming/ from the
+# GitHub website on your phone) and on demand from the Actions tab.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install parser dependency
+        run: pip install pdfplumber
+
+      - name: Sort uploads and rebuild meet data
+        run: python scripts/process.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "on-deck-bot"
+          git config user.email "on-deck-bot@users.noreply.github.com"
+          git add -A meets incoming
+          git diff --cached --quiet || git commit -m "Update meet data and heat sheets"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
