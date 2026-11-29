@@ -42,6 +42,10 @@ Live at https://riptides-on-deck.github.io (GitHub Pages, public, no sign-in, `n
   `prelim_final` events. The coach calls morning sessions **"Prelims"**: a non-finals session
   containing Prelims rows is titled "<Day> Morning/Afternoon Prelims" (before noon / before 4 PM),
   finals sessions "<Day> Finals", and anything else "<Day> Morning/Afternoon/Evening Session".
+- **Course (SCY/LCM) comes from the psych sheet's event names** ("Yard" → SCY, "Meter" → LCM;
+  `detect_course()`), never assumed. Cut tags use only standards whose `course` in
+  `standards/index.json` matches; LCM meets show no cuts until LCM standards are added there.
+  Mixed/unclear → course blank, no cuts, WARNING. A psych sheet can't tell SCM from LCM.
 - Swimmer identity key: `TEAM|last|first|age` (`swimmer_key()`); used to join psych, relays and heats.
 
 ## Pipeline (`.github/workflows/main.yml`)

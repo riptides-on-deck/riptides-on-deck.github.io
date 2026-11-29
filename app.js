@@ -333,7 +333,7 @@
     const m = M.meet;
     document.title = `VABR Riptides On Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
-    $("#meet-sub").innerHTML = `${esc(m.dates)} · ${esc(m.course)}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
+    $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
     const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
     $("#notes").innerHTML = [...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`);
     $("#build-info").textContent = `Built from the host's timeline and psych sheet (${M.host_meet_name}) on ${new Date(M.generated).toLocaleDateString()}. Unofficial — the host's heat sheets and announcements win.`;

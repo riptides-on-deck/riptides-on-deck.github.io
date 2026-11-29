@@ -159,7 +159,7 @@ def generate(meet_dir, team, start, end, meet_name):
     cfg = {
         "_generated": "Written automatically from the invite and timeline. Don't edit; re-upload PDFs instead.",
         "slug": meet_dir.name, "title": title, "dates": dates, "start": start.isoformat(), "end": end.isoformat(),
-        "course": "SCY", "venue": (inv or {}).get("venue", ""), "address": (inv or {}).get("address", ""),
+        "venue": (inv or {}).get("venue", ""), "address": (inv or {}).get("address", ""),
         "team": team["team"], "team_name": team["team_name"], "days": days, "sessions": sess_cfg,
         "checkin": checkin,
         "checkin_events_match": team.get("checkin_events_match"), "checkin_note": team.get("checkin_note"),

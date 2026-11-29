@@ -132,14 +132,27 @@ def finals_rule(ev_name, finalists):
 
 
 # ---------------------------------------------------------------- time standards (cuts)
-def load_standards(root):
-    """standards/index.json + one CSV per standard (event,sex,age,time). Short course yards only."""
+def detect_course(psych):
+    """'SCY' if every individual event name says Yard, 'LCM' if every one says Meter, else None.
+    A psych sheet can't tell 25 m from 50 m; 'Meter' is taken as LCM (short-course meters is rare here)."""
+    units = {("Yard" if "Yard" in e["name"] else "Meter" if "Meter" in e["name"] else None)
+             for e in psych.values() if not e["relay"]}
+    return {frozenset({"Yard"}): "SCY", frozenset({"Meter"}): "LCM"}.get(frozenset(units))
+
+
+def load_standards(root, course):
+    """standards/index.json + one CSV per standard (event,sex,age,time). Only standards for this meet's
+    course are used: index.json's top-level "course", or a per-standard "course" that overrides it.
+    Unknown course -> no standards, so seeds are never compared with the wrong course's cuts."""
     import csv
     d = Path(root) / "standards"
-    if not (d / "index.json").exists():
+    if not course or not (d / "index.json").exists():
         return []
+    idx = json.loads((d / "index.json").read_text())
     out = []
-    for m in json.loads((d / "index.json").read_text())["standards"]:
+    for m in idx["standards"]:
+        if m.get("course", idx.get("course")) != course:
+            continue
         rows = {}
         for r in csv.DictReader(open(d / f"{m['id']}.csv")):
             rows[(r["event"], r["sex"], r["age"])] = r["time"]
@@ -197,9 +210,10 @@ def build(meet_dir):
     meet_dir = Path(meet_dir)
     cfg = json.loads((meet_dir / "config.json").read_text())
     team = cfg["team"]
-    standards = load_standards(meet_dir.parent.parent)
     sessions = parse_timeline(meet_dir / "source" / "timeline.pdf")
     meet_name, psych = parse_psych(meet_dir / "source" / "psych.pdf")
+    course = detect_course(psych)
+    standards = load_standards(meet_dir.parent.parent, course)
 
     # apply start-time overrides from the invite (shift the whole session)
     for s in sessions:
@@ -308,8 +322,8 @@ def build(meet_dir):
 
     out = {
         "generated": datetime.datetime.now().isoformat(timespec="minutes"),
-        "meet": {k: cfg.get(k) for k in ("slug", "title", "dates", "start", "end", "course", "venue", "address", "team",
-                                         "team_name", "days", "checkin", "notes", "has_invite")},
+        "meet": {**{k: cfg.get(k) for k in ("slug", "title", "dates", "start", "end", "venue", "address", "team",
+                                            "team_name", "days", "checkin", "notes", "has_invite")}, "course": course},
         "checkin_events_match": cfg.get("checkin_events_match"),
         "checkin_note": cfg.get("checkin_note"),
         "host_meet_name": meet_name,

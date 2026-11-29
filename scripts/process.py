@@ -79,6 +79,9 @@ def main():
         cfg, warnings = meet_config.generate(meet_dir, team, start, end, name)
         log += [f"WARNING meet {meet_dir.name}: {w}" for w in warnings]
         out = build_meet.build(meet_dir)
+        if not out["meet"]["course"]:
+            log.append(f"WARNING meet {meet_dir.name}: couldn't tell yards from meters on the psych sheet; "
+                       "course left blank and no cut tags shown")
         n_sheets = update_heats.rebuild(meet_dir, team["team"])
         log.append(f"meet {meet_dir.name} ({cfg['title']}): {len(out['swimmers'])} {team['team']} swimmers, "
                    f"{sum(len(s['entries']) for s in out['swimmers'])} swims, {len(out['relays'])} relays, "
