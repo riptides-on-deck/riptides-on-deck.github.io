@@ -1,0 +1,39 @@
+{
+ "course": "SCY",
+ "standards": [
+  {
+   "id": "yota-capital-classic-2026",
+   "label": "YOTA",
+   "name": "2026 YOTA Capital Classic",
+   "note": "Meet entry standards",
+   "verified": "Checked against the official PDF"
+  },
+  {
+   "id": "usry-regionals-2026",
+   "label": "USRY",
+   "name": "Upper Southeast Regional YMCA (2026 cuts)",
+   "note": "2027 cuts not out yet; using 2026, expected to be similar",
+   "provisional": true,
+   "open_age_from": 15
+  },
+  {
+   "id": "va-age-group-champs-2025-2028",
+   "label": "VA AG",
+   "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+   "note": "Version updated 10/22/2025 (adds 13-14 50 back/breast/fly). 1000/1650 are 11-14 events.",
+   "verified": "Checked against the official VSI PDF"
+  },
+  {
+   "id": "vsi-senior-champs-2025-2028",
+   "label": "VSI Sr",
+   "name": "VSI Senior Champs 2025\u20132028",
+   "verified": "Checked against the official PDF"
+  },
+  {
+   "id": "ymca-nationals-2027",
+   "label": "Y Nats",
+   "name": "2027 YMCA Short Course Nationals",
+   "verified": "Checked against the official PDF"
+  }
+ ]
+}

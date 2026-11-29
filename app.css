@@ -57,7 +57,8 @@ body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 .row .d{font-size:13px;color:var(--muted);margin-top:2px}
 .row .d b{color:var(--ink);font-weight:600}
 .row .tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
-.row .tags .pill{white-space:normal}
+.row .tags{align-items:flex-start}
+.row .tags .pill{white-space:normal;border-radius:10px;line-height:1.35;padding:3px 8px}
 .row.soft{background:#fbfcfd}
 .row.soft .t{color:var(--muted)}
 .row.maybe h3{color:#33475b}
@@ -101,3 +102,6 @@ table.arm td.big{font-weight:700;font-size:16px}
   .block{break-inside:avoid}
 }
 .relay-note{display:block;font-size:12px;font-style:italic;color:var(--muted);margin-top:2px}
+.pill.cut{background:var(--ok-soft);color:var(--ok)}
+.pill.next{background:var(--sea-soft);color:var(--sea)}
+.tags.cuts{margin-top:4px}

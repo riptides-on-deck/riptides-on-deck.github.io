@@ -99,12 +99,26 @@
     if (s.loaded && s.missing) return `<span class="pill out">Not on the heat sheet</span>`;
     return `<span class="pill">Heat &amp; lane after heat sheet</span>`;
   }
+  // time-standard chips: cuts already made (✓) + the next one up, with the gap and, for 200+, per-50 pace
+  function cutChips(en, e) {
+    const cuts = en.cuts || [];
+    if (!cuts.length) return "";
+    const made = cuts.filter(c => c.met), next = cuts.filter(c => !c.met).sort((a, b) => a.gap - b.gap)[0];
+    const dist = en.dist || 0;
+    const pace = (t) => { const v = secs(t); return v && dist >= 200 ? (v / (dist / 50)).toFixed(1) : null; };
+    let h = made.map(c => `<span class="pill cut" title="${esc(c.name)} · ${esc(c.cut)}${c.provisional ? " (provisional)" : ""}">✓ ${esc(c.label)}${c.provisional ? "*" : ""}</span>`).join(" ");
+    if (next) {
+      const p = pace(next.cut), mine = pace(en.seed);
+      h += ` <span class="pill next" title="${esc(next.name)} · cut ${esc(next.cut)}${next.provisional ? " (provisional)" : ""}">${esc(next.label)}${next.provisional ? "*" : ""} ${esc(next.cut)} · ${next.gap.toFixed(2)} s to go${p ? ` · ${p}/50 (now ${mine})` : ""}</span>`;
+    }
+    return h;
+  }
   function sessionHeader(sid, maybeOnly) {
     const s = session(sid), d = dayCfg(s.day);
     const isFinal = /final/i.test(s.name);
     const isPrelim = !isFinal && s.rows.some(r => r.round === "Prelims");  // non-prelim/final meets keep morning/afternoon/evening
     const part = s.start < 720 ? "Morning" : s.start < 960 ? "Afternoon" : "Evening";
-    const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if he qualifies" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
+    const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if they qualify" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
     const wu = s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
     return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div></header>`;
   }
@@ -137,7 +151,8 @@
     const ci = checkinFor(it);
     return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
       <div class="d">Seed <b>${esc(en.seed)}</b> · seeded ${ord(en.rank)} of ${en.of}</div>${note}
-      <div class="tags">${spotTags(it)}${ci ? ` <span class="pill est">${esc(ci.replace(/^.*?: /, "Positive check-in: "))}</span>` : ""}</div></div></div>`;
+      <div class="tags">${spotTags(it)}${ci ? ` <span class="pill est">${esc(ci.replace(/^.*?: /, "Positive check-in: "))}</span>` : ""}</div>
+      ${en.cuts && en.cuts.length ? `<div class="tags cuts">${cutChips(en, e)}</div>` : ""}</div></div>`;
   }
 
   // ---------- swimmer view ----------
@@ -207,7 +222,7 @@
         for (const it of bySess.get(sid)) { const k = it.e.event; if (!byEv.has(k)) byEv.set(k, []); byEv.get(k).push(it); }
         const evs = [...byEv.entries()].sort((a, b) => a[1][0].row.start - b[1][0].row.start);
         const isFinal = /final/i.test(session(sid).name);
-        html += `<section class="block ${isFinal ? "final" : ""}">${sessionHeader(sid, false).replace(" — if he qualifies", "")}
+        html += `<section class="block ${isFinal ? "final" : ""}">${sessionHeader(sid, false).replace(" — if they qualify", "")}
           ${isFinal && !evs.some(([, l]) => l.some(i => i.spot?.loaded)) ? `<div class="callout">Before results: lists swimmers seeded inside the finals cutoff, plus relays.</div>` : ""}
           ${evs.map(([num, list]) => {
             const e = ev(num), row = list[0].row;
@@ -319,7 +334,8 @@
     document.title = `VABR Riptides On Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
     $("#meet-sub").innerHTML = `${esc(m.dates)} · ${esc(m.course)}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
-    $("#notes").innerHTML = (m.notes || []).map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`);
+    const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
+    $("#notes").innerHTML = [...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`);
     $("#build-info").textContent = `Built from the host's timeline and psych sheet (${M.host_meet_name}) on ${new Date(M.generated).toLocaleDateString()}. Unofficial — the host's heat sheets and announcements win.`;
     const sel = $("#swimmer");
     sel.innerHTML += M.swimmers.map(s => `<option value="${esc(s.id)}">${esc(s.sort)} — ${s.age}</option>`).join("");

@@ -131,11 +131,73 @@ def finals_rule(ev_name, finalists):
     return {"per_age": False, "count": finalists}
 
 
+# ---------------------------------------------------------------- time standards (cuts)
+def load_standards(root):
+    """standards/index.json + one CSV per standard (event,sex,age,time). Short course yards only."""
+    import csv
+    d = Path(root) / "standards"
+    if not (d / "index.json").exists():
+        return []
+    out = []
+    for m in json.loads((d / "index.json").read_text())["standards"]:
+        rows = {}
+        for r in csv.DictReader(open(d / f"{m['id']}.csv")):
+            rows[(r["event"], r["sex"], r["age"])] = r["time"]
+        out.append({**m, "rows": rows})
+    return out
+
+
+STROKE = {"freestyle": "Free", "backstroke": "Back", "breaststroke": "Breast", "butterfly": "Fly",
+          "im": "IM", "individual medley": "IM"}
+
+
+def event_key(name):
+    """'Boys 13-14 100 Breaststroke' -> ('100 Breast', 'M'); None for relays / unknown."""
+    if re.search(r"relay", name, re.I):
+        return None
+    m = re.search(r"(\d+)\s+(?:Yard\s+|Meter\s+)?(Freestyle|Backstroke|Breaststroke|Butterfly|Individual Medley|IM)\b", name, re.I)
+    sx = "F" if re.search(r"\b(Girls|Women)\b", name, re.I) else "M" if re.search(r"\b(Boys|Men)\b", name, re.I) else None
+    if not m or not sx:
+        return None
+    return f"{m.group(1)} {STROKE[m.group(2).lower()]}", sx
+
+
+def bands_for(age):
+    b = []
+    if age <= 10: b.append("10U")
+    if 11 <= age <= 12: b.append("11-12")
+    if age <= 12: b.append("12U")
+    if 13 <= age <= 14: b.append("13-14")
+    if age >= 15: b.append("15O")
+    return b
+
+
+def cuts_for(standards, ev_name, age, seed):
+    k = event_key(ev_name)
+    s = secs(seed)
+    if not k or s is None:
+        return []
+    ev, sx = k
+    out = []
+    for st in standards:
+        t = next((st["rows"][(ev, sx, b)] for b in bands_for(age) if (ev, sx, b) in st["rows"]), None)
+        if t is None and (ev, sx, "Open") in st["rows"] and age >= st.get("open_age_from", 0):
+            t = st["rows"][(ev, sx, "Open")]
+        if t is None:
+            continue
+        c = secs(t)
+        out.append({"label": st["label"], "name": st["name"], "cut": t, "met": s <= c, "gap": round(s - c, 2),
+                    "provisional": bool(st.get("provisional"))})
+    out.sort(key=lambda x: -secs(x["cut"]))  # easiest cut first
+    return out
+
+
 # ---------------------------------------------------------------- build
 def build(meet_dir):
     meet_dir = Path(meet_dir)
     cfg = json.loads((meet_dir / "config.json").read_text())
     team = cfg["team"]
+    standards = load_standards(meet_dir.parent.parent)
     sessions = parse_timeline(meet_dir / "source" / "timeline.pdf")
     meet_name, psych = parse_psych(meet_dir / "source" / "psych.pdf")
 
@@ -225,7 +287,9 @@ def build(meet_dir):
                                          "age": x["age"], "entries": [], "relays": []})
             band_place, band_n = place_in_band(num, x)
             sw["entries"].append({"event": num, "seed": x["seed"], "rank": x["rank"], "of": len(pe["entries"]),
-                                  "band_rank": band_place, "band_of": band_n})
+                                  "band_rank": band_place, "band_of": band_n,
+                                  "dist": int(event_key(events[num]["name"])[0].split()[0]) if event_key(events[num]["name"]) else None,
+                                  "cuts": cuts_for(standards, events[num]["name"], x["age"], x["seed"])})
 
     relays = []
     for num, pe in sorted(psych.items()):
@@ -254,6 +318,7 @@ def build(meet_dir):
         "events": {str(k): v for k, v in events.items()},
         "swimmers": sorted(swimmers.values(), key=lambda s: s["sort"]),
         "relays": relays,
+        "standards": [{k: st.get(k) for k in ("label", "name", "note", "provisional")} for st in standards],
     }
     path = meet_dir / "meet.json"
     if path.exists():  # keep the old timestamp when nothing else changed (avoids empty commits)
