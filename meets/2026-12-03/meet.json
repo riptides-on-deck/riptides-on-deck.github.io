@@ -1,12 +1,11 @@
 {
- "generated": "2026-11-28T13:10",
+ "generated": "2026-11-29T01:05",
  "meet": {
   "slug": "2026-12-03",
   "title": "Swim & Tri Speedo Winter Champs",
   "dates": "Dec 3\u20136, 2026",
   "start": "2026-12-03",
   "end": "2026-12-06",
-  "course": "SCY",
   "venue": "Christiansburg Aquatic Center",
   "address": "595 N. Franklin St. Christiansburg, VA 24073",
   "team": "VABR",
@@ -44,7 +43,8 @@
    "All times of day are estimates from the host's timeline. Heats and lanes appear only once the host posts heat sheets and the coach uploads them.",
    "Parents and spectators sit in the stands. Only swimmers, coaches and officials on deck."
   ],
-  "has_invite": true
+  "has_invite": true,
+  "course": "SCY"
  },
  "checkin_events_match": "\\b(400 (Yard )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?)$",
  "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer). Coach confirms; swimmers not checked in are not seeded.",
@@ -8041,7 +8041,50 @@
      "rank": 15,
      "of": 56,
      "band_rank": 15,
-     "band_of": 56
+     "band_of": 56,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": true,
+       "gap": -7.12,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 0.28,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "59.19",
+       "met": false,
+       "gap": 1.78,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 6.58,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 8.18,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 16,
@@ -8049,7 +8092,50 @@
      "rank": 13,
      "of": 50,
      "band_rank": 13,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": true,
+       "gap": -9.9,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:11.79",
+       "met": true,
+       "gap": -1.9,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 1.3,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 6.5,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 9.2,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 64,
@@ -8057,7 +8143,50 @@
      "rank": 34,
      "of": 95,
      "band_rank": 34,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.39",
+       "met": true,
+       "gap": -1.12,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "24.49",
+       "met": false,
+       "gap": 1.78,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "24.39",
+       "met": false,
+       "gap": 1.88,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 3.48,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 4.18,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 68,
@@ -8065,7 +8194,9 @@
      "rank": 63,
      "of": 63,
      "band_rank": 63,
-     "band_of": 63
+     "band_of": 63,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 100,
@@ -8073,7 +8204,50 @@
      "rank": 21,
      "of": 92,
      "band_rank": 21,
-     "band_of": 92
+     "band_of": 92,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "59.49",
+       "met": true,
+       "gap": -2.97,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "53.09",
+       "met": false,
+       "gap": 3.43,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "52.99",
+       "met": false,
+       "gap": 3.53,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 7.03,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 8.33,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -8081,7 +8255,18 @@
      "rank": 11,
      "of": 83,
      "band_rank": 11,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": true,
+       "gap": -0.24,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8103,7 +8288,50 @@
      "rank": 23,
      "of": 37,
      "band_rank": 11,
-     "band_of": 18
+     "band_of": 18,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.49",
+       "met": false,
+       "gap": 10.02,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:12.99",
+       "met": false,
+       "gap": 14.52,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.79",
+       "met": false,
+       "gap": 18.72,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 31.92,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 33.62,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 128,
@@ -8111,7 +8339,50 @@
      "rank": 38,
      "of": 56,
      "band_rank": 15,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:06.69",
+       "met": false,
+       "gap": 7.53,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:02.99",
+       "met": false,
+       "gap": 11.23,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 14.03,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 24.73,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 26.03,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 132,
@@ -8119,7 +8390,26 @@
      "rank": 50,
      "of": 51,
      "band_rank": 26,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 26.48,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.09",
+       "met": false,
+       "gap": 35.28,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -8136,7 +8426,50 @@
      "rank": 29,
      "of": 50,
      "band_rank": 29,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": false,
+       "gap": 0.33,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:11.79",
+       "met": false,
+       "gap": 8.33,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 11.53,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 16.73,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 19.43,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 24,
@@ -8144,7 +8477,18 @@
      "rank": 47,
      "of": 65,
      "band_rank": 47,
-     "band_of": 65
+     "band_of": 65,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "28.19",
+       "met": false,
+       "gap": 7.52,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 64,
@@ -8152,7 +8496,50 @@
      "rank": 55,
      "of": 95,
      "band_rank": 55,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.39",
+       "met": false,
+       "gap": 0.94,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "24.49",
+       "met": false,
+       "gap": 3.84,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "24.39",
+       "met": false,
+       "gap": 3.94,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 5.54,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 6.24,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 68,
@@ -8160,7 +8547,18 @@
      "rank": 33,
      "of": 63,
      "band_rank": 33,
-     "band_of": 63
+     "band_of": 63,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.69",
+       "met": false,
+       "gap": 5.56,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 100,
@@ -8168,7 +8566,50 @@
      "rank": 54,
      "of": 92,
      "band_rank": 54,
-     "band_of": 92
+     "band_of": 92,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "59.49",
+       "met": false,
+       "gap": 3.34,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "53.09",
+       "met": false,
+       "gap": 9.74,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "52.99",
+       "met": false,
+       "gap": 9.84,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 13.34,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 14.64,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -8176,7 +8617,18 @@
      "rank": 41,
      "of": 83,
      "band_rank": 41,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": false,
+       "gap": 3.84,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8198,7 +8650,26 @@
      "rank": 6,
      "of": 68,
      "band_rank": 6,
-     "band_of": 68
+     "band_of": 68,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "43.19",
+       "met": true,
+       "gap": -6.86,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.09",
+       "met": false,
+       "gap": 0.24,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 42,
@@ -8206,7 +8677,50 @@
      "rank": 5,
      "of": 23,
      "band_rank": 5,
-     "band_of": 23
+     "band_of": 23,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:39.39",
+       "met": true,
+       "gap": -18.67,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:20.99",
+       "met": true,
+       "gap": -0.27,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:11.99",
+       "met": false,
+       "gap": 8.73,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 26.33,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 27.93,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 78,
@@ -8214,7 +8728,50 @@
      "rank": 10,
      "of": 94,
      "band_rank": 10,
-     "band_of": 94
+     "band_of": 94,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.99",
+       "met": true,
+       "gap": -3.91,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.99",
+       "met": false,
+       "gap": 0.09,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 2.09,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 8.29,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 8.99,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 86,
@@ -8222,7 +8779,26 @@
      "rank": 9,
      "of": 79,
      "band_rank": 9,
-     "band_of": 79
+     "band_of": 79,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "41.39",
+       "met": true,
+       "gap": -6.09,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "34.89",
+       "met": false,
+       "gap": 0.41,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 122,
@@ -8230,7 +8806,50 @@
      "rank": 9,
      "of": 72,
      "band_rank": 9,
-     "band_of": 72
+     "band_of": 72,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:30.79",
+       "met": true,
+       "gap": -8.6,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.49",
+       "met": false,
+       "gap": 4.7,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:12.99",
+       "met": false,
+       "gap": 9.2,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 26.6,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 28.3,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 130,
@@ -8238,7 +8857,26 @@
      "rank": 5,
      "of": 75,
      "band_rank": 5,
-     "band_of": 75
+     "band_of": 75,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:30.39",
+       "met": true,
+       "gap": -13.82,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.89",
+       "met": true,
+       "gap": -1.32,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8264,7 +8902,42 @@
      "rank": 77,
      "of": 89,
      "band_rank": 77,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.19",
+       "met": false,
+       "gap": 3.01,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:04.99",
+       "met": false,
+       "gap": 8.21,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 12.21,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 13.71,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -8272,7 +8945,42 @@
      "rank": 103,
      "of": 120,
      "band_rank": 103,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": false,
+       "gap": 1.2,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 3.0,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 3.8,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 4.3,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8294,7 +9002,50 @@
      "rank": 26,
      "of": 53,
      "band_rank": 26,
-     "band_of": 53
+     "band_of": 53,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:24.29",
+       "met": true,
+       "gap": -1.91,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:17.79",
+       "met": false,
+       "gap": 4.59,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:12.29",
+       "met": false,
+       "gap": 10.09,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 11.89,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 14.19,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 23,
@@ -8302,7 +9053,18 @@
      "rank": 45,
      "of": 66,
      "band_rank": 45,
-     "band_of": 66
+     "band_of": 66,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "29.79",
+       "met": false,
+       "gap": 6.22,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 63,
@@ -8310,7 +9072,50 @@
      "rank": 47,
      "of": 89,
      "band_rank": 47,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "29.29",
+       "met": false,
+       "gap": 0.16,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.69",
+       "met": false,
+       "gap": 2.76,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "25.89",
+       "met": false,
+       "gap": 3.56,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 4.16,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 4.66,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 67,
@@ -8318,7 +9123,18 @@
      "rank": 31,
      "of": 57,
      "band_rank": 31,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "34.59",
+       "met": false,
+       "gap": 4.2,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8344,7 +9160,26 @@
      "rank": 44,
      "of": 76,
      "band_rank": 44,
-     "band_of": 76
+     "band_of": 76,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.59",
+       "met": false,
+       "gap": 6.22,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.69",
+       "met": false,
+       "gap": 12.12,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 45,
@@ -8352,7 +9187,26 @@
      "rank": 27,
      "of": 69,
      "band_rank": 27,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "46.49",
+       "met": false,
+       "gap": 4.39,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.69",
+       "met": false,
+       "gap": 9.19,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 81,
@@ -8360,7 +9214,50 @@
      "rank": 31,
      "of": 91,
      "band_rank": 31,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:43.09",
+       "met": false,
+       "gap": 4.6,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:31.69",
+       "met": false,
+       "gap": 16.0,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 24.7,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 37.2,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 39.5,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 85,
@@ -8368,7 +9265,9 @@
      "rank": 92,
      "of": 102,
      "band_rank": 92,
-     "band_of": 102
+     "band_of": 102,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -8394,7 +9293,9 @@
      "rank": 15,
      "of": 15,
      "band_rank": 15,
-     "band_of": 15
+     "band_of": 15,
+     "dist": 1650,
+     "cuts": []
     },
     {
      "event": 16,
@@ -8402,7 +9303,50 @@
      "rank": 25,
      "of": 50,
      "band_rank": 25,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": true,
+       "gap": -1.94,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:11.79",
+       "met": false,
+       "gap": 6.06,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 9.26,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 14.46,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 17.16,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 24,
@@ -8410,7 +9354,18 @@
      "rank": 25,
      "of": 65,
      "band_rank": 25,
-     "band_of": 65
+     "band_of": 65,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "28.19",
+       "met": false,
+       "gap": 3.2,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 56,
@@ -8418,7 +9373,50 @@
      "rank": 25,
      "of": 67,
      "band_rank": 25,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.29",
+       "met": true,
+       "gap": -2.87,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:01.69",
+       "met": false,
+       "gap": 5.73,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.39",
+       "met": false,
+       "gap": 7.03,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 11.83,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 13.53,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 64,
@@ -8426,7 +9424,50 @@
      "rank": 44,
      "of": 95,
      "band_rank": 44,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.39",
+       "met": true,
+       "gap": -0.4,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "24.49",
+       "met": false,
+       "gap": 2.5,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "24.39",
+       "met": false,
+       "gap": 2.6,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 4.2,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 4.9,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 72,
@@ -8434,7 +9475,50 @@
      "rank": 16,
      "of": 34,
      "band_rank": 16,
-     "band_of": 34
+     "band_of": 34,
+     "dist": 500,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "5:39.39",
+       "met": false,
+       "gap": 8.25,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "5:15.19",
+       "met": false,
+       "gap": 32.45,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "5:12.89",
+       "met": false,
+       "gap": 34.75,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "4:55.89",
+       "met": false,
+       "gap": 51.75,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "4:46.99",
+       "met": false,
+       "gap": 60.65,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 100,
@@ -8442,7 +9526,50 @@
      "rank": 47,
      "of": 92,
      "band_rank": 47,
-     "band_of": 92
+     "band_of": 92,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "59.49",
+       "met": false,
+       "gap": 1.29,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "53.09",
+       "met": false,
+       "gap": 7.69,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "52.99",
+       "met": false,
+       "gap": 7.79,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 11.29,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 12.59,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 108,
@@ -8450,7 +9577,50 @@
      "rank": 12,
      "of": 39,
      "band_rank": 12,
-     "band_of": 39
+     "band_of": 39,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:24.99",
+       "met": true,
+       "gap": -1.52,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:13.39",
+       "met": false,
+       "gap": 10.08,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.19",
+       "met": false,
+       "gap": 13.28,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:01.19",
+       "met": false,
+       "gap": 22.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 26.48,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -8458,7 +9628,18 @@
      "rank": 58,
      "of": 83,
      "band_rank": 58,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": false,
+       "gap": 6.26,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8480,7 +9661,50 @@
      "rank": 90,
      "of": 102,
      "band_rank": 54,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "31.09",
+       "met": false,
+       "gap": 5.32,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 6.42,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 8.92,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 11.12,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 11.62,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 83,
@@ -8488,7 +9712,50 @@
      "rank": 56,
      "of": 80,
      "band_rank": 39,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.69",
+       "met": false,
+       "gap": 13.08,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 18.78,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 23.88,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 31.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 33.58,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 87,
@@ -8496,7 +9763,26 @@
      "rank": 89,
      "of": 101,
      "band_rank": 54,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 8.18,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 12.18,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8518,7 +9804,50 @@
      "rank": 50,
      "of": 94,
      "band_rank": 50,
-     "band_of": 94
+     "band_of": 94,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.99",
+       "met": false,
+       "gap": 5.1,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.99",
+       "met": false,
+       "gap": 9.1,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 11.1,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 17.3,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 18.0,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 86,
@@ -8526,7 +9855,9 @@
      "rank": 69,
      "of": 79,
      "band_rank": 69,
-     "band_of": 79
+     "band_of": 79,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -8548,7 +9879,9 @@
      "rank": 36,
      "of": 40,
      "band_rank": 11,
-     "band_of": 13
+     "band_of": 13,
+     "dist": 200,
+     "cuts": []
     },
     {
      "event": 35,
@@ -8556,7 +9889,9 @@
      "rank": 60,
      "of": 60,
      "band_rank": 30,
-     "band_of": 30
+     "band_of": 30,
+     "dist": 200,
+     "cuts": []
     },
     {
      "event": 79,
@@ -8564,7 +9899,9 @@
      "rank": 102,
      "of": 102,
      "band_rank": 45,
-     "band_of": 45
+     "band_of": 45,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 87,
@@ -8572,7 +9909,26 @@
      "rank": 99,
      "of": 101,
      "band_rank": 41,
-     "band_of": 43
+     "band_of": 43,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 15.25,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 19.25,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8594,7 +9950,26 @@
      "rank": 12,
      "of": 76,
      "band_rank": 12,
-     "band_of": 76
+     "band_of": 76,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.59",
+       "met": true,
+       "gap": -4.0,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.69",
+       "met": false,
+       "gap": 1.9,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 37,
@@ -8602,7 +9977,50 @@
      "rank": 7,
      "of": 47,
      "band_rank": 7,
-     "band_of": 47
+     "band_of": 47,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:54.39",
+       "met": true,
+       "gap": -14.64,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:34.29",
+       "met": false,
+       "gap": 5.46,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 19.76,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 41.36,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 42.76,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 45,
@@ -8610,7 +10028,26 @@
      "rank": 20,
      "of": 69,
      "band_rank": 20,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "46.49",
+       "met": false,
+       "gap": 2.7,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.69",
+       "met": false,
+       "gap": 7.5,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 77,
@@ -8618,7 +10055,50 @@
      "rank": 19,
      "of": 117,
      "band_rank": 19,
-     "band_of": 117
+     "band_of": 117,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "35.69",
+       "met": true,
+       "gap": -2.2,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.29",
+       "met": false,
+       "gap": 2.2,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 3.5,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 8.2,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 8.7,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 85,
@@ -8626,7 +10106,26 @@
      "rank": 23,
      "of": 102,
      "band_rank": 23,
-     "band_of": 102
+     "band_of": 102,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.39",
+       "met": true,
+       "gap": -1.53,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "35.39",
+       "met": false,
+       "gap": 5.47,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 121,
@@ -8634,7 +10133,50 @@
      "rank": 10,
      "of": 89,
      "band_rank": 10,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:33.29",
+       "met": true,
+       "gap": -10.45,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 3.55,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:14.99",
+       "met": false,
+       "gap": 7.85,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 21.85,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 23.35,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 125,
@@ -8642,7 +10184,50 @@
      "rank": 9,
      "of": 95,
      "band_rank": 9,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": true,
+       "gap": -7.22,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.39",
+       "met": false,
+       "gap": 3.18,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:03.99",
+       "met": false,
+       "gap": 8.58,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 17.78,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 18.78,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 129,
@@ -8650,7 +10235,26 @@
      "rank": 17,
      "of": 89,
      "band_rank": 17,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:31.79",
+       "met": true,
+       "gap": -6.07,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 6.43,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8676,7 +10280,9 @@
      "rank": 42,
      "of": 43,
      "band_rank": 21,
-     "band_of": 21
+     "band_of": 21,
+     "dist": 200,
+     "cuts": []
     },
     {
      "event": 44,
@@ -8684,7 +10290,26 @@
      "rank": 23,
      "of": 46,
      "band_rank": 15,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "40.29",
+       "met": false,
+       "gap": 2.9,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.09",
+       "met": false,
+       "gap": 7.1,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 80,
@@ -8692,7 +10317,50 @@
      "rank": 45,
      "of": 76,
      "band_rank": 16,
-     "band_of": 39
+     "band_of": 39,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "30.69",
+       "met": false,
+       "gap": 1.61,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 3.31,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 4.81,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 9.51,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 10.21,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 84,
@@ -8700,7 +10368,50 @@
      "rank": 33,
      "of": 66,
      "band_rank": 16,
-     "band_of": 35
+     "band_of": 35,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.29",
+       "met": false,
+       "gap": 7.98,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 13.28,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.49",
+       "met": false,
+       "gap": 18.78,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 32.88,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 35.58,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 88,
@@ -8708,7 +10419,26 @@
      "rank": 53,
      "of": 76,
      "band_rank": 21,
-     "band_of": 37
+     "band_of": 37,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 4.65,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.79",
+       "met": false,
+       "gap": 8.95,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 120,
@@ -8716,7 +10446,26 @@
      "rank": 34,
      "of": 48,
      "band_rank": 15,
-     "band_of": 26
+     "band_of": 26,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.69",
+       "met": false,
+       "gap": 5.01,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.49",
+       "met": false,
+       "gap": 9.21,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 128,
@@ -8724,7 +10473,50 @@
      "rank": 32,
      "of": 56,
      "band_rank": 11,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:06.69",
+       "met": false,
+       "gap": 5.41,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:02.99",
+       "met": false,
+       "gap": 9.11,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 11.91,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 22.61,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 23.91,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 132,
@@ -8732,7 +10524,26 @@
      "rank": 34,
      "of": 51,
      "band_rank": 16,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 7.22,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.09",
+       "met": false,
+       "gap": 16.02,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -8749,7 +10560,9 @@
      "rank": 65,
      "of": 68,
      "band_rank": 65,
-     "band_of": 68
+     "band_of": 68,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 46,
@@ -8757,7 +10570,26 @@
      "rank": 49,
      "of": 55,
      "band_rank": 49,
-     "band_of": 55
+     "band_of": 55,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "47.49",
+       "met": false,
+       "gap": 21.89,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.59",
+       "met": false,
+       "gap": 27.79,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 78,
@@ -8765,7 +10597,50 @@
      "rank": 79,
      "of": 94,
      "band_rank": 79,
-     "band_of": 94
+     "band_of": 94,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.99",
+       "met": false,
+       "gap": 17.53,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.99",
+       "met": false,
+       "gap": 21.53,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 23.53,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 29.73,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 30.43,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 86,
@@ -8773,7 +10648,9 @@
      "rank": 70,
      "of": 79,
      "band_rank": 70,
-     "band_of": 79
+     "band_of": 79,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -8799,7 +10676,26 @@
      "rank": 72,
      "of": 76,
      "band_rank": 72,
-     "band_of": 76
+     "band_of": 76,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.59",
+       "met": false,
+       "gap": 27.48,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.69",
+       "met": false,
+       "gap": 33.38,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 45,
@@ -8807,7 +10703,26 @@
      "rank": 58,
      "of": 69,
      "band_rank": 58,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "46.49",
+       "met": false,
+       "gap": 24.27,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.69",
+       "met": false,
+       "gap": 29.07,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8829,7 +10744,42 @@
      "rank": 50,
      "of": 64,
      "band_rank": 50,
-     "band_of": 64
+     "band_of": 64,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:01.09",
+       "met": false,
+       "gap": 2.67,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.49",
+       "met": false,
+       "gap": 4.27,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 9.37,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 10.97,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 22,
@@ -8837,7 +10787,42 @@
      "rank": 60,
      "of": 77,
      "band_rank": 60,
-     "band_of": 77
+     "band_of": 77,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:59.39",
+       "met": false,
+       "gap": 3.79,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:54.99",
+       "met": false,
+       "gap": 8.19,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:48.59",
+       "met": false,
+       "gap": 14.59,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:45.19",
+       "met": false,
+       "gap": 17.99,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 62,
@@ -8845,7 +10830,42 @@
      "rank": 37,
      "of": 53,
      "band_rank": 37,
-     "band_of": 53
+     "band_of": 53,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:15.69",
+       "met": false,
+       "gap": 4.43,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:07.99",
+       "met": false,
+       "gap": 12.13,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.69",
+       "met": false,
+       "gap": 17.43,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 22.33,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 66,
@@ -8853,7 +10873,42 @@
      "rank": 89,
      "of": 96,
      "band_rank": 89,
-     "band_of": 96
+     "band_of": 96,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "25.09",
+       "met": false,
+       "gap": 1.04,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "23.79",
+       "met": false,
+       "gap": 2.34,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 3.34,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 4.04,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -8875,7 +10930,42 @@
      "rank": 43,
      "of": 64,
      "band_rank": 43,
-     "band_of": 64
+     "band_of": 64,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:01.09",
+       "met": true,
+       "gap": -0.16,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.49",
+       "met": false,
+       "gap": 1.44,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 6.54,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 8.14,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 26,
@@ -8883,7 +10973,9 @@
      "rank": 30,
      "of": 53,
      "band_rank": 30,
-     "band_of": 53
+     "band_of": 53,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 58,
@@ -8891,7 +10983,42 @@
      "rank": 45,
      "of": 58,
      "band_rank": 45,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:03.29",
+       "met": false,
+       "gap": 0.68,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.39",
+       "met": false,
+       "gap": 4.58,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 8.38,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 10.08,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 66,
@@ -8899,7 +11026,42 @@
      "rank": 45,
      "of": 96,
      "band_rank": 45,
-     "band_of": 96
+     "band_of": 96,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "25.09",
+       "met": true,
+       "gap": -1.13,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "23.79",
+       "met": false,
+       "gap": 0.17,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 1.17,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 1.87,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 102,
@@ -8907,7 +11069,42 @@
      "rank": 64,
      "of": 86,
      "band_rank": 64,
-     "band_of": 86
+     "band_of": 86,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "54.49",
+       "met": true,
+       "gap": 0.0,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "51.89",
+       "met": false,
+       "gap": 2.6,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 5.0,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 6.3,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 114,
@@ -8915,7 +11112,9 @@
      "rank": 54,
      "of": 67,
      "band_rank": 54,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -8937,7 +11136,50 @@
      "rank": 2,
      "of": 76,
      "band_rank": 1,
-     "band_of": 39
+     "band_of": 39,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "30.69",
+       "met": true,
+       "gap": -4.69,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": true,
+       "gap": -2.99,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": true,
+       "gap": -1.49,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 3.21,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 3.91,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 84,
@@ -8945,7 +11187,9 @@
      "rank": 65,
      "of": 66,
      "band_rank": 35,
-     "band_of": 35
+     "band_of": 35,
+     "dist": 100,
+     "cuts": []
     },
     {
      "event": 88,
@@ -8953,7 +11197,26 @@
      "rank": 9,
      "of": 76,
      "band_rank": 1,
-     "band_of": 37
+     "band_of": 37,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": true,
+       "gap": -2.61,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.79",
+       "met": false,
+       "gap": 1.69,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 120,
@@ -8961,7 +11224,26 @@
      "rank": 2,
      "of": 48,
      "band_rank": 1,
-     "band_of": 26
+     "band_of": 26,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.69",
+       "met": true,
+       "gap": -6.06,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.49",
+       "met": true,
+       "gap": -1.86,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 132,
@@ -8969,7 +11251,26 @@
      "rank": 3,
      "of": 51,
      "band_rank": 1,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.89",
+       "met": true,
+       "gap": -9.15,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.09",
+       "met": true,
+       "gap": -0.35,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -8986,7 +11287,50 @@
      "rank": 8,
      "of": 21,
      "band_rank": 8,
-     "band_of": 21
+     "band_of": 21,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "3:16.29",
+       "met": false,
+       "gap": 2.54,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:50.39",
+       "met": false,
+       "gap": 28.44,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:35.99",
+       "met": false,
+       "gap": 42.84,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.69",
+       "met": false,
+       "gap": 76.14,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 81.04,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 10,
@@ -8994,7 +11338,50 @@
      "rank": 12,
      "of": 12,
      "band_rank": 12,
-     "band_of": 12
+     "band_of": 12,
+     "dist": 500,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "7:32.59",
+       "met": false,
+       "gap": 97.98,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "6:40.39",
+       "met": false,
+       "gap": 150.18,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "6:10.99",
+       "met": false,
+       "gap": 179.58,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "4:55.89",
+       "met": false,
+       "gap": 254.68,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "4:46.99",
+       "met": false,
+       "gap": 263.58,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 34,
@@ -9002,7 +11389,26 @@
      "rank": 22,
      "of": 68,
      "band_rank": 22,
-     "band_of": 68
+     "band_of": 68,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "43.19",
+       "met": true,
+       "gap": -0.04,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.09",
+       "met": false,
+       "gap": 7.06,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 38,
@@ -9010,7 +11416,50 @@
      "rank": 33,
      "of": 48,
      "band_rank": 33,
-     "band_of": 48
+     "band_of": 48,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:50.19",
+       "met": false,
+       "gap": 24.68,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:29.39",
+       "met": false,
+       "gap": 45.48,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:16.99",
+       "met": false,
+       "gap": 57.88,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:48.59",
+       "met": false,
+       "gap": 86.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:45.19",
+       "met": false,
+       "gap": 89.68,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 46,
@@ -9018,7 +11467,26 @@
      "rank": 11,
      "of": 55,
      "band_rank": 11,
-     "band_of": 55
+     "band_of": 55,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "47.49",
+       "met": true,
+       "gap": -0.29,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.59",
+       "met": false,
+       "gap": 5.61,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9040,7 +11508,50 @@
      "rank": 26,
      "of": 28,
      "band_rank": 26,
-     "band_of": 28
+     "band_of": 28,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:49.39",
+       "met": false,
+       "gap": 36.73,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:37.99",
+       "met": false,
+       "gap": 48.13,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:27.49",
+       "met": false,
+       "gap": 58.63,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:15.49",
+       "met": false,
+       "gap": 70.63,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:10.99",
+       "met": false,
+       "gap": 75.13,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 7,
@@ -9048,7 +11559,50 @@
      "rank": 16,
      "of": 18,
      "band_rank": 16,
-     "band_of": 18
+     "band_of": 18,
+     "dist": 500,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "6:38.59",
+       "met": false,
+       "gap": 105.33,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "6:15.99",
+       "met": false,
+       "gap": 127.93,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "5:48.49",
+       "met": false,
+       "gap": 155.43,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "5:19.19",
+       "met": false,
+       "gap": 184.73,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "5:10.99",
+       "met": false,
+       "gap": 192.93,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 35,
@@ -9056,7 +11610,50 @@
      "rank": 49,
      "of": 60,
      "band_rank": 20,
-     "band_of": 30
+     "band_of": 30,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:29.69",
+       "met": false,
+       "gap": 28.94,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 38.64,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.39",
+       "met": false,
+       "gap": 48.24,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 60.24,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 61.64,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 39,
@@ -9064,7 +11661,50 @@
      "rank": 38,
      "of": 42,
      "band_rank": 18,
-     "band_of": 22
+     "band_of": 22,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.39",
+       "met": false,
+       "gap": 29.33,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:13.99",
+       "met": false,
+       "gap": 34.73,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:07.89",
+       "met": false,
+       "gap": 40.83,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 48.53,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.29",
+       "met": false,
+       "gap": 49.43,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 43,
@@ -9072,7 +11712,26 @@
      "rank": 46,
      "of": 63,
      "band_rank": 18,
-     "band_of": 32
+     "band_of": 32,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "40.29",
+       "met": false,
+       "gap": 8.34,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "35.69",
+       "met": false,
+       "gap": 12.94,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9094,7 +11753,42 @@
      "rank": 41,
      "of": 58,
      "band_rank": 41,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:03.29",
+       "met": true,
+       "gap": -0.28,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.39",
+       "met": false,
+       "gap": 3.62,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 7.42,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 9.12,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 66,
@@ -9102,7 +11796,42 @@
      "rank": 59,
      "of": 96,
      "band_rank": 59,
-     "band_of": 96
+     "band_of": 96,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "25.09",
+       "met": true,
+       "gap": -0.64,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "23.79",
+       "met": false,
+       "gap": 0.66,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 1.66,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 2.36,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 70,
@@ -9110,7 +11839,9 @@
      "rank": 8,
      "of": 50,
      "band_rank": 8,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9132,7 +11863,50 @@
      "rank": 38,
      "of": 69,
      "band_rank": 38,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:14.19",
+       "met": false,
+       "gap": 1.02,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:05.69",
+       "met": false,
+       "gap": 9.52,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:02.99",
+       "met": false,
+       "gap": 12.22,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 14.22,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 15.72,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 63,
@@ -9140,7 +11914,50 @@
      "rank": 46,
      "of": 89,
      "band_rank": 46,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "29.29",
+       "met": false,
+       "gap": 0.12,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.69",
+       "met": false,
+       "gap": 2.72,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "25.89",
+       "met": false,
+       "gap": 3.52,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 4.12,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 4.62,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 99,
@@ -9148,7 +11965,50 @@
      "rank": 38,
      "of": 82,
      "band_rank": 38,
-     "band_of": 82
+     "band_of": 82,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:02.89",
+       "met": false,
+       "gap": 0.75,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "57.59",
+       "met": false,
+       "gap": 6.05,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "55.79",
+       "met": false,
+       "gap": 7.85,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 8.85,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 9.85,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 111,
@@ -9156,7 +12016,18 @@
      "rank": 45,
      "of": 75,
      "band_rank": 45,
-     "band_of": 75
+     "band_of": 75,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "29.39",
+       "met": false,
+       "gap": 4.23,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -9173,7 +12044,42 @@
      "rank": 64,
      "of": 89,
      "band_rank": 64,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.19",
+       "met": true,
+       "gap": -1.23,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:04.99",
+       "met": false,
+       "gap": 3.97,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 7.97,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 9.47,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -9181,7 +12087,42 @@
      "rank": 64,
      "of": 120,
      "band_rank": 64,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -1.17,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 0.63,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 1.43,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 1.93,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 101,
@@ -9189,7 +12130,42 @@
      "rank": 57,
      "of": 115,
      "band_rank": 57,
-     "band_of": 115
+     "band_of": 115,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:00.19",
+       "met": true,
+       "gap": -2.1,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "56.59",
+       "met": false,
+       "gap": 1.5,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 3.3,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 4.3,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 109,
@@ -9197,7 +12173,42 @@
      "rank": 42,
      "of": 62,
      "band_rank": 42,
-     "band_of": 62
+     "band_of": 62,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:26.29",
+       "met": false,
+       "gap": 2.98,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 9.28,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:12.79",
+       "met": false,
+       "gap": 16.48,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:07.99",
+       "met": false,
+       "gap": 21.28,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 113,
@@ -9205,7 +12216,9 @@
      "rank": 61,
      "of": 91,
      "band_rank": 61,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": []
@@ -9222,7 +12235,50 @@
      "rank": 41,
      "of": 117,
      "band_rank": 41,
-     "band_of": 117
+     "band_of": 117,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "35.69",
+       "met": false,
+       "gap": 1.44,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.29",
+       "met": false,
+       "gap": 5.84,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 7.14,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 11.84,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 12.34,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 81,
@@ -9230,7 +12286,9 @@
      "rank": 84,
      "of": 91,
      "band_rank": 84,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 100,
+     "cuts": []
     },
     {
      "event": 85,
@@ -9238,7 +12296,26 @@
      "rank": 38,
      "of": 102,
      "band_rank": 38,
-     "band_of": 102
+     "band_of": 102,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.39",
+       "met": false,
+       "gap": 2.19,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "35.39",
+       "met": false,
+       "gap": 9.19,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 121,
@@ -9246,7 +12323,50 @@
      "rank": 27,
      "of": 89,
      "band_rank": 27,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:33.29",
+       "met": true,
+       "gap": -2.17,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 11.83,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:14.99",
+       "met": false,
+       "gap": 16.13,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 30.13,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 31.63,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 125,
@@ -9254,7 +12374,50 @@
      "rank": 38,
      "of": 95,
      "band_rank": 38,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": false,
+       "gap": 6.26,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.39",
+       "met": false,
+       "gap": 16.66,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:03.99",
+       "met": false,
+       "gap": 22.06,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 31.26,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 32.26,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 129,
@@ -9262,7 +12425,26 @@
      "rank": 33,
      "of": 89,
      "band_rank": 33,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:31.79",
+       "met": false,
+       "gap": 3.04,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 15.54,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9284,7 +12466,9 @@
      "rank": 114,
      "of": 117,
      "band_rank": 114,
-     "band_of": 117
+     "band_of": 117,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 81,
@@ -9292,7 +12476,9 @@
      "rank": 85,
      "of": 91,
      "band_rank": 85,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 100,
+     "cuts": []
     },
     {
      "event": 121,
@@ -9300,7 +12486,9 @@
      "rank": 82,
      "of": 89,
      "band_rank": 82,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9322,7 +12510,50 @@
      "rank": 12,
      "of": 60,
      "band_rank": 3,
-     "band_of": 30
+     "band_of": 30,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:29.69",
+       "met": true,
+       "gap": -4.69,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 5.01,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.39",
+       "met": false,
+       "gap": 14.61,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 26.61,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 28.01,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 39,
@@ -9330,7 +12561,50 @@
      "rank": 12,
      "of": 42,
      "band_rank": 4,
-     "band_of": 22
+     "band_of": 22,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.39",
+       "met": true,
+       "gap": -1.92,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:13.99",
+       "met": false,
+       "gap": 3.48,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:07.89",
+       "met": false,
+       "gap": 9.58,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 17.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.29",
+       "met": false,
+       "gap": 18.18,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 43,
@@ -9338,7 +12612,26 @@
      "rank": 23,
      "of": 63,
      "band_rank": 6,
-     "band_of": 32
+     "band_of": 32,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "40.29",
+       "met": false,
+       "gap": 2.29,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "35.69",
+       "met": false,
+       "gap": 6.89,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 79,
@@ -9346,7 +12639,50 @@
      "rank": 13,
      "of": 102,
      "band_rank": 3,
-     "band_of": 45
+     "band_of": 45,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "31.09",
+       "met": true,
+       "gap": -1.7,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": true,
+       "gap": -0.6,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 1.9,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 4.1,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 4.6,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 87,
@@ -9354,7 +12690,26 @@
      "rank": 50,
      "of": 101,
      "band_rank": 16,
-     "band_of": 43
+     "band_of": 43,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 2.48,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 6.48,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 119,
@@ -9362,7 +12717,26 @@
      "rank": 2,
      "of": 74,
      "band_rank": 1,
-     "band_of": 32
+     "band_of": 32,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.59",
+       "met": true,
+       "gap": -4.05,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.29",
+       "met": false,
+       "gap": 0.25,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 127,
@@ -9370,7 +12744,50 @@
      "rank": 6,
      "of": 77,
      "band_rank": 2,
-     "band_of": 28
+     "band_of": 28,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": true,
+       "gap": -5.94,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:03.99",
+       "met": true,
+       "gap": -1.84,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.49",
+       "met": false,
+       "gap": 1.66,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 7.36,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 8.36,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 131,
@@ -9378,7 +12795,26 @@
      "rank": 3,
      "of": 65,
      "band_rank": 1,
-     "band_of": 34
+     "band_of": 34,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.19",
+       "met": true,
+       "gap": -5.4,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 3.2,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9404,7 +12840,50 @@
      "rank": 57,
      "of": 69,
      "band_rank": 57,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:14.19",
+       "met": false,
+       "gap": 8.15,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:05.69",
+       "met": false,
+       "gap": 16.65,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:02.99",
+       "met": false,
+       "gap": 19.35,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 21.35,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 22.85,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 59,
@@ -9412,7 +12891,50 @@
      "rank": 43,
      "of": 57,
      "band_rank": 43,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:33.19",
+       "met": false,
+       "gap": 26.53,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:20.39",
+       "met": false,
+       "gap": 39.33,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:17.49",
+       "met": false,
+       "gap": 42.23,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:15.49",
+       "met": false,
+       "gap": 44.23,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:10.99",
+       "met": false,
+       "gap": 48.73,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 67,
@@ -9420,7 +12942,18 @@
      "rank": 39,
      "of": 57,
      "band_rank": 39,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "34.59",
+       "met": false,
+       "gap": 6.15,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9442,7 +12975,42 @@
      "rank": 22,
      "of": 91,
      "band_rank": 22,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:10.59",
+       "met": true,
+       "gap": -9.97,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:01.99",
+       "met": true,
+       "gap": -1.37,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 2.23,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 3.63,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -9450,7 +13018,42 @@
      "rank": 9,
      "of": 120,
      "band_rank": 9,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -3.09,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": true,
+       "gap": -1.29,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": true,
+       "gap": -0.49,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 0.01,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 69,
@@ -9458,7 +13061,9 @@
      "rank": 6,
      "of": 59,
      "band_rank": 6,
-     "band_of": 59
+     "band_of": 59,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9480,7 +13085,50 @@
      "rank": 35,
      "of": 76,
      "band_rank": 12,
-     "band_of": 39
+     "band_of": 39,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "30.69",
+       "met": false,
+       "gap": 0.7,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 2.4,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 3.9,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 8.6,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 9.3,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 84,
@@ -9488,7 +13136,50 @@
      "rank": 40,
      "of": 66,
      "band_rank": 19,
-     "band_of": 35
+     "band_of": 35,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.29",
+       "met": false,
+       "gap": 10.0,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 15.3,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.49",
+       "met": false,
+       "gap": 20.8,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 34.9,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 37.6,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 88,
@@ -9496,7 +13187,26 @@
      "rank": 40,
      "of": 76,
      "band_rank": 12,
-     "band_of": 37
+     "band_of": 37,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 2.19,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.79",
+       "met": false,
+       "gap": 6.49,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 120,
@@ -9504,7 +13214,26 @@
      "rank": 33,
      "of": 48,
      "band_rank": 14,
-     "band_of": 26
+     "band_of": 26,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.69",
+       "met": false,
+       "gap": 4.31,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.49",
+       "met": false,
+       "gap": 8.51,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 128,
@@ -9512,7 +13241,50 @@
      "rank": 35,
      "of": 56,
      "band_rank": 12,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:06.69",
+       "met": false,
+       "gap": 6.48,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:02.99",
+       "met": false,
+       "gap": 10.18,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 12.98,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 23.68,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 24.98,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 132,
@@ -9520,7 +13292,26 @@
      "rank": 25,
      "of": 51,
      "band_rank": 10,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 3.77,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:09.09",
+       "met": false,
+       "gap": 12.57,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -9537,7 +13328,50 @@
      "rank": 18,
      "of": 52,
      "band_rank": 18,
-     "band_of": 52
+     "band_of": 52,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:21.39",
+       "met": false,
+       "gap": 2.59,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.49",
+       "met": false,
+       "gap": 13.49,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:09.69",
+       "met": false,
+       "gap": 14.29,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.69",
+       "met": false,
+       "gap": 21.29,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 26.19,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 68,
@@ -9545,7 +13379,18 @@
      "rank": 26,
      "of": 63,
      "band_rank": 26,
-     "band_of": 63
+     "band_of": 63,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.69",
+       "met": false,
+       "gap": 4.27,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 72,
@@ -9553,7 +13398,50 @@
      "rank": 22,
      "of": 34,
      "band_rank": 22,
-     "band_of": 34
+     "band_of": 34,
+     "dist": 500,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "5:39.39",
+       "met": false,
+       "gap": 23.84,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "5:15.19",
+       "met": false,
+       "gap": 48.04,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "5:12.89",
+       "met": false,
+       "gap": 50.34,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "4:55.89",
+       "met": false,
+       "gap": 67.34,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "4:46.99",
+       "met": false,
+       "gap": 76.24,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 100,
@@ -9561,7 +13449,50 @@
      "rank": 40,
      "of": 92,
      "band_rank": 40,
-     "band_of": 92
+     "band_of": 92,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "59.49",
+       "met": true,
+       "gap": -0.13,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "53.09",
+       "met": false,
+       "gap": 6.27,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "52.99",
+       "met": false,
+       "gap": 6.37,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 9.87,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 11.17,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 104,
@@ -9569,7 +13500,50 @@
      "rank": 18,
      "of": 44,
      "band_rank": 18,
-     "band_of": 44
+     "band_of": 44,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:45.59",
+       "met": true,
+       "gap": -4.81,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:37.59",
+       "met": false,
+       "gap": 3.19,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:30.79",
+       "met": false,
+       "gap": 9.99,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:19.49",
+       "met": false,
+       "gap": 21.29,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:11.99",
+       "met": false,
+       "gap": 28.79,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -9577,7 +13551,18 @@
      "rank": 37,
      "of": 83,
      "band_rank": 37,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": false,
+       "gap": 3.3,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9599,7 +13584,42 @@
      "rank": 45,
      "of": 64,
      "band_rank": 45,
-     "band_of": 64
+     "band_of": 64,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:01.09",
+       "met": false,
+       "gap": 0.29,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.49",
+       "met": false,
+       "gap": 1.89,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 6.99,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 8.59,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 22,
@@ -9607,7 +13627,42 @@
      "rank": 58,
      "of": 77,
      "band_rank": 58,
-     "band_of": 77
+     "band_of": 77,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:59.39",
+       "met": false,
+       "gap": 2.29,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:54.99",
+       "met": false,
+       "gap": 6.69,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:48.59",
+       "met": false,
+       "gap": 13.09,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:45.19",
+       "met": false,
+       "gap": 16.49,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 62,
@@ -9615,7 +13670,42 @@
      "rank": 43,
      "of": 53,
      "band_rank": 43,
-     "band_of": 53
+     "band_of": 53,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:15.69",
+       "met": false,
+       "gap": 8.22,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:07.99",
+       "met": false,
+       "gap": 15.92,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.69",
+       "met": false,
+       "gap": 21.22,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 26.12,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 70,
@@ -9623,7 +13713,9 @@
      "rank": 31,
      "of": 50,
      "band_rank": 31,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 102,
@@ -9631,7 +13723,42 @@
      "rank": 49,
      "of": 86,
      "band_rank": 49,
-     "band_of": 86
+     "band_of": 86,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "54.49",
+       "met": true,
+       "gap": -1.59,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "51.89",
+       "met": false,
+       "gap": 1.01,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 3.41,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 4.71,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 114,
@@ -9639,7 +13766,9 @@
      "rank": 25,
      "of": 67,
      "band_rank": 25,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9665,7 +13794,50 @@
      "rank": 20,
      "of": 67,
      "band_rank": 20,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.29",
+       "met": true,
+       "gap": -4.44,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:01.69",
+       "met": false,
+       "gap": 4.16,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.39",
+       "met": false,
+       "gap": 5.46,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 10.26,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 11.96,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 64,
@@ -9673,7 +13845,50 @@
      "rank": 35,
      "of": 95,
      "band_rank": 35,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.39",
+       "met": true,
+       "gap": -1.07,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "24.49",
+       "met": false,
+       "gap": 1.83,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "24.39",
+       "met": false,
+       "gap": 1.93,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 3.53,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 4.23,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 96,
@@ -9681,7 +13896,50 @@
      "rank": 15,
      "of": 20,
      "band_rank": 15,
-     "band_of": 20
+     "band_of": 20,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:25.90",
+       "met": false,
+       "gap": 3.72,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:18.39",
+       "met": false,
+       "gap": 11.23,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:14.99",
+       "met": false,
+       "gap": 14.63,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.59",
+       "met": false,
+       "gap": 27.03,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 31.83,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -9689,7 +13947,18 @@
      "rank": 12,
      "of": 83,
      "band_rank": 12,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": false,
+       "gap": 0.11,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -9706,7 +13975,42 @@
      "rank": 20,
      "of": 64,
      "band_rank": 20,
-     "band_of": 64
+     "band_of": 64,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:01.09",
+       "met": true,
+       "gap": -4.79,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "59.49",
+       "met": true,
+       "gap": -3.19,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 1.91,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 3.51,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 22,
@@ -9714,7 +14018,42 @@
      "rank": 49,
      "of": 77,
      "band_rank": 49,
-     "band_of": 77
+     "band_of": 77,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:59.39",
+       "met": true,
+       "gap": -0.44,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:54.99",
+       "met": false,
+       "gap": 3.96,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:48.59",
+       "met": false,
+       "gap": 10.36,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:45.19",
+       "met": false,
+       "gap": 13.76,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 102,
@@ -9722,7 +14061,42 @@
      "rank": 57,
      "of": 86,
      "band_rank": 57,
-     "band_of": 86
+     "band_of": 86,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "54.49",
+       "met": true,
+       "gap": -0.72,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "51.89",
+       "met": false,
+       "gap": 1.88,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 4.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 5.58,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 114,
@@ -9730,7 +14104,9 @@
      "rank": 22,
      "of": 67,
      "band_rank": 22,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9752,7 +14128,42 @@
      "rank": 49,
      "of": 89,
      "band_rank": 49,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.19",
+       "met": true,
+       "gap": -4.24,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:04.99",
+       "met": false,
+       "gap": 0.96,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 4.96,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 6.46,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -9760,7 +14171,42 @@
      "rank": 45,
      "of": 120,
      "band_rank": 45,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -1.62,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 0.18,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 0.98,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 1.48,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 101,
@@ -9768,7 +14214,42 @@
      "rank": 58,
      "of": 115,
      "band_rank": 58,
-     "band_of": 115
+     "band_of": 115,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:00.19",
+       "met": true,
+       "gap": -1.98,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "56.59",
+       "met": false,
+       "gap": 1.62,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 3.42,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 4.42,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 113,
@@ -9776,7 +14257,9 @@
      "rank": 46,
      "of": 91,
      "band_rank": 46,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9798,7 +14281,26 @@
      "rank": 19,
      "of": 68,
      "band_rank": 19,
-     "band_of": 68
+     "band_of": 68,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "43.19",
+       "met": true,
+       "gap": -0.83,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "36.09",
+       "met": false,
+       "gap": 6.27,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 38,
@@ -9806,7 +14308,50 @@
      "rank": 24,
      "of": 48,
      "band_rank": 24,
-     "band_of": 48
+     "band_of": 48,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:50.19",
+       "met": false,
+       "gap": 16.06,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:29.39",
+       "met": false,
+       "gap": 36.86,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:16.99",
+       "met": false,
+       "gap": 49.26,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:48.59",
+       "met": false,
+       "gap": 77.66,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:45.19",
+       "met": false,
+       "gap": 81.06,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 46,
@@ -9814,7 +14359,26 @@
      "rank": 22,
      "of": 55,
      "band_rank": 22,
-     "band_of": 55
+     "band_of": 55,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "47.49",
+       "met": false,
+       "gap": 5.19,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.59",
+       "met": false,
+       "gap": 11.09,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 78,
@@ -9822,7 +14386,50 @@
      "rank": 25,
      "of": 94,
      "band_rank": 25,
-     "band_of": 94
+     "band_of": 94,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.99",
+       "met": true,
+       "gap": -0.7,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.99",
+       "met": false,
+       "gap": 3.3,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "28.99",
+       "met": false,
+       "gap": 5.3,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 11.5,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 12.2,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 82,
@@ -9830,7 +14437,50 @@
      "rank": 36,
      "of": 68,
      "band_rank": 36,
-     "band_of": 68
+     "band_of": 68,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:41.99",
+       "met": false,
+       "gap": 14.14,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:30.59",
+       "met": false,
+       "gap": 25.54,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 33.14,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 52.74,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 55.44,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 86,
@@ -9838,7 +14488,9 @@
      "rank": 68,
      "of": 79,
      "band_rank": 68,
-     "band_of": 79
+     "band_of": 79,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -9864,7 +14516,50 @@
      "rank": 78,
      "of": 102,
      "band_rank": 49,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "31.09",
+       "met": false,
+       "gap": 3.04,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 4.14,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 6.64,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 8.84,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 9.34,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 83,
@@ -9872,7 +14567,50 @@
      "rank": 70,
      "of": 80,
      "band_rank": 45,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.69",
+       "met": false,
+       "gap": 19.13,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 24.83,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 29.93,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 37.33,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 39.63,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 87,
@@ -9880,7 +14618,26 @@
      "rank": 53,
      "of": 101,
      "band_rank": 37,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 3.06,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 7.06,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 119,
@@ -9888,7 +14645,26 @@
      "rank": 63,
      "of": 74,
      "band_rank": 37,
-     "band_of": 42
+     "band_of": 42,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.59",
+       "met": false,
+       "gap": 8.8,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.29",
+       "met": false,
+       "gap": 13.1,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 123,
@@ -9896,7 +14672,50 @@
      "rank": 39,
      "of": 55,
      "band_rank": 29,
-     "band_of": 34
+     "band_of": 34,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 10.75,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:14.99",
+       "met": false,
+       "gap": 15.05,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.49",
+       "met": false,
+       "gap": 21.55,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 29.05,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 30.55,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 127,
@@ -9904,7 +14723,50 @@
      "rank": 61,
      "of": 77,
      "band_rank": 43,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": false,
+       "gap": 10.45,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:03.99",
+       "met": false,
+       "gap": 14.55,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.49",
+       "met": false,
+       "gap": 18.05,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 23.75,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 24.75,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9926,7 +14788,50 @@
      "rank": 79,
      "of": 102,
      "band_rank": 50,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "31.09",
+       "met": false,
+       "gap": 3.54,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 4.64,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.49",
+       "met": false,
+       "gap": 7.14,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 9.34,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 9.84,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 83,
@@ -9934,7 +14839,50 @@
      "rank": 65,
      "of": 80,
      "band_rank": 44,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.69",
+       "met": false,
+       "gap": 16.39,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 22.09,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 27.19,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 34.59,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 36.89,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 87,
@@ -9942,7 +14890,26 @@
      "rank": 41,
      "of": 101,
      "band_rank": 31,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 1.74,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 5.74,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 119,
@@ -9950,7 +14917,26 @@
      "rank": 41,
      "of": 74,
      "band_rank": 27,
-     "band_of": 42
+     "band_of": 42,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "34.59",
+       "met": false,
+       "gap": 3.03,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "30.29",
+       "met": false,
+       "gap": 7.33,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 123,
@@ -9958,7 +14944,50 @@
      "rank": 24,
      "of": 55,
      "band_rank": 19,
-     "band_of": 34
+     "band_of": 34,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.29",
+       "met": false,
+       "gap": 2.67,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:14.99",
+       "met": false,
+       "gap": 6.97,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.49",
+       "met": false,
+       "gap": 13.47,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 20.97,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 22.47,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 131,
@@ -9966,7 +14995,26 @@
      "rank": 32,
      "of": 65,
      "band_rank": 19,
-     "band_of": 31
+     "band_of": 31,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.19",
+       "met": false,
+       "gap": 6.49,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 15.09,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -9988,7 +15036,50 @@
      "rank": 31,
      "of": 57,
      "band_rank": 31,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:33.19",
+       "met": false,
+       "gap": 12.85,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:20.39",
+       "met": false,
+       "gap": 25.65,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:17.49",
+       "met": false,
+       "gap": 28.55,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:15.49",
+       "met": false,
+       "gap": 30.55,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:10.99",
+       "met": false,
+       "gap": 35.05,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 63,
@@ -9996,7 +15087,50 @@
      "rank": 42,
      "of": 89,
      "band_rank": 42,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "29.29",
+       "met": true,
+       "gap": -0.35,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.69",
+       "met": false,
+       "gap": 2.25,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "25.89",
+       "met": false,
+       "gap": 3.05,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 3.65,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 4.15,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 67,
@@ -10004,7 +15138,18 @@
      "rank": 25,
      "of": 57,
      "band_rank": 25,
-     "band_of": 57
+     "band_of": 57,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "34.59",
+       "met": false,
+       "gap": 3.31,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10026,7 +15171,42 @@
      "rank": 58,
      "of": 77,
      "band_rank": 58,
-     "band_of": 77
+     "band_of": 77,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:26.99",
+       "met": false,
+       "gap": 4.74,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:18.59",
+       "met": false,
+       "gap": 13.14,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:15.49",
+       "met": false,
+       "gap": 16.24,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:10.99",
+       "met": false,
+       "gap": 20.74,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -10034,7 +15214,42 @@
      "rank": 68,
      "of": 120,
      "band_rank": 68,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -1.14,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 0.66,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 1.46,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 1.96,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 69,
@@ -10042,7 +15257,9 @@
      "rank": 25,
      "of": 59,
      "band_rank": 25,
-     "band_of": 59
+     "band_of": 59,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -10064,7 +15281,9 @@
      "rank": 15,
      "of": 73,
      "band_rank": 15,
-     "band_of": 73
+     "band_of": 73,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 29,
@@ -10072,7 +15291,42 @@
      "rank": 10,
      "of": 26,
      "band_rank": 10,
-     "band_of": 26
+     "band_of": 26,
+     "dist": 400,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "5:04.99",
+       "met": true,
+       "gap": -10.77,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "4:52.99",
+       "met": false,
+       "gap": 1.23,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "4:48.99",
+       "met": false,
+       "gap": 5.23,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "4:38.99",
+       "met": false,
+       "gap": 15.23,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10094,7 +15348,42 @@
      "rank": 19,
      "of": 77,
      "band_rank": 19,
-     "band_of": 77
+     "band_of": 77,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:26.99",
+       "met": true,
+       "gap": -9.94,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:18.59",
+       "met": true,
+       "gap": -1.54,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:15.49",
+       "met": false,
+       "gap": 1.56,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:10.99",
+       "met": false,
+       "gap": 6.06,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -10102,7 +15391,42 @@
      "rank": 16,
      "of": 120,
      "band_rank": 16,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -2.56,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": true,
+       "gap": -0.76,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 0.04,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 0.54,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -10119,7 +15443,50 @@
      "rank": 4,
      "of": 49,
      "band_rank": 4,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:12.79",
+       "met": true,
+       "gap": -12.13,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:04.69",
+       "met": true,
+       "gap": -4.03,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:02.39",
+       "met": true,
+       "gap": -1.73,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 0.47,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.29",
+       "met": false,
+       "gap": 1.37,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 23,
@@ -10127,7 +15494,18 @@
      "rank": 3,
      "of": 66,
      "band_rank": 3,
-     "band_of": 66
+     "band_of": 66,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "29.79",
+       "met": true,
+       "gap": -1.23,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 55,
@@ -10135,7 +15513,50 @@
      "rank": 3,
      "of": 69,
      "band_rank": 3,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:14.19",
+       "met": true,
+       "gap": -13.44,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:05.69",
+       "met": true,
+       "gap": -4.94,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:02.99",
+       "met": true,
+       "gap": -2.24,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": true,
+       "gap": -0.24,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 1.26,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 63,
@@ -10143,7 +15564,50 @@
      "rank": 11,
      "of": 89,
      "band_rank": 11,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "29.29",
+       "met": true,
+       "gap": -2.72,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.69",
+       "met": true,
+       "gap": -0.12,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "25.89",
+       "met": false,
+       "gap": 0.68,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 1.28,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 1.78,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 95,
@@ -10151,7 +15615,50 @@
      "rank": 3,
      "of": 15,
      "band_rank": 3,
-     "band_of": 15
+     "band_of": 15,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:38.90",
+       "met": true,
+       "gap": -21.47,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:26.49",
+       "met": true,
+       "gap": -9.06,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:22.99",
+       "met": true,
+       "gap": -5.56,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:20.99",
+       "met": true,
+       "gap": -3.56,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:12.39",
+       "met": false,
+       "gap": 5.04,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 111,
@@ -10159,7 +15666,18 @@
      "rank": 9,
      "of": 75,
      "band_rank": 9,
-     "band_of": 75
+     "band_of": 75,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "29.39",
+       "met": true,
+       "gap": -1.34,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10185,7 +15703,50 @@
      "rank": 6,
      "of": 56,
      "band_rank": 6,
-     "band_of": 56
+     "band_of": 56,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": true,
+       "gap": -10.7,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:00.69",
+       "met": true,
+       "gap": -3.3,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "59.19",
+       "met": true,
+       "gap": -1.8,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 3.0,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 4.6,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 24,
@@ -10193,7 +15754,18 @@
      "rank": 3,
      "of": 65,
      "band_rank": 3,
-     "band_of": 65
+     "band_of": 65,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "28.19",
+       "met": true,
+       "gap": -1.32,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 56,
@@ -10201,7 +15773,50 @@
      "rank": 4,
      "of": 67,
      "band_rank": 4,
-     "band_of": 67
+     "band_of": 67,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.29",
+       "met": true,
+       "gap": -13.0,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:01.69",
+       "met": true,
+       "gap": -4.4,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.39",
+       "met": true,
+       "gap": -3.1,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "55.59",
+       "met": false,
+       "gap": 1.7,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.89",
+       "met": false,
+       "gap": 3.4,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 64,
@@ -10209,7 +15824,50 @@
      "rank": 21,
      "of": 95,
      "band_rank": 21,
-     "band_of": 95
+     "band_of": 95,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.39",
+       "met": true,
+       "gap": -1.91,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "24.49",
+       "met": false,
+       "gap": 0.99,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "24.39",
+       "met": false,
+       "gap": 1.09,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 2.69,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 3.39,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 96,
@@ -10217,7 +15875,50 @@
      "rank": 8,
      "of": 20,
      "band_rank": 8,
-     "band_of": 20
+     "band_of": 20,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:25.90",
+       "met": true,
+       "gap": -11.82,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:18.39",
+       "met": true,
+       "gap": -4.31,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:14.99",
+       "met": true,
+       "gap": -0.91,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:02.59",
+       "met": false,
+       "gap": 11.49,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:57.79",
+       "met": false,
+       "gap": 16.29,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 112,
@@ -10225,7 +15926,18 @@
      "rank": 5,
      "of": 83,
      "band_rank": 5,
-     "band_of": 83
+     "band_of": 83,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "27.19",
+       "met": true,
+       "gap": -1.16,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10247,7 +15959,50 @@
      "rank": 33,
      "of": 50,
      "band_rank": 33,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:19.79",
+       "met": false,
+       "gap": 2.36,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:11.79",
+       "met": false,
+       "gap": 10.36,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 13.56,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": false,
+       "gap": 18.76,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 21.46,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 24,
@@ -10255,7 +16010,18 @@
      "rank": 31,
      "of": 65,
      "band_rank": 31,
-     "band_of": 65
+     "band_of": 65,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "28.19",
+       "met": false,
+       "gap": 4.25,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 100,
@@ -10263,7 +16029,50 @@
      "rank": 57,
      "of": 92,
      "band_rank": 57,
-     "band_of": 92
+     "band_of": 92,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "59.49",
+       "met": false,
+       "gap": 3.89,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "53.09",
+       "met": false,
+       "gap": 10.29,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "52.99",
+       "met": false,
+       "gap": 10.39,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "49.49",
+       "met": false,
+       "gap": 13.89,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "48.19",
+       "met": false,
+       "gap": 15.19,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 104,
@@ -10271,7 +16080,50 @@
      "rank": 35,
      "of": 44,
      "band_rank": 35,
-     "band_of": 44
+     "band_of": 44,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:45.59",
+       "met": false,
+       "gap": 46.25,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:37.59",
+       "met": false,
+       "gap": 54.25,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:30.79",
+       "met": false,
+       "gap": 61.05,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:19.49",
+       "met": false,
+       "gap": 72.35,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:11.99",
+       "met": false,
+       "gap": 79.85,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 108,
@@ -10279,7 +16131,50 @@
      "rank": 22,
      "of": 39,
      "band_rank": 22,
-     "band_of": 39
+     "band_of": 39,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:24.99",
+       "met": false,
+       "gap": 10.27,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:13.39",
+       "met": false,
+       "gap": 21.87,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.19",
+       "met": false,
+       "gap": 25.07,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:01.19",
+       "met": false,
+       "gap": 34.07,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 38.27,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -10296,7 +16191,42 @@
      "rank": 3,
      "of": 53,
      "band_rank": 3,
-     "band_of": 53
+     "band_of": 53,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:11.79",
+       "met": true,
+       "gap": -10.97,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:10.99",
+       "met": true,
+       "gap": -10.17,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:03.39",
+       "met": true,
+       "gap": -2.57,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:00.69",
+       "met": false,
+       "gap": 0.13,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 66,
@@ -10304,7 +16234,42 @@
      "rank": 20,
      "of": 96,
      "band_rank": 20,
-     "band_of": 96
+     "band_of": 96,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "25.09",
+       "met": true,
+       "gap": -2.09,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "23.79",
+       "met": true,
+       "gap": -0.79,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "22.79",
+       "met": false,
+       "gap": 0.21,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "22.09",
+       "met": false,
+       "gap": 0.91,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 70,
@@ -10312,7 +16277,9 @@
      "rank": 4,
      "of": 50,
      "band_rank": 4,
-     "band_of": 50
+     "band_of": 50,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -10334,7 +16301,42 @@
      "rank": 31,
      "of": 89,
      "band_rank": 31,
-     "band_of": 89
+     "band_of": 89,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:10.19",
+       "met": true,
+       "gap": -6.71,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:04.99",
+       "met": true,
+       "gap": -1.51,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:00.99",
+       "met": false,
+       "gap": 2.49,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "59.49",
+       "met": false,
+       "gap": 3.99,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 65,
@@ -10342,7 +16344,42 @@
      "rank": 61,
      "of": 120,
      "band_rank": 61,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": true,
+       "gap": -1.26,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 0.54,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 1.34,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 1.84,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 69,
@@ -10350,7 +16387,9 @@
      "rank": 40,
      "of": 59,
      "band_rank": 40,
-     "band_of": 59
+     "band_of": 59,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": []
@@ -10367,7 +16406,50 @@
      "rank": 15,
      "of": 40,
      "band_rank": 13,
-     "band_of": 27
+     "band_of": 27,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:46.69",
+       "met": true,
+       "gap": -1.19,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:39.99",
+       "met": false,
+       "gap": 5.51,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:27.09",
+       "met": false,
+       "gap": 18.41,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:12.79",
+       "met": false,
+       "gap": 32.71,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:07.99",
+       "met": false,
+       "gap": 37.51,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 35,
@@ -10375,7 +16457,50 @@
      "rank": 18,
      "of": 60,
      "band_rank": 14,
-     "band_of": 30
+     "band_of": 30,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:29.69",
+       "met": true,
+       "gap": -0.27,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 9.43,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:10.39",
+       "met": false,
+       "gap": 19.03,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 31.03,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 32.43,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 83,
@@ -10383,7 +16508,50 @@
      "rank": 34,
      "of": 80,
      "band_rank": 27,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:28.69",
+       "met": false,
+       "gap": 7.85,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:22.99",
+       "met": false,
+       "gap": 13.55,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:17.89",
+       "met": false,
+       "gap": 18.65,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:10.49",
+       "met": false,
+       "gap": 26.05,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:08.19",
+       "met": false,
+       "gap": 28.35,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 87,
@@ -10391,7 +16559,26 @@
      "rank": 44,
      "of": 101,
      "band_rank": 33,
-     "band_of": 58
+     "band_of": 58,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "36.09",
+       "met": false,
+       "gap": 1.89,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "32.09",
+       "met": false,
+       "gap": 5.89,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 117,
@@ -10399,7 +16586,50 @@
      "rank": 11,
      "of": 23,
      "band_rank": 9,
-     "band_of": 16
+     "band_of": 16,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "3:11.09",
+       "met": false,
+       "gap": 10.77,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "3:02.99",
+       "met": false,
+       "gap": 18.87,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:48.99",
+       "met": false,
+       "gap": 32.87,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "2:36.29",
+       "met": false,
+       "gap": 45.57,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "2:28.59",
+       "met": false,
+       "gap": 53.27,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 127,
@@ -10407,7 +16637,50 @@
      "rank": 33,
      "of": 77,
      "band_rank": 26,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": false,
+       "gap": 1.7,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:03.99",
+       "met": false,
+       "gap": 5.8,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:00.49",
+       "met": false,
+       "gap": 9.3,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 15.0,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 16.0,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 131,
@@ -10415,7 +16688,26 @@
      "rank": 37,
      "of": 65,
      "band_rank": 23,
-     "band_of": 31
+     "band_of": 31,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:17.19",
+       "met": false,
+       "gap": 7.4,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "1:08.59",
+       "met": false,
+       "gap": 16.0,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10437,7 +16729,18 @@
      "rank": 2,
      "of": 75,
      "band_rank": 2,
-     "band_of": 75
+     "band_of": 75,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "29.39",
+       "met": true,
+       "gap": -3.05,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": []
@@ -10454,7 +16757,50 @@
      "rank": 6,
      "of": 47,
      "band_rank": 6,
-     "band_of": 47
+     "band_of": 47,
+     "dist": 200,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "2:54.39",
+       "met": true,
+       "gap": -14.92,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "2:34.29",
+       "met": false,
+       "gap": 5.18,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "2:19.99",
+       "met": false,
+       "gap": 19.48,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "1:58.39",
+       "met": false,
+       "gap": 41.08,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "1:56.99",
+       "met": false,
+       "gap": 42.48,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 45,
@@ -10462,7 +16808,26 @@
      "rank": 41,
      "of": 69,
      "band_rank": 41,
-     "band_of": 69
+     "band_of": 69,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "46.49",
+       "met": false,
+       "gap": 11.08,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "41.69",
+       "met": false,
+       "gap": 15.88,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 77,
@@ -10470,7 +16835,50 @@
      "rank": 49,
      "of": 117,
      "band_rank": 49,
-     "band_of": 117
+     "band_of": 117,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "35.69",
+       "met": false,
+       "gap": 3.26,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "31.29",
+       "met": false,
+       "gap": 7.66,
+       "provisional": false
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "29.99",
+       "met": false,
+       "gap": 8.96,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 13.66,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 14.16,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 85,
@@ -10478,7 +16886,26 @@
      "rank": 69,
      "of": 102,
      "band_rank": 69,
-     "band_of": 102
+     "band_of": 102,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "42.39",
+       "met": false,
+       "gap": 15.11,
+       "provisional": true
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "35.39",
+       "met": false,
+       "gap": 22.11,
+       "provisional": false
+      }
+     ]
     }
    ],
    "relays": [
@@ -10500,7 +16927,42 @@
      "rank": 99,
      "of": 120,
      "band_rank": 99,
-     "band_of": 120
+     "band_of": 120,
+     "dist": 50,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "27.89",
+       "met": false,
+       "gap": 0.89,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "26.09",
+       "met": false,
+       "gap": 2.69,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "25.29",
+       "met": false,
+       "gap": 3.49,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "24.79",
+       "met": false,
+       "gap": 3.99,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 69,
@@ -10508,7 +16970,9 @@
      "rank": 39,
      "of": 59,
      "band_rank": 39,
-     "band_of": 59
+     "band_of": 59,
+     "dist": 50,
+     "cuts": []
     },
     {
      "event": 101,
@@ -10516,7 +16980,42 @@
      "rank": 84,
      "of": 115,
      "band_rank": 84,
-     "band_of": 115
+     "band_of": 115,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:00.19",
+       "met": false,
+       "gap": 0.53,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "56.59",
+       "met": false,
+       "gap": 4.13,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.79",
+       "met": false,
+       "gap": 5.93,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "53.79",
+       "met": false,
+       "gap": 6.93,
+       "provisional": false
+      }
+     ]
     },
     {
      "event": 105,
@@ -10524,7 +17023,9 @@
      "rank": 49,
      "of": 49,
      "band_rank": 49,
-     "band_of": 49
+     "band_of": 49,
+     "dist": 200,
+     "cuts": []
     },
     {
      "event": 113,
@@ -10532,7 +17033,9 @@
      "rank": 77,
      "of": 91,
      "band_rank": 77,
-     "band_of": 91
+     "band_of": 91,
+     "dist": 50,
+     "cuts": []
     }
    ],
    "relays": [
@@ -10891,6 +17394,38 @@
      "id": "VABR|huffman|remington|13"
     }
    ]
+  }
+ ],
+ "standards": [
+  {
+   "label": "YOTA",
+   "name": "2026 YOTA Capital Classic",
+   "note": "Meet entry standards",
+   "provisional": null
+  },
+  {
+   "label": "USRY",
+   "name": "Upper Southeast Regional YMCA (2026 cuts)",
+   "note": "2027 cuts not out yet; using 2026, expected to be similar",
+   "provisional": true
+  },
+  {
+   "label": "VA AG",
+   "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+   "note": "Version updated 10/22/2025 (adds 13-14 50 back/breast/fly). 1000/1650 are 11-14 events.",
+   "provisional": null
+  },
+  {
+   "label": "VSI Sr",
+   "name": "VSI Senior Champs 2025\u20132028",
+   "note": null,
+   "provisional": null
+  },
+  {
+   "label": "Y Nats",
+   "name": "2027 YMCA Short Course Nationals",
+   "note": null,
+   "provisional": null
   }
  ]
 }
