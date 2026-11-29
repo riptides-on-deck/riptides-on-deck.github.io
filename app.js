@@ -151,7 +151,7 @@
     const ci = checkinFor(it);
     return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
       <div class="d">Seed <b>${esc(en.seed)}</b> · seeded ${ord(en.rank)} of ${en.of}</div>${note}
-      <div class="tags">${spotTags(it)}${ci ? ` <span class="pill est">${esc(ci.replace(/^.*?: /, "Positive check-in: "))}</span>` : ""}</div>
+      <div class="tags">${spotTags(it)}${ci ? ` <span class="pill" title="${esc(ci)}">Coach check-in if required</span>` : ""}</div>
       ${en.cuts && en.cuts.length ? `<div class="tags cuts">${cutChips(en, e)}</div>` : ""}</div></div>`;
   }
 
@@ -170,8 +170,7 @@
     const bySess = new Map();
     for (const it of dayItems) { if (!bySess.has(it.session)) bySess.set(it.session, []); bySess.get(it.session).push(it); }
     const order = [...bySess.keys()].sort((a, b) => Math.min(...bySess.get(a).map(i => i.t)) - Math.min(...bySess.get(b).map(i => i.t)));
-    const ciDay = dayItems.some(i => checkinFor(i));
-    let html = ciDay ? `<div class="status">${esc(M.meet.checkin[String(d)] || "")} (distance events)</div>` : "";
+    let html = "";  // no check-in banner for parents: coaches do positive check-in
     for (const sid of order) {
       const list = bySess.get(sid).sort((a, b) => a.t - b.t);
       const maybeOnly = list.every(i => !i.definite);
@@ -208,7 +207,7 @@
     const d = +state.day, di = items.filter(i => i.day === d);
     // Finals watch only for meets that have prelims/finals; timed-finals meets don't get the tab
     const hasFinals = Object.values(M.events).some(e => e.type === "prelim_final" && e.final);
-    const tabs = [["schedule", "Schedule"], ...(hasFinals ? [["finals", "Finals watch"]] : []), ["relays", "Relays"], ["checkin", "Check-in list"]];
+    const tabs = [["schedule", "Schedule"], ...(hasFinals ? [["finals", "Finals watch"]] : []), ["relays", "Relays"], ["checkin", "Possible check-ins"]];
     if (!tabs.some(([k]) => k === state.teamTab)) state.teamTab = "schedule";
     let html = `<div class="sub-tabs">${tabs.map(([k, l]) => `<button data-tt="${k}" class="${state.teamTab === k ? "on" : ""}">${l}</button>`).join("")}</div>`;
 

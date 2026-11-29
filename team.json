@@ -3,7 +3,7 @@
   "team_name": "VABR Riptides",
   "site_name": "VABR Riptides On Deck",
   "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
-  "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer; 400 free and longer in meters). Coach confirms; swimmers not checked in are not seeded.",
+  "checkin_note": "Coaches typically do positive check-in for distance events (400 IM, 500 free and longer). Whether it's required depends on the meet and session; coaches confirm. Nothing for parents to do.",
   "notes": [
     "Warm-up times are pool-open times from the meet invite. Club warm-up slots and lanes come from the host by email.",
     "All times of day are estimates from the host's timeline. Heats and lanes appear only once the host posts heat sheets and the coach uploads them.",
