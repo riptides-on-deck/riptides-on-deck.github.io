@@ -103,5 +103,5 @@ table.arm td.big{font-weight:700;font-size:16px}
 }
 .relay-note{display:block;font-size:12px;font-style:italic;color:var(--muted);margin-top:2px}
 .pill.cut{background:var(--ok-soft);color:var(--ok)}
-.pill.next{background:var(--sea-soft);color:var(--sea)}
+.pill.goal{background:var(--sea-soft);color:var(--sea)}
 .tags.cuts{margin-top:4px}

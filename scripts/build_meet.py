@@ -132,31 +132,35 @@ def finals_rule(ev_name, finalists):
 
 
 # ---------------------------------------------------------------- time standards (cuts)
+def course_of(name):
+    """Course named in one HY-TEK event name: 'Yard' -> SCY, 'LC Meter' -> LCM, 'SC Meter' -> SCM."""
+    if re.search(r"\bYards?\b", name, re.I):
+        return "SCY"
+    if m := re.search(r"\b(LC|SC)\s+Meters?\b", name, re.I):
+        return m.group(1).upper() + "M"
+    return None  # bare 'Meter' can't tell 25 m from 50 m; don't guess
+
+
 def detect_course(psych):
-    """'SCY' if every individual event name says Yard, 'LCM' if every one says Meter, else None.
-    A psych sheet can't tell 25 m from 50 m; 'Meter' is taken as LCM (short-course meters is rare here)."""
-    units = {("Yard" if "Yard" in e["name"] else "Meter" if "Meter" in e["name"] else None)
-             for e in psych.values() if not e["relay"]}
-    return {frozenset({"Yard"}): "SCY", frozenset({"Meter"}): "LCM"}.get(frozenset(units))
+    """The meet's course if every individual event agrees, else None (-> no cut tags, WARNING)."""
+    found = {course_of(e["name"]) for e in psych.values() if not e["relay"]}
+    return found.pop() if len(found) == 1 else None
 
 
 def load_standards(root, course):
-    """standards/index.json + one CSV per standard (event,sex,age,time). Only standards for this meet's
-    course are used: index.json's top-level "course", or a per-standard "course" that overrides it.
-    Unknown course -> no standards, so seeds are never compared with the wrong course's cuts."""
+    """standards/index.json + one CSV per standard (event,sex,age,course,time). Only rows for this
+    meet's course are kept, and a standard with none is dropped. Times are never converted between
+    courses. Unknown course -> no standards."""
     import csv
     d = Path(root) / "standards"
     if not course or not (d / "index.json").exists():
         return []
-    idx = json.loads((d / "index.json").read_text())
     out = []
-    for m in idx["standards"]:
-        if m.get("course", idx.get("course")) != course:
-            continue
-        rows = {}
-        for r in csv.DictReader(open(d / f"{m['id']}.csv")):
-            rows[(r["event"], r["sex"], r["age"])] = r["time"]
-        out.append({**m, "rows": rows})
+    for m in json.loads((d / "index.json").read_text())["standards"]:
+        rows = {(r["event"], r["sex"], r["age"]): r["time"]
+                for r in csv.DictReader(open(d / f"{m['id']}.csv")) if r["course"] == course}
+        if rows:
+            out.append({**m, "rows": rows})
     return out
 
 
@@ -165,10 +169,11 @@ STROKE = {"freestyle": "Free", "backstroke": "Back", "breaststroke": "Breast", "
 
 
 def event_key(name):
-    """'Boys 13-14 100 Breaststroke' -> ('100 Breast', 'M'); None for relays / unknown."""
+    """'Boys 13-14 100 Breaststroke' / 'Girls 11-12 200 LC Meter IM' -> ('100 Breast', 'M') etc.;
+    None for relays / unknown."""
     if re.search(r"relay", name, re.I):
         return None
-    m = re.search(r"(\d+)\s+(?:Yard\s+|Meter\s+)?(Freestyle|Backstroke|Breaststroke|Butterfly|Individual Medley|IM)\b", name, re.I)
+    m = re.search(r"(\d+)\s+(?:Yards?\s+|(?:[LS]C\s+)?Meters?\s+)?(Freestyle|Backstroke|Breaststroke|Butterfly|Individual Medley|IM)\b", name, re.I)
     sx = "F" if re.search(r"\b(Girls|Women)\b", name, re.I) else "M" if re.search(r"\b(Boys|Men)\b", name, re.I) else None
     if not m or not sx:
         return None
@@ -212,7 +217,7 @@ def build(meet_dir):
     team = cfg["team"]
     sessions = parse_timeline(meet_dir / "source" / "timeline.pdf")
     meet_name, psych = parse_psych(meet_dir / "source" / "psych.pdf")
-    course = detect_course(psych)
+    course = cfg.get("course") or detect_course(psych)
     standards = load_standards(meet_dir.parent.parent, course)
 
     # apply start-time overrides from the invite (shift the whole session)

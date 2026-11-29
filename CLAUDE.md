@@ -42,10 +42,13 @@ Live at https://riptides-on-deck.github.io (GitHub Pages, public, no sign-in, `n
   `prelim_final` events. The coach calls morning sessions **"Prelims"**: a non-finals session
   containing Prelims rows is titled "<Day> Morning/Afternoon Prelims" (before noon / before 4 PM),
   finals sessions "<Day> Finals", and anything else "<Day> Morning/Afternoon/Evening Session".
-- **Course (SCY/LCM) comes from the psych sheet's event names** ("Yard" → SCY, "Meter" → LCM;
-  `detect_course()`), never assumed. Cut tags use only standards whose `course` in
-  `standards/index.json` matches; LCM meets show no cuts until LCM standards are added there.
-  Mixed/unclear → course blank, no cuts, WARNING. A psych sheet can't tell SCM from LCM.
+- **Course comes from the psych sheet's event names** ("Yard" → SCY, "LC Meter" → LCM, "SC Meter" →
+  SCM; `detect_course()`), stored in config.json and meet.json, never assumed. Bare "Meter", or mixed
+  → course blank, no cut tags, WARNING.
+- **Time standards:** `standards/index.json` + `<id>.csv` (`event,sex,age,course,time`), official PDFs
+  in `standards/source/`. Cut tags compare a seed only with rows of the meet's course; never convert
+  between courses. LCM/SCM event names use 400/800/1500 Free. Blank cells on a sheet = no row.
+  USRY is SCY only.
 - Swimmer identity key: `TEAM|last|first|age` (`swimmer_key()`); used to join psych, relays and heats.
 
 ## Pipeline (`.github/workflows/main.yml`)

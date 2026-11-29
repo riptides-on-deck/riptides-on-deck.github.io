@@ -7,7 +7,7 @@ build log prints a WARNING.
 import json, re, datetime
 from pathlib import Path
 from hytek import first_text, DAYNAMES
-from build_meet import parse_timeline, mins
+from build_meet import parse_timeline, parse_psych, detect_course, mins
 
 TIME = r"(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?"
 
@@ -159,6 +159,7 @@ def generate(meet_dir, team, start, end, meet_name):
     cfg = {
         "_generated": "Written automatically from the invite and timeline. Don't edit; re-upload PDFs instead.",
         "slug": meet_dir.name, "title": title, "dates": dates, "start": start.isoformat(), "end": end.isoformat(),
+        "course": detect_course(parse_psych(meet_dir / "source" / "psych.pdf")[1]),  # SCY/LCM/SCM or None
         "venue": (inv or {}).get("venue", ""), "address": (inv or {}).get("address", ""),
         "team": team["team"], "team_name": team["team_name"], "days": days, "sessions": sess_cfg,
         "checkin": checkin,

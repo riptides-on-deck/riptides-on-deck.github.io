@@ -109,7 +109,7 @@
     let h = made.map(c => `<span class="pill cut" title="${esc(c.name)} · ${esc(c.cut)}${c.provisional ? " (provisional)" : ""}">✓ ${esc(c.label)}${c.provisional ? "*" : ""}</span>`).join(" ");
     if (next) {
       const p = pace(next.cut), mine = pace(en.seed);
-      h += ` <span class="pill next" title="${esc(next.name)} · cut ${esc(next.cut)}${next.provisional ? " (provisional)" : ""}">${esc(next.label)}${next.provisional ? "*" : ""} ${esc(next.cut)} · ${next.gap.toFixed(2)} s to go${p ? ` · ${p}/50 (now ${mine})` : ""}</span>`;
+      h += ` <span class="pill goal" title="${esc(next.name)} · cut ${esc(next.cut)}${next.provisional ? " (provisional)" : ""}">${esc(next.label)}${next.provisional ? "*" : ""} ${esc(next.cut)} · ${next.gap.toFixed(2)} s to go${p ? ` · ${p}/50 (now ${mine})` : ""}</span>`;
     }
     return h;
   }
