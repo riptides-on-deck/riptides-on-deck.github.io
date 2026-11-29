@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:38",
+ "generated": "2026-11-29T01:49",
  "meet": {
   "slug": "2026-12-03",
   "title": "Swim & Tri Speedo Winter Champs",
@@ -47,7 +47,7 @@
   "course": "SCY"
  },
  "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
- "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer; 400 free and longer in meters). Coach confirms; swimmers not checked in are not seeded.",
+ "checkin_note": "Coaches typically do positive check-in for distance events (400 IM, 500 free and longer). Whether it's required depends on the meet and session; coaches confirm. Nothing for parents to do.",
  "host_meet_name": "15th Annual Swim & Tri Speedo Winter Champs",
  "sessions": [
   {
