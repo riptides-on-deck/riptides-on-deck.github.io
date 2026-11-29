@@ -5,6 +5,7 @@
   "dates": "Dec 3–6, 2026",
   "start": "2026-12-03",
   "end": "2026-12-06",
+  "course": "SCY",
   "venue": "Christiansburg Aquatic Center",
   "address": "595 N. Franklin St. Christiansburg, VA 24073",
   "team": "VABR",
@@ -104,8 +105,8 @@
     "3": "Saturday events: check in by 6:00 PM Friday",
     "4": "Sunday events: check in by 6:00 PM Saturday"
   },
-  "checkin_events_match": "\\b(400 (Yard )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?)$",
-  "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer). Coach confirms; swimmers not checked in are not seeded.",
+  "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
+  "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer; 400 free and longer in meters). Coach confirms; swimmers not checked in are not seeded.",
   "fast_to_slow_events": [
     1,
     2,

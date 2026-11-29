@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:05",
+ "generated": "2026-11-29T01:38",
  "meet": {
   "slug": "2026-12-03",
   "title": "Swim & Tri Speedo Winter Champs",
@@ -46,8 +46,8 @@
   "has_invite": true,
   "course": "SCY"
  },
- "checkin_events_match": "\\b(400 (Yard )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?)$",
- "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer). Coach confirms; swimmers not checked in are not seeded.",
+ "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
+ "checkin_note": "Positive check-in applies to distance events (400 IM, 500 free and longer; 400 free and longer in meters). Coach confirms; swimmers not checked in are not seeded.",
  "host_meet_name": "15th Annual Swim & Tri Speedo Winter Champs",
  "sessions": [
   {
@@ -17406,7 +17406,7 @@
   {
    "label": "USRY",
    "name": "Upper Southeast Regional YMCA (2026 cuts)",
-   "note": "2027 cuts not out yet; using 2026, expected to be similar",
+   "note": "2027 cuts not out yet; using 2026, expected to be similar SCY only (no long course cuts).",
    "provisional": true
   },
   {
