@@ -47,7 +47,7 @@ Set once; ask Claude if any of it ever needs changing.
 1. Create a **public** GitHub repo (e.g. `vabr-on-deck`) and upload everything in this folder,
    including the `.github` folder.
 2. Repo **Settings → Pages → Source: GitHub Actions**.
-3. **Actions → VABR Riptides On Deck — update heat sheets and publish → Run workflow** (or upload anything).
+3. **Actions → VABR Riptides Pool Deck — update heat sheets and publish → Run workflow** (or upload anything).
    The site appears at `https://<username>.github.io/<repo>/`. This one is served at
    **https://riptides.pooldeck.team** (Settings → Pages → Custom domain).
 

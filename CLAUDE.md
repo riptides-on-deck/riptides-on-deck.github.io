@@ -66,7 +66,9 @@ The coach's original instructions say `py` / `winget`; here use:
 - **Push auth = the coach's personal account `drcooper345`, added as a collaborator on this repo**
   (the coach's choice, 2026-11-28, for simplicity over a token). It uses the global `gh` login,
   with nothing repo-specific. Commits are still authored as riptides-on-deck; GitHub records drcooper345
-  as the pusher. A 403 on push means the collaborator access was removed.
+  as the pusher. A 403 on push means the collaborator access was removed. The gh token got the
+  `workflow` scope 2026-11-30 (needed to push `.github/workflows/`); if such a push is rejected again,
+  `gh auth refresh -h github.com -s workflow` run in the background prints a device code for the coach.
 - Check runs with `gh run list -R riptides-on-deck/riptides-on-deck.github.io` /
   `gh run view <id> --log -R ...`.
 - **Local preview:** `~/.venvs/riptides/bin/python -m http.server 8000` in the repo. Krang is

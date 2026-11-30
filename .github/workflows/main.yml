@@ -1,4 +1,4 @@
-name: VABR Riptides On Deck — update heat sheets and publish
+name: VABR Riptides Pool Deck — update heat sheets and publish
 
 # Runs whenever anything is pushed to main (e.g. a PDF uploaded to incoming/ from the
 # GitHub website on your phone) and on demand from the Actions tab.
