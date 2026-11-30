@@ -316,7 +316,7 @@
     for (const [sid, w] of Object.entries(TW?.sessions || {})) {
       const s = session(+sid); if (!s) continue;
       const d = dayCfg(s.day), isFinal = /final/i.test(s.name), part = s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening";
-      out.push(`Riptides warm-up for ${d.label} ${isFinal ? "finals" : part}${s.pool ? ` (${s.pool} pool)` : ""}: ${w.source === "coach" ? "set by the coach" : "assigned by the host"}${w.note ? ". " + w.note : ""}.`);
+      out.push(`Riptides warm-up for ${d.label} ${isFinal ? "finals" : part}${s.pool ? ` (${s.pool} pool)` : ""}: ${w.source === "coach" ? "set by the coach" : "assigned by the host"}${w.note ? ". " + w.note.trim().replace(/[.\s]+$/, "") : ""}.`);
     }
     return out;
   }
