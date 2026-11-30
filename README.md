@@ -1,4 +1,4 @@
-# VABR Riptides On Deck
+# VABR Riptides · Pool Deck
 
 Team meet planner for VABR Riptides swimmers and parents: each swimmer's events, warm-ups,
 estimated swim times, finals cutoffs, and (once the host posts them) real heats and lanes.

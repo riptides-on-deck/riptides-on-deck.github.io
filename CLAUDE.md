@@ -1,4 +1,4 @@
-# VABR Riptides On Deck — maintainer notes
+# VABR Riptides · Pool Deck — maintainer notes
 
 Static meet planner for VABR Riptides parents. Turns host HY-TEK Meet Manager PDFs (invite,
 timeline/Session Report, psych sheet, heat sheets) into per-swimmer and team-wide plans.

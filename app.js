@@ -1,4 +1,4 @@
-/* VABR Riptides On Deck — meet planner.
+/* VABR Riptides · Pool Deck — meet planner.
    Data: meets/index.json -> meets/<slug>/meet.json (built from host PDFs)
                            -> meets/<slug>/heats.json (optional; real heat sheets, added during the meet)
    Rule: heats and lanes are shown ONLY when they come from a real heat sheet.
@@ -330,7 +330,7 @@
     M = await getJSON(`meets/${slug}/meet.json`);
     try { H = await getJSON(`meets/${slug}/heats.json`); } catch { H = null; }
     const m = M.meet;
-    document.title = `VABR Riptides On Deck · ${m.title}`;
+    document.title = `VABR Riptides · Pool Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
     $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
     const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
