@@ -95,6 +95,19 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
 - A change replaces the entry; "cancel that" deletes it (the invite time comes back). app.js re-polls
   the file every 2 minutes, so open pages update without a reload.
 
+## Mail watcher (`scripts/mail_watch.py`, added 2026-11-30)
+Reads the team inbox READ-ONLY on a timer and auto-publishes meet PDFs; the docstring has the full rules.
+- **Publishes only:** allowlisted sender + recognised by content + (psych/heat sheet) contains team swimmers
+  + not byte-identical to a PDF already on the site. Results/unknown PDFs and strangers' PDFs are never
+  published; the coach gets a push instead. Mail without a PDF from an allowlisted sender -> push with a
+  preview (warm-up emails); the coach then asks a Claude session to post it (see Team warm-ups).
+- It commits from its OWN clone (hard-reset to origin/main each time) — never edit there.
+- **Heat sheets are ordered by the host's HY-TEK print stamp** (`hytek.printed_at`), so a resent older
+  sheet can't overwrite a newer one; same-named sheets get `-2`, `-3` instead of replacing each other.
+- Also pushes once for any FAILED site run or one that logged `ERROR` (process.py marks problems that way).
+- **"add <sender> and publish it"** from the coach = add the address to the watcher's `allow` list and copy
+  that email's PDF into `incoming/` the normal way.
+
 ## Workflows
 **New PDF** (coach gives a path; Windows paths are under `/mnt/c/...`):
 1. Copy it into `incoming/`, run `~/.venvs/riptides/bin/python scripts/process.py`, and report what

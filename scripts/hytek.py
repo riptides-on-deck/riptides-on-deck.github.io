@@ -62,3 +62,16 @@ def invite_dates(t):
 def month_num(s):
     s = s.lower().rstrip(".")
     return next(v for k, v in MONTHS.items() if k.startswith(s[:3]))
+
+
+def printed_at(path):
+    """When the host PRINTED this PDF, from the HY-TEK stamp on page 1
+    ("HY-TEK's MEET MANAGER 8.0 - 6:18 PM 11/14/2026") as 'YYYY-MM-DDTHH:MM', or None.
+    Used to order heat sheets: a resent OLDER sheet must never overwrite a newer one (QA M2)."""
+    m = re.search(r"HY-TEK'?s MEET MANAGER[^-]*-\s*(\d{1,2}):(\d{2})\s*([AP]M)\s+(\d{1,2})/(\d{1,2})/(\d{4})", first_text(path), re.I)
+    if not m:
+        return None
+    h, mi, ap, mo, d, y = m.groups()
+    h = int(h) % 12 + (12 if ap.upper() == "PM" else 0)
+    return f"{int(y):04d}-{int(mo):02d}-{int(d):02d}T{h:02d}:{int(mi):02d}"
+

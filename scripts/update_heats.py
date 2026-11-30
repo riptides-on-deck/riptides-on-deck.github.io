@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from parse_heatsheet import parse
 from build_meet import swimmer_key
+from hytek import printed_at
 
 
 def bucket_of(sheet, event):
@@ -52,11 +53,19 @@ def file_sheet(pdf, meet_dir):
     store = Path(meet_dir) / "heat-sheets"
     store.mkdir(parents=True, exist_ok=True)
     data = parse(str(pdf))
-    data["file"] = Path(pdf).name
+    data["printed"] = printed_at(str(pdf))  # host's print time: the ordering key (QA M2)
     data["uploaded"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     data["label"] = data.get("session") or Path(pdf).stem
     dest = store / Path(pdf).name
+    if dest.exists() and dest.read_bytes() != Path(pdf).read_bytes():
+        # hosts reuse names ("Meet Program.pdf") for different sessions: never let Saturday's sheet
+        # replace Friday's just because the filename matches (QA, 2026-11-30)
+        n = 2
+        while (store / f"{Path(pdf).stem}-{n}{Path(pdf).suffix}").exists():
+            n += 1
+        dest = store / f"{Path(pdf).stem}-{n}{Path(pdf).suffix}"
     shutil.move(str(pdf), dest)
+    data["file"] = dest.name
     dest.with_suffix(".json").write_text(json.dumps(data, indent=1))
     n = sum(len(h["entries"]) for e in data["events"] for h in e["heats"])
     msg = f"heat sheet {dest.name}: {data['label']} — {len(data['events'])} events, {n} entries"
@@ -73,9 +82,12 @@ def rebuild(meet_dir, team):
         if out.exists():
             out.unlink()
         return 0
-    sheets.sort(key=lambda s: (s.get("uploaded", ""), s.get("file", "")))
+    # Later sheets win per event. Order by the HOST'S print time, so a resent older sheet never overwrites
+    # a newer one; sheets without a stamp fall back to upload time (QA M2, 2026-11-30).
+    sheets.sort(key=lambda s: (s.get("printed") or s.get("uploaded", "")[:16], s.get("uploaded", ""), s.get("file", "")))
     merged = merge(sheets, team)
     merged["updated"] = max(s["uploaded"] for s in sheets)
-    merged["sheets"] = [{"file": s["file"], "label": s["label"], "uploaded": s["uploaded"]} for s in sheets]
+    merged["sheets"] = [{"file": s["file"], "label": s["label"], "uploaded": s["uploaded"], "printed": s.get("printed")}
+                        for s in sheets]
     out.write_text(json.dumps(merged, indent=1))
     return len(sheets)
