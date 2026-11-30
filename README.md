@@ -48,7 +48,8 @@ Set once; ask Claude if any of it ever needs changing.
    including the `.github` folder.
 2. Repo **Settings → Pages → Source: GitHub Actions**.
 3. **Actions → VABR Riptides On Deck — update heat sheets and publish → Run workflow** (or upload anything).
-   The site appears at `https://<username>.github.io/vabr-on-deck/`.
+   The site appears at `https://<username>.github.io/<repo>/`. This one is served at
+   **https://riptides.pooldeck.team** (Settings → Pages → Custom domain).
 
 Search engines are asked not to list the site (noindex), so it's reached by its link.
 

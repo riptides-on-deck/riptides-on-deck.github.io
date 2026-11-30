@@ -2,7 +2,7 @@
 
 Static meet planner for VABR Riptides parents. Turns host HY-TEK Meet Manager PDFs (invite,
 timeline/Session Report, psych sheet, heat sheets) into per-swimmer and team-wide plans.
-Live at https://riptides-on-deck.github.io (GitHub Pages, public, no sign-in, `noindex` +
+Live at https://riptides.pooldeck.team (GitHub Pages custom domain; riptides-on-deck.github.io redirects there, public, no sign-in, `noindex` +
 `robots.txt Disallow: /`). The coach owns it; Claude maintains it.
 
 ## Hard rules — never break
@@ -73,6 +73,20 @@ The coach's original instructions say `py` / `winget`; here use:
   headless and WSL inbound ports are firewalled, so the coach views it from Grog via an SSH tunnel:
   `ssh -L 8000:localhost:8000 krang`, then http://localhost:8000. Do NOT add Windows firewall rules
   for this.
+
+## Custom domain (set up 2026-11-30)
+- `pooldeck.team` registered at **Porkbun** (renews 2027-11-30), DNS on
+  Porkbun. Records: CNAME `riptides` → `riptides-on-deck.github.io`; TXT
+  `_github-pages-challenge-riptides-on-deck` (GitHub domain verification). Porkbun's default parking
+  records (ALIAS `@` and wildcard `*` → pixie.porkbun.com) were deleted — the wildcard would catch
+  any new subdomain.
+- Pages is workflow-built, so **the custom domain lives in repo Settings → Pages, not a CNAME
+  file.** Only the `riptides-on-deck` account can change it: the `PUT /pages` API returns 404 for the
+  drcooper345 collaborator.
+- **Never type the bare `pooldeck.team` in the repo's Custom domain box** — it made github.io
+  redirect to a parked page and took the site down (2026-11-30). The domain is verified at the
+  account level (github.com/settings/pages, "Verified domains"), which is a different page.
+- Other teams could later get `<team>.pooldeck.team` via their own CNAME.
 
 ## Workflows
 **New PDF** (coach gives a path; Windows paths are under `/mnt/c/...`):
