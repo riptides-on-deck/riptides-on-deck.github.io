@@ -36,14 +36,22 @@
   // ---------- heat-sheet lookups (real data only) ----------
   const hsHeats = (num) => H?.heats?.[num] || null;     // prelim / timed-final heat sheets
   const hsFinals = (num) => H?.finals?.[num] || null;   // finals heat sheets
-  function realSpot(num, key, bucket) {
-    const src = bucket === "finals" ? hsFinals(num) : hsHeats(num);
-    if (!src) return { loaded: false };
-    const e = src.entries?.[key];
-    if (e) return { loaded: true, ...e };
-    const alt = src.alternates?.[key];
-    if (alt) return { loaded: true, alternate: alt };
-    return { loaded: true, missing: true };
+  // `either`: the event has only ONE swim (timed final), so a sheet filed under the other bucket still
+  // counts -- the pipeline buckets by the sheet's title, and hosts title timed-final sessions "Finals".
+  function realSpot(num, key, bucket, either = false) {
+    const look = b => {
+      const src = b === "finals" ? hsFinals(num) : hsHeats(num);
+      if (!src) return null;
+      const e = src.entries?.[key];
+      if (e) return { loaded: true, ...e };
+      const alt = src.alternates?.[key];
+      if (alt) return { loaded: true, alternate: alt };
+      return { loaded: true, missing: true };
+    };
+    const first = look(bucket);
+    if (!either || (first && !first.missing)) return first || (either ? look(bucket === "finals" ? "heats" : "finals") : null) || { loaded: false };
+    const other = look(bucket === "finals" ? "heats" : "finals");
+    return (other && !other.missing) ? other : first || other || { loaded: false };
   }
   // heat start estimate: event start + (heat-1) × average heat length from the host's timeline
   function heatTime(row, heat, of) {
@@ -58,7 +66,7 @@
       const e = ev(en.event); if (!e) continue;
       let row = e.swim, atNight = false;
       if (e.type === "timed_final_top_heat_at_night" && e.final && en.rank <= e.final.entries) { row = e.final; atNight = true; }
-      const spot = realSpot(en.event, sw.id, atNight ? "finals" : "heats");
+      const spot = realSpot(en.event, sw.id, atNight ? "finals" : "heats", e.type === "timed_final");
       const it = { kind: "swim", en, e, row, session: row.session, day: row.day, definite: true, atNight, spot };
       it.t = spot.heat ? heatTime(row, spot.heat, spot.of) : row.start;
       it.real = !!spot.heat;
@@ -85,7 +93,7 @@
       const key = `${M.meet.team}|${rel.relay}`;
       const sess = session(e.swim.session);
       const bucket = /final/i.test(sess.name) ? "finals" : "heats";
-      const spot = realSpot(r.event, key, bucket);
+      const spot = realSpot(r.event, key, bucket, e.type === "timed_final");
       items.push({ kind: "relay", rel, e, row: e.swim, session: e.swim.session, day: e.swim.day, definite: true, spot,
         t: spot.heat ? heatTime(e.swim, spot.heat, spot.of) : e.swim.start, real: !!spot.heat });
     }
@@ -153,7 +161,8 @@
     }
     const note = it.atNight ? `<div class="d">Seeded in the top ${e.final.entries}: swims this in the evening session (meet format, based on seed).</div>` :
       e.type === "timed_final_top_heat_at_night" ? `<div class="d">Timed final. Top ${e.final.entries} seeds swim it at night.</div>` :
-      e.fast_to_slow ? `<div class="d">Swum fast to slow.${e.event <= 2 || e.event >= 115 ? " Bring a timer and lap counter." : ""}</div>` :
+      e.fast_to_slow ? `<div class="d">Swum fast to slow.${e.own_timer ? " Bring a timer and lap counter." : ""}</div>` :
+      e.own_timer ? `<div class="d">Bring a timer and lap counter (meet info).</div>` :
       e.type === "timed_final" ? `<div class="d">Timed final (no evening swim).</div>` : "";
     const ci = checkinFor(it);
     return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
@@ -368,10 +377,13 @@
     sel.onchange = () => { state.swimmer = sel.value; state.day = null; save(); render(); };
     document.querySelectorAll(".mode button").forEach(b => b.onclick = () => { state.mode = b.dataset.mode; state.day = null; save(); render(); });
     render();
-    setInterval(async () => {
+    const poll = async () => {
       try { const n = await getJSON(`meets/${slug}/heats.json`); if (JSON.stringify(n) !== JSON.stringify(H)) { H = n; render(); } } catch { }
       try { const n = await getJSON(`meets/${slug}/team-warmups.json`); if (JSON.stringify(n) !== JSON.stringify(TW)) { TW = n; renderNotes(); render(); } } catch { }
-    }, 120000);
+    };
+    setInterval(() => { if (!document.hidden) poll(); }, 120000);      // no network while the page is hidden
+    setInterval(() => { if (!document.hidden) render(); }, 60000);     // Next up / "Today" follow the clock (no network)
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) { render(); poll(); } });
   }
   init().catch(err => { $("#view").innerHTML = `<div class="empty">Couldn't load meet data (${esc(err.message)}).</div>`; });
 })();

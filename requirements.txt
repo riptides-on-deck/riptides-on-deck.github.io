@@ -1,0 +1,9 @@
+# Pinned to the versions the parsers were tested with (QA M8, 2026-11-30). A new pdfplumber/pdfminer
+# release can change how text is extracted and silently break parsing -- upgrade deliberately, re-run
+# the parsers on a real meet's PDFs, then bump these.
+pdfplumber==0.11.11
+pdfminer.six==20260107
+pypdfium2==5.15.2
+pillow==13.0.0
+charset-normalizer==3.5.3
+cryptography==50.0.2

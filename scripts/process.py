@@ -10,7 +10,7 @@ meet.json (from the timeline + psych sheet) and heats.json (from the heat sheets
 
 Usage: python scripts/process.py [--root .]
 """
-import argparse, json, re, shutil, sys, datetime
+import argparse, json, re, shutil, sys, datetime, traceback
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hytek import classify
@@ -57,13 +57,23 @@ def main():
         meet_dir = meets / start.isoformat()
         (meet_dir / "source").mkdir(parents=True, exist_ok=True)
         if kind == "heatsheet":
-            log.append(update_heats.file_sheet(p, meet_dir))
+            try:
+                log.append(update_heats.file_sheet(p, meet_dir))
+            except Exception as e:  # one bad sheet must never block every later upload (C2, 2026-11-30)
+                quarantine(p, incoming, meet_dir / "heat-sheets")
+                log.append(f"ERROR {p.name}: heat sheet could not be read ({type(e).__name__}: {e}); "
+                           f"moved to incoming/unrecognized/, nothing else affected")
         else:
             dest = meet_dir / "source" / f"{kind}.pdf"
             replaced = dest.exists()
             shutil.move(str(p), dest)
             log.append(f"{kind} {'replaced' if replaced else 'added'} for meet {meet_dir.name} ({p.name})")
 
+    old_index = {}
+    try:
+        old_index = {m["slug"]: m for m in json.loads((meets / "index.json").read_text())["meets"]}
+    except Exception:
+        pass
     index = []
     for meet_dir in sorted(d for d in meets.iterdir() if d.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.name)):
         src = meet_dir / "source"
@@ -75,14 +85,21 @@ def main():
             log.append(f"meet {meet_dir.name}: waiting for {', '.join(entry['waiting_for'])}")
             index.append(entry)
             continue
-        _, start, end, name = classify(src / "psych.pdf")
-        cfg, warnings = meet_config.generate(meet_dir, team, start, end, name)
-        log += [f"WARNING meet {meet_dir.name}: {w}" for w in warnings]
-        out = build_meet.build(meet_dir)
-        if not out["meet"]["course"]:
-            log.append(f"WARNING meet {meet_dir.name}: couldn't tell yards from meters on the psych sheet; "
-                       "course left blank and no cut tags shown")
-        n_sheets = update_heats.rebuild(meet_dir, team["team"])
+        try:
+            _, start, end, name = classify(src / "psych.pdf")
+            cfg, warnings = meet_config.generate(meet_dir, team, start, end, name)
+            log += [f"WARNING meet {meet_dir.name}: {w}" for w in warnings]
+            out = build_meet.build(meet_dir)
+            if not out["meet"]["course"]:
+                log.append(f"WARNING meet {meet_dir.name}: couldn't tell yards from meters on the psych sheet; "
+                           "course left blank and no cut tags shown")
+            n_sheets = update_heats.rebuild(meet_dir, team["team"])
+        except Exception as e:
+            # keep serving this meet's last good files; other meets still rebuild (C2)
+            log.append(f"ERROR meet {meet_dir.name}: rebuild failed ({type(e).__name__}: {e}); "
+                       f"the site keeps this meet's previous data\n{traceback.format_exc(limit=3)}")
+            index.append(old_index.get(meet_dir.name, {**entry, "ready": False}))
+            continue
         log.append(f"meet {meet_dir.name} ({cfg['title']}): {len(out['swimmers'])} {team['team']} swimmers, "
                    f"{sum(len(s['entries']) for s in out['swimmers'])} swims, {len(out['relays'])} relays, "
                    f"{n_sheets} heat sheets{'' if have['invite'] else ' — no invite yet'}")
@@ -92,6 +109,21 @@ def main():
 
     (meets / "index.json").write_text(json.dumps({"site_name": team.get("site_name"), "meets": index}, indent=1))
     print("\n".join(log) or "nothing to do")
+    # exit 0 even after an ERROR so the rest of the site still publishes; ERROR lines are what alerting looks for
+
+
+def quarantine(pdf, incoming, parsed_dir):
+    """Move an unreadable PDF to incoming/unrecognized/ and drop any half-written parse of it."""
+    dest = incoming / "unrecognized"
+    dest.mkdir(exist_ok=True)
+    for stray in (parsed_dir / pdf.name, (parsed_dir / pdf.name).with_suffix(".json")):
+        if stray.exists():
+            if stray.suffix.lower() == ".pdf":
+                shutil.move(str(stray), dest / pdf.name)
+            else:
+                stray.unlink()
+    if pdf.exists():
+        shutil.move(str(pdf), dest / pdf.name)
 
 
 if __name__ == "__main__":

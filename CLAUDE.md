@@ -57,24 +57,10 @@ On every push to main (and manual dispatch): Python 3.12, `pip install pdfplumbe
 **The remote moves after every upload — always `git pull --rebase` before pushing.**
 Unrecognized PDFs → `incoming/unrecognized/` with a `WARNING` line in the Actions log.
 
-## This machine (Krang — WSL2 Ubuntu, not Windows)
-The coach's original instructions say `py` / `winget`; here use:
-- **Python:** `~/.venvs/riptides/bin/python` (venv with pdfplumber; system python3 has no pip).
-  Venv lives outside the repo on purpose.
-- **Repo:** `~/riptides-on-deck` (not inside `~/homelab`, not in OneDrive).
-- **Git identity is repo-local:** `riptides-on-deck <riptides-on-deck@users.noreply.github.com>`.
-- **Push auth = the coach's personal account `drcooper345`, added as a collaborator on this repo**
-  (the coach's choice, 2026-11-28, for simplicity over a token). It uses the global `gh` login,
-  with nothing repo-specific. Commits are still authored as riptides-on-deck; GitHub records drcooper345
-  as the pusher. A 403 on push means the collaborator access was removed. The gh token got the
-  `workflow` scope 2026-11-30 (needed to push `.github/workflows/`); if such a push is rejected again,
-  `gh auth refresh -h github.com -s workflow` run in the background prints a device code for the coach.
-- Check runs with `gh run list -R riptides-on-deck/riptides-on-deck.github.io` /
-  `gh run view <id> --log -R ...`.
-- **Local preview:** `~/.venvs/riptides/bin/python -m http.server 8000` in the repo. Krang is
-  headless and WSL inbound ports are firewalled, so the coach views it from Grog via an SSH tunnel:
-  `ssh -L 8000:localhost:8000 krang`, then http://localhost:8000. Do NOT add Windows firewall rules
-  for this.
+## Maintainer machine notes
+Machine-specific notes (the host it runs on, push auth, local preview, the phone Remote Control
+server) are deliberately NOT in this public repo. On the maintainer's machine they load from the
+git-ignored `CLAUDE.local.md`. This repo is public and the site used to publish this file (fixed 2026-11-30).
 
 ## Custom domain (set up 2026-11-30)
 - `pooldeck.team` registered at **Porkbun** (renews 2027-11-30), DNS on
@@ -108,14 +94,6 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
   guess, and never ask about pools when there's only one match. `pool` in the entry is optional.
 - A change replaces the entry; "cancel that" deletes it (the invite time comes back). app.js re-polls
   the file every 2 minutes, so open pages update without a reload.
-
-## Phone access: "Riptides Pool Deck" Remote Control server
-`claude-riptides-rc.service` (unit source in the homelab repo, `systemd/`) runs
-`claude remote-control --name 'Riptides Pool Deck'` in this folder inside tmux socket
-`claude-riptides-rc` (`tmux -L claude-riptides-rc attach`, Ctrl-b d to leave). The coach opens it from
-the Claude phone app. `.claude/settings.local.json` (gitignored, Krang only) pre-allows the site
-scripts, git/gh for this repo, edits under `meets/`, and reading phone uploads; anything else (app.js,
-CSS, team.json) still prompts. **The coach's "push"/"yes" in chat is the approval to publish.**
 
 ## Workflows
 **New PDF** (coach gives a path; Windows paths are under `/mnt/c/...`):

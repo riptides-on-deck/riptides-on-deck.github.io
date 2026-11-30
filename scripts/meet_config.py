@@ -80,10 +80,45 @@ def read_invite(path):
     for line in t.splitlines():
         if re.search(r"fast\s+to\s+slow", line, re.I):
             out["fast_to_slow"] += [int(x) for x in re.findall(r"#\s*(\d+)", line)]
-    m = re.search(r"([^●.]*?)(provide|bring)\s+their\s+own\s+timers", t, re.I | re.S)
-    out["own_timers"] = bool(m)
-    out["own_timers_days"] = [d for d in DAYNAMES if m and re.search(d, m.group(1), re.I)]
+    # "Athletes entered in the Thursday Distance Session will need to provide their own timers and counters."
+    # Keep the whole bullet: it may name days, event numbers (#1, #115) or distances (500, 1000 ...).
+    out["own_timer_rules"] = []
+    for m in re.finditer(r"[^●]*?(?:provide|bring|supply)\s+(?:their\s+|your\s+)?own\s+(?:lap\s+)?(?:timers?|counters?)[^●]*", t, re.I | re.S):
+        txt = " ".join(m.group(0).split())
+        out["own_timer_rules"].append({
+            "text": txt,
+            "days": [d for d in DAYNAMES if re.search(d, txt, re.I)],
+            "events": [int(x) for x in re.findall(r"#\s*(\d+)", txt)],
+            "distances": [int(x) for x in re.findall(r"\b(500|800|1000|1500|1650)\b", txt)],
+        })
+    out["own_timers"] = bool(out["own_timer_rules"])
     return out
+
+
+DISTANCE = 800  # fallback when the invite asks for own timers without naming events/distances (coach, 2026-11-30)
+
+
+def own_timer_events(sessions, days_by_num, inv):
+    """Event numbers whose swimmers must bring their own timer/lap counter -- only what the invite says.
+    Per rule: named event numbers win; else named distances; else distance events (800+) -- each limited to
+    the days the rule names. No rule in the invite -> nothing."""
+    out = set()
+    for rule in (inv or {}).get("own_timer_rules", []):
+        for s in sessions:
+            if rule["days"] and days_by_num.get(str(s.get("day")), {}).get("label") not in rule["days"]:
+                continue
+            for r in s["rows"]:
+                dist = re.search(r"\b(\d{2,4})\s+(?:Yard|[LS]C\s+Meter|Meter)?\s*(?:Free|Freestyle|IM|Individual|Back|Breast|Fly|Butter)", r["name"], re.I)
+                d = int(dist.group(1)) if dist else 0
+                if rule["events"]:
+                    hit = r["event"] in rule["events"]
+                elif rule["distances"]:
+                    hit = d in rule["distances"]
+                else:
+                    hit = d >= DISTANCE
+                if hit:
+                    out.add(r["event"])
+    return sorted(out)
 
 
 def session_cat(s):
@@ -123,6 +158,7 @@ def generate(meet_dir, team, start, end, meet_name):
         days[str(i)] = {"date": d.isoformat(), "label": DAYNAMES[d.weekday()], "short": DAYNAMES[d.weekday()][:3]}
         d += datetime.timedelta(days=1); i += 1
 
+    timer_events = own_timer_events(sessions, days, inv)
     sess_cfg = {}
     for s in sessions:
         label = days.get(str(s.get("day")), {}).get("label", "")
@@ -141,8 +177,8 @@ def generate(meet_dir, team, start, end, meet_name):
             c["warmup_note"] = "about"
             if inv:
                 warnings.append(f"session {s['id']} ({s['name']}): no warm-up time found in the invite")
-        if inv and inv["own_timers"] and (not inv["own_timers_days"] or label in inv["own_timers_days"]) and any(re.search(r"\b(1000|1650|1500|800)\b", r["name"]) for r in s["rows"]):
-            c["note"] = "Distance session: bring your own timer and lap counter."
+        if any(r["event"] in timer_events for r in s["rows"]):
+            c["note"] = "Distance events: bring your own timer and lap counter."
         sess_cfg[str(s["id"])] = c
 
     checkin = {}
@@ -165,6 +201,7 @@ def generate(meet_dir, team, start, end, meet_name):
         "checkin": checkin,
         "checkin_events_match": team.get("checkin_events_match"), "checkin_note": team.get("checkin_note"),
         "fast_to_slow_events": sorted(set((inv or {}).get("fast_to_slow", []))),
+        "own_timer_events": timer_events,
         "notes": team.get("notes", []),
         "has_invite": bool(inv),
     }

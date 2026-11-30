@@ -256,6 +256,7 @@ def build(meet_dir):
             e["swim"] = apps[0]
             e["final"] = None
         e["fast_to_slow"] = num in cfg.get("fast_to_slow_events", [])
+        e["own_timer"] = num in cfg.get("own_timer_events", [])
         if num in psych:
             e["field"] = len(psych[num]["entries"])
         if e["final"]:
