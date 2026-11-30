@@ -87,6 +87,9 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
 - Where it shows: the Next up box (at the on-deck time if given) and the session header, replacing the
   invite's pool-open time. **Where it came from (host email / coach) goes ONLY in "Good to know"** —
   the coach does not want it in the Next up box. Real assigned times: no "est." label.
+- **"Post the warm-up from that email":** read it with
+  `~/.venvs/riptides/bin/python scripts/mail_watch.py --recent` (last 3 allowlisted emails, full text,
+  read-only) — don't dig through the watcher's internals.
 - **Map the coach's words to session ids and READ IT BACK before pushing** ("Sat AM Prelims, Deep End
   (session 8): warm-up 5:45, on deck 5:30, lanes 3–5, from coach — push?"). Many meets have ONE session
   at a time; some run two at once (e.g. boys Deep End / girls Shallow End). Check `meet.json`: only
@@ -100,7 +103,8 @@ Reads the team inbox READ-ONLY on a timer and auto-publishes meet PDFs; the docs
 - **Publishes only:** allowlisted sender + recognised by content + (psych/heat sheet) contains team swimmers
   + not byte-identical to a PDF already on the site. Results/unknown PDFs and strangers' PDFs are never
   published; the coach gets a push instead. Mail without a PDF from an allowlisted sender -> push with a
-  preview (warm-up emails); the coach then asks a Claude session to post it (see Team warm-ups).
+  preview (warm-up emails), and so does the TEXT of a PDF email when it says more than "see attached";
+  the coach then asks a Claude session to post it (see Team warm-ups).
 - It commits from its OWN clone (hard-reset to origin/main each time) — never edit there.
 - **Heat sheets are ordered by the host's HY-TEK print stamp** (`hytek.printed_at`), so a resent older
   sheet can't overwrite a newer one; same-named sheets get `-2`, `-3` instead of replacing each other.

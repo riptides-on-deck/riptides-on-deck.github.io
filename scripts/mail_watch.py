@@ -22,10 +22,13 @@ Also (QA M9): any FAILED site run, or one that logged an ERROR, gets one push.
 Settings: ~/.config/riptides/watcher.json (see WATCHER_EXAMPLE below); password in a separate file,
 mode 600, never in this public repo. State: ~/.local/state/riptides-watcher/state.json.
 
-Usage: mail_watch.py [--dry-run] [--force] [--list-senders] [--config PATH]
+Usage: mail_watch.py [--dry-run] [--force] [--list-senders] [--recent [N]] [--config PATH]
   --dry-run       say what would happen to every message in the inbox; publish/notify nothing
   --list-senders  count senders in the inbox (to build the allowlist)
   --force         ignore the 15-minute cadence outside meet windows
+  --recent [N]    print the last N (default 3) emails from ALLOWLISTED senders: date, sender, subject,
+                  attachments and full text -- what a Claude session reads for "post the warm-up from that
+                  email". Read-only, changes no state.
 
 TRAPS
   * IMAP is opened with select(readonly=True) and BODY.PEEK, so the coach's unread mail stays unread.
@@ -144,6 +147,12 @@ def preview(msg, n=220):
     text = re.split(r"\n\s*(?:On .{5,80}wrote:|-{3,}\s*Forwarded message)", text)[0]
     text = " ".join(text.split())
     return text[:n] + ("…" if len(text) > n else "")
+
+
+def substantive(text):
+    """Real words beyond 'see attached' / 'thanks' -- e.g. a warm-up assignment riding along with a PDF."""
+    t = re.sub(r"(?i)\b(please\s+)?(see|find)\s+(the\s+)?attached\b|\battached\b|\bthanks?( you)?\b|\bregards\b", " ", text)
+    return len(re.findall(r"[A-Za-z0-9]+", t)) >= 6
 
 
 def safe_name(name, digest):
@@ -284,8 +293,12 @@ def handle(cfg, team, msg, notify, hashes, dry):
         else:
             log(f"skip (not allowlisted, no PDF): {sender} · {subject}")
         return
+    pv = preview(msg)
+    if not pdfs or substantive(pv):
+        # text-only mail, or a PDF email whose message says something (warm-ups often ride along with a
+        # heat sheet): the text gets its own push, which opens Claude to act on it (2026-11-30)
+        notify(f"Pool Deck: email from {sender}", f"{subject} — {pv}", cfg["claude_url"])
     if not pdfs:
-        notify(f"Pool Deck: email from {sender}", f"{subject} — {preview(msg)}", cfg["claude_url"])
         return
     repo = Path(cfg["repo"]).expanduser()
     to_publish, held = [], []
@@ -346,6 +359,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--list-senders", action="store_true")
+    ap.add_argument("--recent", nargs="?", type=int, const=3, default=None)
     a = ap.parse_args()
     cfg = {**WATCHER_EXAMPLE, **load_json(Path(a.config).expanduser(), {})}
     repo = Path(cfg["repo"]).expanduser()
@@ -354,6 +368,27 @@ def main():
     notify = Notifier(cfg, a.dry_run)
     now = time.time()
 
+    if a.recent:
+        m, _ = connect(cfg)
+        try:
+            shown = 0
+            for uid in reversed(uids_after(m, 0)[-60:]):
+                msg = fetch(m, uid)
+                if not allowed(sender_of(msg), cfg["allow"]):
+                    continue
+                body = msg.get_body(preferencelist=("plain", "html"))
+                text = body.get_content() if body else ""
+                if body and body.get_content_type() == "text/html":
+                    text = re.sub(r"<[^>]+>", " ", text)
+                print(f"=== uid {uid} · {msg.get('Date')} · {sender_of(msg)} · {msg.get('Subject')}")
+                print(f"attachments: {', '.join(n for n, _ in pdfs_of(msg)) or 'none'}")
+                print(text.strip()[:3000], "\n")
+                shown += 1
+                if shown >= a.recent:
+                    break
+        finally:
+            m.logout()
+        return 0
     if not (a.force or a.dry_run or a.list_senders or meet_window(repo)) and now - st.get("last_check", 0) < 14 * 60:
         return 0
     if not (a.dry_run or a.list_senders):
