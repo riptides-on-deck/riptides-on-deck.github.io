@@ -1,6 +1,9 @@
 /* VABR Riptides · Pool Deck — meet planner.
    Data: meets/index.json -> meets/<slug>/meet.json (built from host PDFs)
                            -> meets/<slug>/heats.json (optional; real heat sheets, added during the meet)
+                           -> meets/<slug>/team-warmups.json (optional; Riptides' own warm-up assignment per
+                              session, from a host email or the coach's call. Claude writes it on request; the
+                              pipeline never regenerates it. Replaces the invite's pool-open time where present.)
    Rule: heats and lanes are shown ONLY when they come from a real heat sheet.
          Times of day are always labeled as estimates. */
 (() => {
@@ -11,7 +14,7 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch { } }
   };
 
-  let M = null, H = null;            // meet data, heat-sheet data
+  let M = null, H = null, TW = null;  // meet data, heat-sheet data, team warm-up assignments
   const state = { mode: "swimmer", swimmer: "", day: null, teamTab: "schedule" };
 
   // ---------- formatting ----------
@@ -23,6 +26,8 @@
     .replace("Breaststroke", "Breast").replace("Butterfly", "Fly").replace("Individual Medley", "IM").replace(" & Over", "&O").replace(" & Under", "&U");
   const dayCfg = d => M.meet.days[String(d)];
   const session = id => M.sessions.find(s => s.id === id);
+  const teamWu = sid => TW?.sessions?.[String(sid)] || null;  // {warmup, on_deck, lanes, pool, source}
+  const twDetail = (w, samePool) => [w.lanes ? `lanes ${w.lanes}` : "", w.pool && w.pool !== samePool ? `${w.pool} pool` : ""].filter(Boolean).join(" · ");
   const ev = n => M.events[String(n)];
   const needsCheckin = e => !M.checkin_events_match || new RegExp(M.checkin_events_match, "i").test(e.name);
   const RELAY_NOTE = "Relay lineup is from psych sheet; relay entries may change";
@@ -119,7 +124,9 @@
     const isPrelim = !isFinal && s.rows.some(r => r.round === "Prelims");  // non-prelim/final meets keep morning/afternoon/evening
     const part = s.start < 720 ? "Morning" : s.start < 960 ? "Afternoon" : "Evening";
     const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if they qualify" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
-    const wu = s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
+    const tw = teamWu(sid);
+    const wu = tw ? `<b>Riptides warm-up ${esc(tw.warmup)}</b>${tw.on_deck ? ` (on deck by ${esc(tw.on_deck)})` : ""}${twDetail(tw, s.pool) ? " · " + esc(twDetail(tw, s.pool)) : ""}`
+      : s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
     return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div></header>`;
   }
   function swimRow(it, sw) {
@@ -281,7 +288,10 @@
     const pts = [];
     for (const i of items.filter(i => i.definite)) {
       const s = session(i.session), date = dayCfg(i.day).date;
-      if (s.warmup) pts.push({ date, m: minsOf(s.warmup), label: `Warm-ups${s.warmup_note ? " (" + s.warmup_note + ")" : ""}`, day: i.day });
+      const tw = teamWu(i.session);
+      if (tw) pts.push({ date, m: minsOf(tw.on_deck || tw.warmup), day: i.day,
+        label: (tw.on_deck ? `On deck · Riptides warm-up ${tw.warmup}` : "Riptides warm-up") + (twDetail(tw) ? ` · ${twDetail(tw)}` : "") });
+      else if (s.warmup) pts.push({ date, m: minsOf(s.warmup), label: `Warm-ups${s.warmup_note ? " (" + s.warmup_note + ")" : ""}`, day: i.day });
       pts.push({ date, m: i.t, label: `Ev ${i.e.event} ${shortEv(i.e.name)}${i.real ? "" : " (event start, est.)"}`, day: i.day });
     }
     const up = pts.filter(p => p.date > t || (p.date === t && p.m >= nowM - 5)).sort((a, b) => a.date.localeCompare(b.date) || a.m - b.m)[0];
@@ -289,6 +299,17 @@
     const days = Math.round((new Date(up.date + "T00:00") - new Date(t + "T00:00")) / 864e5);
     const when = days === 0 ? (up.m - nowM > 0 ? `in ${Math.floor((up.m - nowM) / 60) ? Math.floor((up.m - nowM) / 60) + " h " : ""}${(up.m - nowM) % 60} min` : "now") : days === 1 ? "tomorrow" : `in ${days} days`;
     $("#next-up").innerHTML = `<div class="next"><small>Next up · ${esc(when)}</small><b>${esc(dayCfg(up.day).label)} ${fmt(up.m)}</b> — ${esc(up.label)}</div>`;
+  }
+  // where each Riptides warm-up came from goes in "Good to know", not in the Next up box
+  let renderNotes = () => { };
+  function twNotes() {
+    const out = [];
+    for (const [sid, w] of Object.entries(TW?.sessions || {})) {
+      const s = session(+sid); if (!s) continue;
+      const d = dayCfg(s.day), isFinal = /final/i.test(s.name), part = s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening";
+      out.push(`Riptides warm-up for ${d.label} ${isFinal ? "finals" : part}${s.pool ? ` (${s.pool} pool)` : ""}: ${w.source === "coach" ? "set by the coach" : "assigned by the host"}${w.note ? ". " + w.note : ""}.`);
+    }
+    return out;
   }
   function minsOf(s) { const m = /(\d{1,2}):(\d{2})\s*([AP]M)/i.exec(s); if (!m) return null; return (+m[1] % 12 + (m[3].toUpperCase() === "PM" ? 12 : 0)) * 60 + +m[2]; }
 
@@ -329,12 +350,14 @@
     $("#other-meets").innerHTML = others.length ? `<h3>Other meets</h3><ul>${others.slice().reverse().map(m => `<li><a href="?meet=${encodeURIComponent(m.slug)}">${esc(m.title)}</a> · ${esc(m.dates)}</li>`).join("")}</ul>` : "";
     M = await getJSON(`meets/${slug}/meet.json`);
     try { H = await getJSON(`meets/${slug}/heats.json`); } catch { H = null; }
+    try { TW = await getJSON(`meets/${slug}/team-warmups.json`); } catch { TW = null; }
     const m = M.meet;
     document.title = `VABR Riptides · Pool Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
     $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
     const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
-    $("#notes").innerHTML = [...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`);
+    renderNotes = () => { $("#notes").innerHTML = [...twNotes(), ...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`); };
+    renderNotes();
     $("#build-info").textContent = `Built from the host's timeline and psych sheet (${M.host_meet_name}) on ${new Date(M.generated).toLocaleDateString()}. Unofficial — the host's heat sheets and announcements win.`;
     const sel = $("#swimmer");
     sel.innerHTML += M.swimmers.map(s => `<option value="${esc(s.id)}">${esc(s.sort)} — ${s.age}</option>`).join("");
@@ -345,7 +368,10 @@
     sel.onchange = () => { state.swimmer = sel.value; state.day = null; save(); render(); };
     document.querySelectorAll(".mode button").forEach(b => b.onclick = () => { state.mode = b.dataset.mode; state.day = null; save(); render(); });
     render();
-    setInterval(async () => { try { const n = await getJSON(`meets/${slug}/heats.json`); if (JSON.stringify(n) !== JSON.stringify(H)) { H = n; render(); } } catch { } }, 120000);
+    setInterval(async () => {
+      try { const n = await getJSON(`meets/${slug}/heats.json`); if (JSON.stringify(n) !== JSON.stringify(H)) { H = n; render(); } } catch { }
+      try { const n = await getJSON(`meets/${slug}/team-warmups.json`); if (JSON.stringify(n) !== JSON.stringify(TW)) { TW = n; renderNotes(); render(); } } catch { }
+    }, 120000);
   }
   init().catch(err => { $("#view").innerHTML = `<div class="empty">Couldn't load meet data (${esc(err.message)}).</div>`; });
 })();

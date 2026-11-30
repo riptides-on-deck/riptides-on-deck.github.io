@@ -90,6 +90,33 @@ The coach's original instructions say `py` / `winget`; here use:
   account level (github.com/settings/pages, "Verified domains"), which is a different page.
 - Other teams could later get `<team>.pooldeck.team` via their own CNAME.
 
+## Team warm-ups (`meets/<slug>/team-warmups.json`, added 2026-11-30)
+The invite only gives pool-open times. The Riptides' own slot comes later, from a host email
+("Warmups for Riptides start at 5:45 in lanes 3, 4, 5, on deck by 5:30") or the coach's own call.
+- Claude writes this file on request; the pipeline never generates or touches it, so it survives
+  every heat-sheet run. Shape (keys = session ids from `meet.json` `sessions[].id`):
+  `{"sessions": {"3": {"warmup": "5:45 AM", "on_deck": "5:30 AM", "lanes": "3–5", "pool": "Deep End",
+  "source": "host email" | "coach", "note": "optional extra sentence"}}}` — times as `h:mm AM/PM`;
+  `on_deck`, `lanes`, `pool`, `note` optional.
+- Where it shows: the Next up box (at the on-deck time if given) and the session header, replacing the
+  invite's pool-open time. **Where it came from (host email / coach) goes ONLY in "Good to know"** —
+  the coach does not want it in the Next up box. Real assigned times: no "est." label.
+- **Map the coach's words to session ids and READ IT BACK before pushing** ("Sat AM Prelims, Deep End
+  (session 8): warm-up 5:45, on deck 5:30, lanes 3–5, from coach — push?"). Many meets have ONE session
+  at a time; some run two at once (e.g. boys Deep End / girls Shallow End). Check `meet.json`: only
+  when more than one session matches the day/time the coach named, ask which (or set both) — never
+  guess, and never ask about pools when there's only one match. `pool` in the entry is optional.
+- A change replaces the entry; "cancel that" deletes it (the invite time comes back). app.js re-polls
+  the file every 2 minutes, so open pages update without a reload.
+
+## Phone access: "Riptides Pool Deck" Remote Control server
+`claude-riptides-rc.service` (unit source in the homelab repo, `systemd/`) runs
+`claude remote-control --name 'Riptides Pool Deck'` in this folder inside tmux socket
+`claude-riptides-rc` (`tmux -L claude-riptides-rc attach`, Ctrl-b d to leave). The coach opens it from
+the Claude phone app. `.claude/settings.local.json` (gitignored, Krang only) pre-allows the site
+scripts, git/gh for this repo, edits under `meets/`, and reading phone uploads; anything else (app.js,
+CSS, team.json) still prompts. **The coach's "push"/"yes" in chat is the approval to publish.**
+
 ## Workflows
 **New PDF** (coach gives a path; Windows paths are under `/mnt/c/...`):
 1. Copy it into `incoming/`, run `~/.venvs/riptides/bin/python scripts/process.py`, and report what
