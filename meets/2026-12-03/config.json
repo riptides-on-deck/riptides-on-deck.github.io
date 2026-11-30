@@ -37,7 +37,7 @@
       "warmup": "4:45 PM",
       "warmup_end": "5:35 PM",
       "start_override": "5:45 PM",
-      "note": "Distance session: bring your own timer and lap counter."
+      "note": "Distance events: bring your own timer and lap counter."
     },
     "2": {
       "warmup": "4:45 PM",
@@ -112,6 +112,10 @@
     2,
     115,
     116
+  ],
+  "own_timer_events": [
+    1,
+    2
   ],
   "notes": [
     "Warm-up times are pool-open times from the meet invite. Club warm-up slots and lanes come from the host by email.",
