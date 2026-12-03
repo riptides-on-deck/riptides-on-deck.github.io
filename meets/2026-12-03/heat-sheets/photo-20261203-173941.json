@@ -3,8 +3,8 @@
  "session": "Photo \u00b7 Prelims",
  "label": "Photo: Thu PM (photos)",
  "printed": null,
- "uploaded": "2026-12-03T22:25:24+00:00",
- "file": "photo-20261203-172524.json",
+ "uploaded": "2026-12-03T22:39:41+00:00",
+ "file": "photo-20261203-173941.json",
  "events": [
   {
    "event": 3,
@@ -22,7 +22,8 @@
        "age": 11,
        "lane": 2
       }
-     ]
+     ],
+     "start": "5:30 PM"
     }
    ],
    "alternates": []
@@ -43,7 +44,8 @@
        "age": 10,
        "lane": 9
       }
-     ]
+     ],
+     "start": "6:09 PM"
     }
    ],
    "alternates": []
@@ -64,7 +66,8 @@
        "age": 11,
        "lane": 5
       }
-     ]
+     ],
+     "start": "6:13 PM"
     }
    ],
    "alternates": []
@@ -85,7 +88,8 @@
        "age": 10,
        "lane": 6
       }
-     ]
+     ],
+     "start": "7:11 PM"
     }
    ],
    "alternates": []
@@ -106,7 +110,8 @@
        "age": 13,
        "lane": 2
       }
-     ]
+     ],
+     "start": "6:35 PM"
     }
    ],
    "alternates": []
