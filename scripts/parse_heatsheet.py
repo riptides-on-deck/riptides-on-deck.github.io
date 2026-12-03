@@ -58,6 +58,10 @@ def parse(path):
             events[num] = {"event": num, "name": name, "relay": "Relay" in name, "heats": [], "alternates": []}
         return events[num]
 
+    def starts(line):  # the host's printed "Starts at 06:35 PM" on a heat line (2026-12-03)
+        st = re.search(r"Starts at\s+(\d{1,2}:\d{2}\s*[AP]M)", line, re.I)
+        return {"start": st.group(1).upper()} if st else {}
+
     for line in column_lines(pdf):
         if not line:
             continue
@@ -67,14 +71,14 @@ def parse(path):
             ev = get_event(int(m.group(3)), m.group(4).strip())
             heat = next((h for h in ev["heats"] if h["heat"] == int(m.group(1))), None)
             if heat is None:
-                heat = {"heat": int(m.group(1)), "of": None, "round": m.group(2).title(), "entries": []}
+                heat = {"heat": int(m.group(1)), "of": None, "round": m.group(2).title(), "entries": [], **starts(line)}
                 ev["heats"].append(heat)
         elif m := RE_HEAT_OF.match(line):
-            heat = {"heat": int(m.group(1)), "of": int(m.group(2)), "round": m.group(3).title(), "entries": []}
+            heat = {"heat": int(m.group(1)), "of": int(m.group(2)), "round": m.group(3).title(), "entries": [], **starts(line)}
             ev["heats"].append(heat)
         elif m := RE_HEAT_FINAL.match(line):
             heat = {"heat": int(m.group(1)), "of": None, "round": "Finals",
-                    "group": m.group(2).strip(), "final": m.group(3).upper(), "entries": []}
+                    "group": m.group(2).strip(), "final": m.group(3).upper(), "entries": [], **starts(line)}
             ev["heats"].append(heat)
         elif m := RE_ALT.match(line):
             heat = {"alternates": True, "group": m.group(1).strip(), "entries": []}

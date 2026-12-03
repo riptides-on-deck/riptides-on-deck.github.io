@@ -34,6 +34,8 @@ def merge(sheets, team):
                         continue
                     key = f"{team}|{x['relay']}" if "relay" in x else swimmer_key(x["name"], x["age"], x["team"])
                     spot = {"heat": h["heat"], "lane": x["lane"]}
+                    if h.get("start"):
+                        spot["start"] = h["start"]  # host's printed "Starts at" time
                     if h.get("of") and not h.get("final"):
                         spot["of"] = h["of"]
                     if h.get("final"):

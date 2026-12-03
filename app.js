@@ -58,7 +58,8 @@
     return (other && !other.missing) ? other : first || other || { loaded: false };
   }
   // heat start estimate: event start + (heat-1) × average heat length from the host's timeline
-  function heatTime(row, heat, of) {
+  function heatTime(row, heat, of, start) {
+    if (start && minsOf(start) != null) return minsOf(start);  // host's printed "Starts at" time wins
     const n = of || row.heats || 1;
     return row.start + (heat - 1) * (row.duration / Math.max(n, 1));
   }
@@ -72,7 +73,7 @@
       if (e.type === "timed_final_top_heat_at_night" && e.final && en.rank <= e.final.entries) { row = e.final; atNight = true; }
       const spot = realSpot(en.event, sw.id, atNight ? "finals" : "heats", e.type === "timed_final");
       const it = { kind: "swim", en, e, row, session: row.session, day: row.day, definite: true, atNight, spot };
-      it.t = spot.heat ? heatTime(row, spot.heat, spot.of) : row.start;
+      it.t = spot.heat ? heatTime(row, spot.heat, spot.of, spot.start) : row.start;
       it.real = !!spot.heat;
       items.push(it);
 
@@ -86,7 +87,7 @@
           spot: fs, cut, seededIn, gap: (s != null && c != null) ? s - c : null, rule };
         fi.definite = fs.loaded && !!fs.heat;
         fi.out = fs.loaded && !fs.heat;
-        fi.t = fs.heat ? heatTime(e.final, fs.heat, null) : e.final.start;
+        fi.t = fs.heat ? heatTime(e.final, fs.heat, null, fs.start) : e.final.start;
         fi.real = !!fs.heat;
         it.finalInfo = fi;
         items.push(fi);
@@ -99,7 +100,7 @@
       const bucket = /final/i.test(sess.name) ? "finals" : "heats";
       const spot = realSpot(r.event, key, bucket, e.type === "timed_final");
       items.push({ kind: "relay", rel, e, row: e.swim, session: e.swim.session, day: e.swim.day, definite: true, spot,
-        t: spot.heat ? heatTime(e.swim, spot.heat, spot.of) : e.swim.start, real: !!spot.heat });
+        t: spot.heat ? heatTime(e.swim, spot.heat, spot.of, spot.start) : e.swim.start, real: !!spot.heat });
     }
     return items;
   }

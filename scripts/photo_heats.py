@@ -14,6 +14,7 @@ Draft (written by Claude from the photo; only what the photo SHOWS -- never fill
    "entries": [
      {"event": 12, "heat": 5, "lane": 4, "swimmer": "Oliver Queen"},
      {"event": 12, "heat": 4, "of": 7, "lane": 2, "swimmer": "Thatcher Kidd"},   # "of" only if printed
+     {"event": 12, "heat": 6, "lane": 7, "swimmer": "Oliver Queen", "start": "8:58 AM"},  # printed "Starts at"
      {"event": 49, "heat": 2, "lane": 3, "relay": "A"},
      {"event": 12, "heat": 2, "lane": 4, "final": "A", "swimmer": "Oliver Queen"},  # finals sheet
      {"event": 12, "alternate": 1, "swimmer": "Thatcher Kidd"},                    # finals alternates
@@ -153,6 +154,7 @@ def readback(draft, good):
                 parts.append(f"{g['_who']} Alt #{g['alternate']}")
             else:
                 parts.append(f"{g['_who']} H{g['heat']}{('/' + str(g['of'])) if g.get('of') else ''} L{g['lane']}"
+                             f"{(' @' + g['start']) if g.get('start') else ''}"
                              f"{(' ' + g['final'] + ' final') if g.get('final') else ''}{' (override)' if g.get('override') else ''}")
         lines.append(f"Ev {num} {short(ev)}: " + " · ".join(parts))
     return f"{draft['round'].upper()} from photo{(' — ' + draft['label']) if draft.get('label') else ''}\n" + "\n".join(lines)
@@ -184,6 +186,8 @@ def to_sheet(draft, good, team, stamp):
                 h.update({"final": g["final"], "group": None})
             e["heats"].append(h)
         h["of"] = h["of"] or g.get("of")
+        if g.get("start"):
+            h["start"] = g["start"]
         h["entries"].append(entry)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     return {"source": "photo", "session": "Photo · Finals" if draft["round"] == "finals" else "Photo · Prelims",
