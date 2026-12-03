@@ -81,12 +81,16 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
 ("Warmups for Riptides start at 5:45 in lanes 3, 4, 5, on deck by 5:30") or the coach's own call.
 - Claude writes this file on request; the pipeline never generates or touches it, so it survives
   every heat-sheet run. Shape (keys = session ids from `meet.json` `sessions[].id`):
-  `{"sessions": {"3": {"warmup": "5:45 AM", "on_deck": "5:30 AM", "lanes": "3–5", "pool": "Deep End",
-  "source": "host email" | "coach", "note": "optional extra sentence"}}}` — times as `h:mm AM/PM`;
-  `on_deck`, `lanes`, `pool`, `note` optional.
-- Where it shows: the Next up box (at the on-deck time if given) and the session header, replacing the
-  invite's pool-open time. **Where it came from (host email / coach) goes ONLY in "Good to know"** —
-  the coach does not want it in the Next up box. Real assigned times: no "est." label.
+  `{"days": {"2": {"shirt": "Aqua Green shirt"}}, "sessions": {"3": {"warmup": "5:45 AM", "on_deck":
+  "5:30 AM", "lanes": "3–5", "pool": "Deep End", "source": "host email" | "coach", "note": "optional
+  extra sentence"}}}` — times as `h:mm AM/PM`; `days` (keys = meet day numbers), `on_deck`, `lanes`,
+  `pool`, `note` optional. `source` is kept for the record but not shown anywhere.
+- Where it shows: the Next up box (at the on-deck time if given) and the light-blue session header
+  (warm-up line, then "Shirt:" for every session that day, then the session's note). **Nothing about
+  warm-ups or shirts goes in "Good to know"** — the coach asked for it short (2026-12-02). Real
+  assigned times: no "est." label.
+- **The host's own warm-up lane sheet** (often a link in the email) gives lanes. Check shared lanes by
+  looking at the RENDERED page (stacked team names in one cell), not by text positions.
 - **"Post the warm-up from that email":** read it with
   `~/.venvs/riptides/bin/python scripts/mail_watch.py --recent` (last 3 allowlisted emails, full text,
   read-only) — don't dig through the watcher's internals.

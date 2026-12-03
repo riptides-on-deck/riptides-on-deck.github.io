@@ -1,6 +1,6 @@
 :root{
   --ink:#0d1b2a; --muted:#5b6b7c; --line:#dfe6ec; --bg:#f4f7f9; --card:#fff;
-  --navy:#0c3d78; --sea:#1a6fb3; --sea-soft:#e7f2fb; --logo-light:#3ea4e2; --gold:#b7791f; --gold-soft:#fdf3e1;
+  --navy:#0c3d78; --sea:#1a6fb3; --sea-soft:#e7f2fb; --head:#dcecf9; --head-line:#bcd8ef; --logo-light:#3ea4e2; --gold:#b7791f; --gold-soft:#fdf3e1;
   --ok:#1f7a4d; --ok-soft:#e5f4ec; --warn:#9a3412; --warn-soft:#fdeee6;
 }
 *{box-sizing:border-box}
@@ -44,10 +44,11 @@ body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 .next b{font-size:17px}
 
 .block{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}
-.block > header{padding:10px 14px;background:#fafcfd;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
-.block > header h2{margin:0;font-size:15px}
+.block > header{padding:12px 14px;background:var(--head);border-bottom:1px solid var(--head-line);display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.block > header h2{margin:0;font-size:16px;color:var(--navy)}
 .block > header .meta{font-size:13px;color:var(--muted)}
-.block.final > header{background:var(--sea-soft)}
+.block > header .team-wu{flex-basis:100%;font-size:13px;color:var(--ink);border-top:1px solid var(--head-line);padding-top:6px;margin-top:2px}
+.block > header .team-wu div + div{margin-top:2px}
 .row{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:11px 14px;border-top:1px solid var(--line)}
 .row:first-of-type{border-top:0}
 .row .t{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;font-size:14px}

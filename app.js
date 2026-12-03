@@ -3,7 +3,9 @@
                            -> meets/<slug>/heats.json (optional; real heat sheets, added during the meet)
                            -> meets/<slug>/team-warmups.json (optional; Riptides' own warm-up assignment per
                               session, from a host email or the coach's call. Claude writes it on request; the
-                              pipeline never regenerates it. Replaces the invite's pool-open time where present.)
+                              pipeline never regenerates it. Replaces the invite's pool-open time where present.
+                              Optional "days": {"<day>": {"shirt": "..."}} shows the day's shirt in every session
+                              header that day; a session's "note" shows in its header too.)
    Rule: heats and lanes are shown ONLY when they come from a real heat sheet.
          Times of day are always labeled as estimates. */
 (() => {
@@ -26,7 +28,8 @@
     .replace("Breaststroke", "Breast").replace("Butterfly", "Fly").replace("Individual Medley", "IM").replace(" & Over", "&O").replace(" & Under", "&U");
   const dayCfg = d => M.meet.days[String(d)];
   const session = id => M.sessions.find(s => s.id === id);
-  const teamWu = sid => TW?.sessions?.[String(sid)] || null;  // {warmup, on_deck, lanes, pool, source}
+  const teamWu = sid => TW?.sessions?.[String(sid)] || null;
+  const teamDay = day => TW?.days?.[String(day)] || null;  // {shirt}  // {warmup, on_deck, lanes, pool, source}
   const twDetail = (w, samePool) => [w.lanes ? `lanes ${w.lanes}` : "", w.pool && w.pool !== samePool ? `${w.pool} pool` : ""].filter(Boolean).join(" · ");
   const ev = n => M.events[String(n)];
   const needsCheckin = e => !M.checkin_events_match || new RegExp(M.checkin_events_match, "i").test(e.name);
@@ -133,9 +136,15 @@
     const part = s.start < 720 ? "Morning" : s.start < 960 ? "Afternoon" : "Evening";
     const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if they qualify" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
     const tw = teamWu(sid);
-    const wu = tw ? `<b>Riptides warm-up ${esc(tw.warmup)}</b>${tw.on_deck ? ` (on deck by ${esc(tw.on_deck)})` : ""}${twDetail(tw, s.pool) ? " · " + esc(twDetail(tw, s.pool)) : ""}`
-      : s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
-    return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div></header>`;
+    const td = teamDay(s.day);
+    const wu = tw ? "" : s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
+    // the Riptides' own warm-up, the day's shirt and any session note sit in the header itself
+    const team = [
+      tw ? `<div><b>Riptides warm-up ${esc(tw.warmup)}</b>${tw.on_deck ? ` · on deck by ${esc(tw.on_deck)}` : ""}${twDetail(tw, s.pool) ? " · " + esc(twDetail(tw, s.pool)) : ""}</div>` : "",
+      td?.shirt ? `<div><b>Shirt:</b> ${esc(td.shirt)}</div>` : "",
+      tw?.note ? `<div>${esc(tw.note.trim().replace(/[.\s]+$/, ""))}.</div>` : "",
+    ].join("");
+    return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div>${team ? `<div class="team-wu">${team}</div>` : ""}</header>`;
   }
   function swimRow(it, sw) {
     const { en, e } = it;
@@ -309,17 +318,7 @@
     const when = days === 0 ? (up.m - nowM > 0 ? `in ${Math.floor((up.m - nowM) / 60) ? Math.floor((up.m - nowM) / 60) + " h " : ""}${(up.m - nowM) % 60} min` : "now") : days === 1 ? "tomorrow" : `in ${days} days`;
     $("#next-up").innerHTML = `<div class="next"><small>Next up · ${esc(when)}</small><b>${esc(dayCfg(up.day).label)} ${fmt(up.m)}</b> — ${esc(up.label)}</div>`;
   }
-  // where each Riptides warm-up came from goes in "Good to know", not in the Next up box
   let renderNotes = () => { };
-  function twNotes() {
-    const out = [];
-    for (const [sid, w] of Object.entries(TW?.sessions || {})) {
-      const s = session(+sid); if (!s) continue;
-      const d = dayCfg(s.day), isFinal = /final/i.test(s.name), part = s.start < 720 ? "morning" : s.start < 960 ? "afternoon" : "evening";
-      out.push(`Riptides warm-up for ${d.label} ${isFinal ? "finals" : part}${s.pool ? ` (${s.pool} pool)` : ""}: ${w.source === "coach" ? "set by the coach" : "assigned by the host"}${w.note ? ". " + w.note.trim().replace(/[.\s]+$/, "") : ""}.`);
-    }
-    return out;
-  }
   function minsOf(s) { const m = /(\d{1,2}):(\d{2})\s*([AP]M)/i.exec(s); if (!m) return null; return (+m[1] % 12 + (m[3].toUpperCase() === "PM" ? 12 : 0)) * 60 + +m[2]; }
 
   function renderStatus() {
@@ -365,7 +364,7 @@
     $("#meet-title").textContent = m.title;
     $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
     const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
-    renderNotes = () => { $("#notes").innerHTML = [...twNotes(), ...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`); };
+    renderNotes = () => { $("#notes").innerHTML = [...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`); };
     renderNotes();
     $("#build-info").textContent = `Built from the host's timeline and psych sheet (${M.host_meet_name}) on ${new Date(M.generated).toLocaleDateString()}. Unofficial — the host's heat sheets and announcements win.`;
     const sel = $("#swimmer");
