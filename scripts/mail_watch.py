@@ -398,13 +398,21 @@ def main():
         m, uidvalidity = connect(cfg)
     except (imaplib.IMAP4.error, OSError) as e:
         log("mail login/connect failed:", e)
-        if not a.dry_run and not st.get("mail_alerted"):
-            notify("Pool Deck: can't read the team inbox", f"{type(e).__name__}: {str(e)[:120]}. "
-                   "If the app password was revoked, make a new one (myaccount.google.com/apppasswords).", cfg["claude_url"])
+        # Gmail sometimes just times out once (2026-12-02 07:11, 2026-12-03 12:01; next pass fine), so a
+        # network error alerts only on the 2nd failed pass in a row. A REJECTED login (IMAP4.error, e.g. a
+        # revoked app password) alerts at once.
+        st["mail_fails"] = st.get("mail_fails", 0) + 1
+        login_rejected = isinstance(e, imaplib.IMAP4.error)
+        if not a.dry_run and not st.get("mail_alerted") and (login_rejected or st["mail_fails"] >= 2):
+            hint = ("Gmail rejected the login: if the app password was revoked, make a new one "
+                    "(myaccount.google.com/apppasswords)." if login_rejected else
+                    f"{st['mail_fails']} checks in a row failed to reach Gmail; it keeps retrying every 5 minutes.")
+            notify("Pool Deck: can't read the team inbox", f"{type(e).__name__}: {str(e)[:120]}. {hint}", cfg["claude_url"])
             st["mail_alerted"] = True
-            save_state(st)
+        save_state(st)
         return 1
     st["mail_alerted"] = False
+    st["mail_fails"] = 0
     try:
         if a.list_senders:
             from collections import Counter
