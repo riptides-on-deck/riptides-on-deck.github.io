@@ -36,13 +36,11 @@
     "1": {
       "warmup": "4:45 PM",
       "warmup_end": "5:35 PM",
-      "start_override": "5:45 PM",
       "note": "Distance events: bring your own timer and lap counter."
     },
     "2": {
       "warmup": "4:45 PM",
-      "warmup_end": "5:35 PM",
-      "start_override": "5:45 PM"
+      "warmup_end": "5:35 PM"
     },
     "3": {
       "warmup": "7:30 AM"

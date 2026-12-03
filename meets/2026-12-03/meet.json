@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:11",
+ "generated": "2026-12-03T02:27",
  "meet": {
   "slug": "2026-12-03",
   "title": "Swim & Tri Speedo Winter Champs",
@@ -55,9 +55,9 @@
    "name": "1650 Session- Deep End",
    "pool": "Deep End",
    "day": 1,
-   "start": 1065,
+   "start": 1050,
    "start_timeline": 1050,
-   "finish": 1146,
+   "finish": 1131,
    "warmup": "4:45 PM",
    "warmup_end": "5:35 PM",
    "warmup_note": null,
@@ -69,19 +69,19 @@
      "name": "Girls 13 & Over 1650 Freestyle",
      "entries": 15,
      "heats": 2,
-     "start": 1065,
+     "start": 1050,
      "break_before": 0,
-     "duration": 41
+     "duration": 42
     },
     {
      "round": "Finals",
      "event": 2,
      "name": "Boys 13 & Over 1650 Freestyle",
-     "entries": 15,
+     "entries": 16,
      "heats": 2,
-     "start": 1106,
+     "start": 1092,
      "break_before": 0,
-     "duration": 40
+     "duration": 39
     }
    ]
   },
@@ -90,9 +90,9 @@
    "name": "12&Under Thursday Session- Shallow End",
    "pool": "Shallow End",
    "day": 1,
-   "start": 1065,
+   "start": 1050,
    "start_timeline": 1050,
-   "finish": 1179,
+   "finish": 1170,
    "warmup": "4:45 PM",
    "warmup_end": "5:35 PM",
    "warmup_note": null,
@@ -102,11 +102,11 @@
      "round": "Finals",
      "event": 3,
      "name": "Girls 11-12 200 IM",
-     "entries": 28,
-     "heats": 4,
-     "start": 1065,
+     "entries": 27,
+     "heats": 3,
+     "start": 1050,
      "break_before": 0,
-     "duration": 14
+     "duration": 11
     },
     {
      "round": "Finals",
@@ -114,9 +114,9 @@
      "name": "Boys 11-12 200 IM",
      "entries": 19,
      "heats": 3,
-     "start": 1079,
+     "start": 1061,
      "break_before": 0,
-     "duration": 12
+     "duration": 11
     },
     {
      "round": "Finals",
@@ -124,9 +124,9 @@
      "name": "Girls 10 & Under 200 IM",
      "entries": 21,
      "heats": 3,
-     "start": 1091,
+     "start": 1072,
      "break_before": 0,
-     "duration": 11
+     "duration": 12
     },
     {
      "round": "Finals",
@@ -134,7 +134,7 @@
      "name": "Boys 10 & Under 200 IM",
      "entries": 21,
      "heats": 3,
-     "start": 1102,
+     "start": 1084,
      "break_before": 0,
      "duration": 12
     },
@@ -142,11 +142,11 @@
      "round": "Finals",
      "event": 7,
      "name": "Girls 11-12 500 Freestyle",
-     "entries": 18,
-     "heats": 2,
-     "start": 1114,
+     "entries": 19,
+     "heats": 3,
+     "start": 1096,
      "break_before": 0,
-     "duration": 15
+     "duration": 25
     },
     {
      "round": "Finals",
@@ -154,7 +154,7 @@
      "name": "Boys 11-12 500 Freestyle",
      "entries": 16,
      "heats": 2,
-     "start": 1129,
+     "start": 1121,
      "break_before": 0,
      "duration": 14
     },
@@ -164,9 +164,9 @@
      "name": "Girls 10 & Under 500 Freestyle",
      "entries": 13,
      "heats": 2,
-     "start": 1143,
+     "start": 1135,
      "break_before": 0,
-     "duration": 18
+     "duration": 17
     },
     {
      "round": "Finals",
@@ -174,7 +174,7 @@
      "name": "Boys 10 & Under 500 Freestyle",
      "entries": 12,
      "heats": 2,
-     "start": 1161,
+     "start": 1152,
      "break_before": 0,
      "duration": 18
     }
@@ -187,7 +187,7 @@
    "day": 2,
    "start": 520,
    "start_timeline": 520,
-   "finish": 741,
+   "finish": 739,
    "warmup": "7:30 AM",
    "warmup_end": null,
    "warmup_note": null,
@@ -197,7 +197,7 @@
      "round": "Prelims",
      "event": 11,
      "name": "Girls 13-14 100 Butterfly",
-     "entries": 49,
+     "entries": 48,
      "heats": 6,
      "start": 520,
      "break_before": 0,
@@ -207,11 +207,11 @@
      "round": "Prelims",
      "event": 12,
      "name": "Boys 13-14 100 Butterfly",
-     "entries": 56,
+     "entries": 57,
      "heats": 7,
      "start": 531,
      "break_before": 0,
-     "duration": 13
+     "duration": 12
     },
     {
      "round": "Prelims",
@@ -219,19 +219,19 @@
      "name": "Boys 15 & Over 100 Butterfly",
      "entries": 64,
      "heats": 8,
-     "start": 544,
+     "start": 543,
      "break_before": 0,
-     "duration": 12
+     "duration": 13
     },
     {
      "round": "Prelims",
      "event": 15,
      "name": "Girls 13-14 100 Breaststroke",
-     "entries": 53,
+     "entries": 54,
      "heats": 6,
      "start": 556,
      "break_before": 0,
-     "duration": 12
+     "duration": 11
     },
     {
      "round": "Prelims",
@@ -239,9 +239,9 @@
      "name": "Boys 13-14 100 Breaststroke",
      "entries": 50,
      "heats": 6,
-     "start": 568,
+     "start": 567,
      "break_before": 0,
-     "duration": 11
+     "duration": 12
     },
     {
      "round": "Prelims",
@@ -251,17 +251,17 @@
      "heats": 6,
      "start": 579,
      "break_before": 0,
-     "duration": 11
+     "duration": 10
     },
     {
      "round": "Prelims",
      "event": 19,
      "name": "Girls 13-14 200 Freestyle",
-     "entries": 56,
+     "entries": 55,
      "heats": 7,
-     "start": 590,
+     "start": 589,
      "break_before": 0,
-     "duration": 21
+     "duration": 20
     },
     {
      "round": "Prelims",
@@ -269,7 +269,7 @@
      "name": "Boys 13-14 200 Freestyle",
      "entries": 65,
      "heats": 8,
-     "start": 611,
+     "start": 609,
      "break_before": 0,
      "duration": 23
     },
@@ -277,9 +277,9 @@
      "round": "Prelims",
      "event": 22,
      "name": "Boys 15 & Over 200 Freestyle",
-     "entries": 77,
+     "entries": 76,
      "heats": 9,
-     "start": 634,
+     "start": 632,
      "break_before": 0,
      "duration": 23
     },
@@ -287,11 +287,11 @@
      "round": "Prelims",
      "event": 23,
      "name": "Girls 13-14 50 Backstroke",
-     "entries": 66,
+     "entries": 65,
      "heats": 8,
-     "start": 657,
+     "start": 655,
      "break_before": 0,
-     "duration": 10
+     "duration": 11
     },
     {
      "round": "Prelims",
@@ -299,9 +299,9 @@
      "name": "Boys 13-14 50 Backstroke",
      "entries": 65,
      "heats": 8,
-     "start": 667,
+     "start": 666,
      "break_before": 0,
-     "duration": 11
+     "duration": 10
     },
     {
      "round": "Prelims",
@@ -309,7 +309,7 @@
      "name": "Boys 15 & Over 50 Backstroke",
      "entries": 53,
      "heats": 6,
-     "start": 678,
+     "start": 676,
      "break_before": 0,
      "duration": 8
     },
@@ -319,7 +319,7 @@
      "name": "Girls 13-14 400 IM",
      "entries": 21,
      "heats": 3,
-     "start": 686,
+     "start": 684,
      "break_before": 0,
      "duration": 20
     },
@@ -329,7 +329,7 @@
      "name": "Boys 13-14 400 IM",
      "entries": 20,
      "heats": 3,
-     "start": 706,
+     "start": 704,
      "break_before": 0,
      "duration": 18
     },
@@ -339,7 +339,7 @@
      "name": "Boys 15 & Over 400 IM",
      "entries": 19,
      "heats": 3,
-     "start": 724,
+     "start": 722,
      "break_before": 0,
      "duration": 17
     }
@@ -352,7 +352,7 @@
    "day": 2,
    "start": 520,
    "start_timeline": 520,
-   "finish": 723,
+   "finish": 717,
    "warmup": "7:30 AM",
    "warmup_end": null,
    "warmup_note": null,
@@ -362,7 +362,7 @@
      "round": "Finals-S",
      "event": 31,
      "name": "Girls 11-12 200 Backstroke",
-     "entries": 31,
+     "entries": 32,
      "heats": 4,
      "start": 520,
      "break_before": 0,
@@ -372,7 +372,7 @@
      "round": "Finals-S",
      "event": 32,
      "name": "Boys 11-12 200 Backstroke",
-     "entries": 16,
+     "entries": 15,
      "heats": 2,
      "start": 535,
      "break_before": 0,
@@ -402,7 +402,7 @@
      "round": "Prelims",
      "event": 36,
      "name": "Boys 11-12 200 Freestyle",
-     "entries": 43,
+     "entries": 42,
      "heats": 5,
      "start": 578,
      "break_before": 0,
@@ -412,7 +412,7 @@
      "round": "Prelims",
      "event": 17,
      "name": "Girls 15 & Over 100 Breaststroke",
-     "entries": 51,
+     "entries": 50,
      "heats": 6,
      "start": 594,
      "break_before": 0,
@@ -422,7 +422,7 @@
      "round": "Prelims",
      "event": 39,
      "name": "Girls 11-12 100 Butterfly",
-     "entries": 42,
+     "entries": 43,
      "heats": 5,
      "start": 605,
      "break_before": 0,
@@ -442,11 +442,11 @@
      "round": "Prelims",
      "event": 21,
      "name": "Girls 15 & Over 200 Freestyle",
-     "entries": 91,
-     "heats": 11,
+     "entries": 90,
+     "heats": 10,
      "start": 622,
      "break_before": 0,
-     "duration": 31
+     "duration": 27
     },
     {
      "round": "Prelims",
@@ -454,29 +454,29 @@
      "name": "Girls 11-12 50 Breaststroke",
      "entries": 63,
      "heats": 7,
-     "start": 653,
+     "start": 649,
      "break_before": 0,
-     "duration": 8
+     "duration": 9
     },
     {
      "round": "Prelims",
      "event": 44,
      "name": "Boys 11-12 50 Breaststroke",
-     "entries": 46,
-     "heats": 6,
-     "start": 661,
+     "entries": 45,
+     "heats": 5,
+     "start": 658,
      "break_before": 0,
-     "duration": 8
+     "duration": 6
     },
     {
      "round": "Prelims",
      "event": 25,
      "name": "Girls 15 & Over 50 Backstroke",
-     "entries": 73,
-     "heats": 9,
-     "start": 669,
+     "entries": 71,
+     "heats": 8,
+     "start": 664,
      "break_before": 0,
-     "duration": 12
+     "duration": 11
     },
     {
      "round": "Finals",
@@ -484,7 +484,7 @@
      "name": "Girls 11-12 400 IM",
      "entries": 8,
      "heats": 1,
-     "start": 681,
+     "start": 675,
      "break_before": 0,
      "duration": 8
     },
@@ -494,7 +494,7 @@
      "name": "Boys 11-12 400 IM",
      "entries": 5,
      "heats": 1,
-     "start": 689,
+     "start": 683,
      "break_before": 0,
      "duration": 6
     },
@@ -504,7 +504,7 @@
      "name": "Girls 15 & Over 400 IM",
      "entries": 26,
      "heats": 3,
-     "start": 695,
+     "start": 689,
      "break_before": 0,
      "duration": 18
     },
@@ -514,7 +514,7 @@
      "name": "Girls 11-12 200 Medley Relay",
      "entries": 13,
      "heats": 2,
-     "start": 713,
+     "start": 707,
      "break_before": 0,
      "duration": 7
     },
@@ -524,7 +524,7 @@
      "name": "Boys 11-12 200 Medley Relay",
      "entries": 8,
      "heats": 1,
-     "start": 720,
+     "start": 714,
      "break_before": 0,
      "duration": 3
     }
@@ -547,7 +547,7 @@
      "round": "Prelims",
      "event": 33,
      "name": "Girls 10 & Under 50 Backstroke",
-     "entries": 76,
+     "entries": 75,
      "heats": 9,
      "start": 775,
      "break_before": 0,
@@ -557,7 +557,7 @@
      "round": "Prelims",
      "event": 34,
      "name": "Boys 10 & Under 50 Backstroke",
-     "entries": 68,
+     "entries": 69,
      "heats": 8,
      "start": 790,
      "break_before": 0,
@@ -567,7 +567,7 @@
      "round": "Prelims",
      "event": 37,
      "name": "Girls 10 & Under 200 Freestyle",
-     "entries": 47,
+     "entries": 46,
      "heats": 6,
      "start": 802,
      "break_before": 0,
@@ -577,7 +577,7 @@
      "round": "Prelims",
      "event": 38,
      "name": "Boys 10 & Under 200 Freestyle",
-     "entries": 48,
+     "entries": 49,
      "heats": 6,
      "start": 824,
      "break_before": 0,
@@ -607,19 +607,19 @@
      "round": "Prelims",
      "event": 45,
      "name": "Girls 10 & Under 50 Breaststroke",
-     "entries": 69,
+     "entries": 68,
      "heats": 8,
      "start": 860,
      "break_before": 0,
-     "duration": 12
+     "duration": 11
     },
     {
      "round": "Prelims",
      "event": 46,
      "name": "Boys 10 & Under 50 Breaststroke",
-     "entries": 55,
+     "entries": 56,
      "heats": 7,
-     "start": 872,
+     "start": 871,
      "break_before": 0,
      "duration": 10
     },
@@ -629,9 +629,9 @@
      "name": "Girls 10 & Under 200 Medley Relay",
      "entries": 13,
      "heats": 2,
-     "start": 882,
+     "start": 881,
      "break_before": 0,
-     "duration": 7
+     "duration": 8
     },
     {
      "round": "Finals",
@@ -931,7 +931,7 @@
      "heats": 2,
      "start": 1104,
      "break_before": 0,
-     "duration": 5
+     "duration": 4
     },
     {
      "round": "Finals",
@@ -939,9 +939,9 @@
      "name": "Boys 15 & Over 100 Breaststroke",
      "entries": 27,
      "heats": 3,
-     "start": 1109,
+     "start": 1108,
      "break_before": 0,
-     "duration": 6
+     "duration": 7
     },
     {
      "round": "Finals",
@@ -1072,7 +1072,7 @@
      "round": "Prelims",
      "event": 55,
      "name": "Girls 13-14 100 Backstroke",
-     "entries": 69,
+     "entries": 68,
      "heats": 8,
      "start": 595,
      "break_before": 0,
@@ -1082,7 +1082,7 @@
      "round": "Prelims",
      "event": 56,
      "name": "Boys 13-14 100 Backstroke",
-     "entries": 67,
+     "entries": 69,
      "heats": 8,
      "start": 612,
      "break_before": 0,
@@ -1102,7 +1102,7 @@
      "round": "Prelims",
      "event": 59,
      "name": "Girls 13-14 200 IM",
-     "entries": 57,
+     "entries": 56,
      "heats": 7,
      "start": 641,
      "break_before": 0,
@@ -1112,11 +1112,11 @@
      "round": "Prelims",
      "event": 60,
      "name": "Boys 13-14 200 IM",
-     "entries": 52,
+     "entries": 54,
      "heats": 6,
      "start": 664,
      "break_before": 0,
-     "duration": 19
+     "duration": 18
     },
     {
      "round": "Prelims",
@@ -1124,7 +1124,7 @@
      "name": "Boys 15 & Over 200 IM",
      "entries": 53,
      "heats": 6,
-     "start": 683,
+     "start": 682,
      "break_before": 0,
      "duration": 16
     },
@@ -1132,17 +1132,17 @@
      "round": "Prelims",
      "event": 63,
      "name": "Girls 13-14 50 Freestyle",
-     "entries": 89,
-     "heats": 10,
-     "start": 699,
+     "entries": 91,
+     "heats": 11,
+     "start": 698,
      "break_before": 0,
-     "duration": 10
+     "duration": 11
     },
     {
      "round": "Prelims",
      "event": 64,
      "name": "Boys 13-14 50 Freestyle",
-     "entries": 95,
+     "entries": 96,
      "heats": 11,
      "start": 709,
      "break_before": 0,
@@ -1152,7 +1152,7 @@
      "round": "Prelims",
      "event": 66,
      "name": "Boys 15 & Over 50 Freestyle",
-     "entries": 96,
+     "entries": 95,
      "heats": 11,
      "start": 720,
      "break_before": 0,
@@ -1162,7 +1162,7 @@
      "round": "Prelims",
      "event": 67,
      "name": "Girls 13-14 50 Breaststroke",
-     "entries": 57,
+     "entries": 58,
      "heats": 7,
      "start": 730,
      "break_before": 0,
@@ -1176,23 +1176,23 @@
      "heats": 7,
      "start": 739,
      "break_before": 0,
-     "duration": 7
+     "duration": 8
     },
     {
      "round": "Prelims",
      "event": 70,
      "name": "Boys 15 & Over 50 Breaststroke",
-     "entries": 50,
+     "entries": 51,
      "heats": 6,
-     "start": 746,
+     "start": 747,
      "break_before": 0,
-     "duration": 7
+     "duration": 6
     },
     {
      "round": "Prelims",
      "event": 71,
      "name": "Girls 13-14 500 Freestyle",
-     "entries": 37,
+     "entries": 38,
      "heats": 5,
      "start": 753,
      "break_before": 0,
@@ -1217,7 +1217,7 @@
    "day": 3,
    "start": 595,
    "start_timeline": 595,
-   "finish": 834,
+   "finish": 836,
    "warmup": "8:30 AM",
    "warmup_end": null,
    "warmup_note": null,
@@ -1247,7 +1247,7 @@
      "round": "Prelims",
      "event": 61,
      "name": "Girls 15 & Over 200 IM",
-     "entries": 77,
+     "entries": 78,
      "heats": 9,
      "start": 600,
      "break_before": 0,
@@ -1257,7 +1257,7 @@
      "round": "Prelims",
      "event": 79,
      "name": "Girls 11-12 50 Freestyle",
-     "entries": 102,
+     "entries": 104,
      "heats": 12,
      "start": 627,
      "break_before": 0,
@@ -1267,7 +1267,7 @@
      "round": "Prelims",
      "event": 80,
      "name": "Boys 11-12 50 Freestyle",
-     "entries": 76,
+     "entries": 75,
      "heats": 9,
      "start": 639,
      "break_before": 0,
@@ -1287,39 +1287,39 @@
      "round": "Prelims",
      "event": 83,
      "name": "Girls 11-12 100 Breaststroke",
-     "entries": 80,
-     "heats": 9,
+     "entries": 82,
+     "heats": 10,
      "start": 668,
      "break_before": 0,
-     "duration": 19
+     "duration": 21
     },
     {
      "round": "Prelims",
      "event": 84,
      "name": "Boys 11-12 100 Breaststroke",
-     "entries": 66,
+     "entries": 65,
      "heats": 8,
-     "start": 687,
+     "start": 689,
      "break_before": 0,
-     "duration": 17
+     "duration": 18
     },
     {
      "round": "Prelims",
      "event": 65,
      "name": "Girls 15 & Over 50 Freestyle",
-     "entries": 120,
+     "entries": 119,
      "heats": 14,
-     "start": 704,
+     "start": 707,
      "break_before": 0,
-     "duration": 14
+     "duration": 13
     },
     {
      "round": "Prelims",
      "event": 87,
      "name": "Girls 11-12 50 Backstroke",
-     "entries": 101,
+     "entries": 103,
      "heats": 12,
-     "start": 718,
+     "start": 720,
      "break_before": 0,
      "duration": 17
     },
@@ -1327,9 +1327,9 @@
      "round": "Prelims",
      "event": 88,
      "name": "Boys 11-12 50 Backstroke",
-     "entries": 76,
+     "entries": 75,
      "heats": 9,
-     "start": 735,
+     "start": 737,
      "break_before": 0,
      "duration": 13
     },
@@ -1337,9 +1337,9 @@
      "round": "Prelims",
      "event": 69,
      "name": "Girls 15 & Over 50 Breaststroke",
-     "entries": 59,
+     "entries": 60,
      "heats": 7,
-     "start": 748,
+     "start": 750,
      "break_before": 0,
      "duration": 8
     },
@@ -1349,7 +1349,7 @@
      "name": "Girls 11-12 200 Freestyle Relay",
      "entries": 17,
      "heats": 2,
-     "start": 756,
+     "start": 758,
      "break_before": 0,
      "duration": 5
     },
@@ -1359,7 +1359,7 @@
      "name": "Boys 11-12 200 Freestyle Relay",
      "entries": 12,
      "heats": 2,
-     "start": 761,
+     "start": 763,
      "break_before": 0,
      "duration": 6
     },
@@ -1369,7 +1369,7 @@
      "name": "Girls 15 & Over 500 Freestyle",
      "entries": 46,
      "heats": 6,
-     "start": 767,
+     "start": 769,
      "break_before": 0,
      "duration": 39
     },
@@ -1379,7 +1379,7 @@
      "name": "Boys 13-14 500 Freestyle",
      "entries": 34,
      "heats": 4,
-     "start": 806,
+     "start": 808,
      "break_before": 0,
      "duration": 28
     }
@@ -1402,7 +1402,7 @@
      "round": "Prelims",
      "event": 77,
      "name": "Girls 10 & Under 50 Freestyle",
-     "entries": 117,
+     "entries": 116,
      "heats": 13,
      "start": 865,
      "break_before": 0,
@@ -1412,7 +1412,7 @@
      "round": "Prelims",
      "event": 78,
      "name": "Boys 10 & Under 50 Freestyle",
-     "entries": 94,
+     "entries": 96,
      "heats": 11,
      "start": 881,
      "break_before": 0,
@@ -1432,7 +1432,7 @@
      "round": "Prelims",
      "event": 82,
      "name": "Boys 10 & Under 100 Breaststroke",
-     "entries": 68,
+     "entries": 70,
      "heats": 8,
      "start": 921,
      "break_before": 0,
@@ -1442,7 +1442,7 @@
      "round": "Prelims",
      "event": 85,
      "name": "Girls 10 & Under 50 Butterfly",
-     "entries": 102,
+     "entries": 100,
      "heats": 12,
      "start": 940,
      "break_before": 0,
@@ -1452,7 +1452,7 @@
      "round": "Prelims",
      "event": 86,
      "name": "Boys 10 & Under 50 Butterfly",
-     "entries": 79,
+     "entries": 80,
      "heats": 9,
      "start": 956,
      "break_before": 0,
@@ -1877,7 +1877,7 @@
    "day": 4,
    "start": 535,
    "start_timeline": 535,
-   "finish": 767,
+   "finish": 770,
    "warmup": "7:30 AM",
    "warmup_end": null,
    "warmup_note": null,
@@ -1897,7 +1897,7 @@
      "round": "Prelims",
      "event": 96,
      "name": "Boys 13-14 200 Butterfly",
-     "entries": 20,
+     "entries": 19,
      "heats": 3,
      "start": 542,
      "break_before": 0,
@@ -1917,7 +1917,7 @@
      "round": "Prelims",
      "event": 99,
      "name": "Girls 13-14 100 Freestyle",
-     "entries": 82,
+     "entries": 83,
      "heats": 10,
      "start": 560,
      "break_before": 0,
@@ -1927,7 +1927,7 @@
      "round": "Prelims",
      "event": 100,
      "name": "Boys 13-14 100 Freestyle",
-     "entries": 92,
+     "entries": 93,
      "heats": 11,
      "start": 577,
      "break_before": 0,
@@ -1957,21 +1957,21 @@
      "round": "Prelims",
      "event": 104,
      "name": "Boys 13-14 200 Breaststroke",
-     "entries": 44,
+     "entries": 45,
      "heats": 5,
      "start": 626,
      "break_before": 0,
-     "duration": 18
+     "duration": 17
     },
     {
      "round": "Prelims",
      "event": 106,
      "name": "Boys 15 & Over 200 Breaststroke",
-     "entries": 36,
-     "heats": 4,
-     "start": 644,
+     "entries": 37,
+     "heats": 5,
+     "start": 643,
      "break_before": 0,
-     "duration": 12
+     "duration": 16
     },
     {
      "round": "Prelims",
@@ -1979,7 +1979,7 @@
      "name": "Girls 13-14 200 Backstroke",
      "entries": 44,
      "heats": 5,
-     "start": 656,
+     "start": 659,
      "break_before": 0,
      "duration": 17
     },
@@ -1989,7 +1989,7 @@
      "name": "Boys 13-14 200 Backstroke",
      "entries": 39,
      "heats": 5,
-     "start": 673,
+     "start": 676,
      "break_before": 0,
      "duration": 17
     },
@@ -1997,9 +1997,9 @@
      "round": "Prelims",
      "event": 110,
      "name": "Boys 15 & Over 200 Backstroke",
-     "entries": 36,
+     "entries": 35,
      "heats": 4,
-     "start": 690,
+     "start": 693,
      "break_before": 0,
      "duration": 13
     },
@@ -2007,9 +2007,9 @@
      "round": "Prelims",
      "event": 111,
      "name": "Girls 13-14 50 Butterfly",
-     "entries": 75,
+     "entries": 76,
      "heats": 9,
-     "start": 703,
+     "start": 706,
      "break_before": 0,
      "duration": 9
     },
@@ -2017,9 +2017,9 @@
      "round": "Prelims",
      "event": 112,
      "name": "Boys 13-14 50 Butterfly",
-     "entries": 83,
+     "entries": 84,
      "heats": 10,
-     "start": 712,
+     "start": 715,
      "break_before": 0,
      "duration": 11
     },
@@ -2029,7 +2029,7 @@
      "name": "Boys 15 & Over 50 Butterfly",
      "entries": 67,
      "heats": 8,
-     "start": 723,
+     "start": 726,
      "break_before": 0,
      "duration": 8
     },
@@ -2037,9 +2037,9 @@
      "round": "Finals",
      "event": 116,
      "name": "Boys 13 & Over 1000 Freestyle",
-     "entries": 24,
+     "entries": 23,
      "heats": 3,
-     "start": 731,
+     "start": 734,
      "break_before": 0,
      "duration": 36
     }
@@ -2072,7 +2072,7 @@
      "round": "Finals-S",
      "event": 118,
      "name": "Boys 11-12 200 Breaststroke",
-     "entries": 5,
+     "entries": 6,
      "heats": 1,
      "start": 544,
      "break_before": 0,
@@ -2092,7 +2092,7 @@
      "round": "Prelims",
      "event": 119,
      "name": "Girls 11-12 50 Butterfly",
-     "entries": 74,
+     "entries": 76,
      "heats": 9,
      "start": 560,
      "break_before": 0,
@@ -2112,11 +2112,11 @@
      "round": "Prelims",
      "event": 101,
      "name": "Girls 15 & Over 100 Freestyle",
-     "entries": 115,
-     "heats": 13,
+     "entries": 118,
+     "heats": 14,
      "start": 578,
      "break_before": 0,
-     "duration": 20
+     "duration": 22
     },
     {
      "round": "Prelims",
@@ -2124,7 +2124,7 @@
      "name": "Girls 11-12 100 Backstroke",
      "entries": 55,
      "heats": 7,
-     "start": 598,
+     "start": 600,
      "break_before": 0,
      "duration": 15
     },
@@ -2132,39 +2132,39 @@
      "round": "Prelims",
      "event": 124,
      "name": "Boys 11-12 100 Backstroke",
-     "entries": 37,
+     "entries": 38,
      "heats": 5,
-     "start": 613,
+     "start": 615,
      "break_before": 0,
-     "duration": 12
+     "duration": 11
     },
     {
      "round": "Prelims",
      "event": 105,
      "name": "Girls 15 & Over 200 Breaststroke",
-     "entries": 49,
+     "entries": 50,
      "heats": 6,
-     "start": 625,
+     "start": 626,
      "break_before": 0,
-     "duration": 19
+     "duration": 20
     },
     {
      "round": "Prelims",
      "event": 127,
      "name": "Girls 11-12 100 Freestyle",
-     "entries": 77,
+     "entries": 79,
      "heats": 9,
-     "start": 644,
+     "start": 646,
      "break_before": 0,
-     "duration": 16
+     "duration": 15
     },
     {
      "round": "Prelims",
      "event": 128,
      "name": "Boys 11-12 100 Freestyle",
-     "entries": 56,
+     "entries": 57,
      "heats": 7,
-     "start": 660,
+     "start": 661,
      "break_before": 0,
      "duration": 12
     },
@@ -2172,9 +2172,9 @@
      "round": "Prelims",
      "event": 109,
      "name": "Girls 15 & Over 200 Backstroke",
-     "entries": 62,
+     "entries": 61,
      "heats": 7,
-     "start": 672,
+     "start": 673,
      "break_before": 0,
      "duration": 23
     },
@@ -2182,9 +2182,9 @@
      "round": "Prelims",
      "event": 131,
      "name": "Girls 11-12 100 IM",
-     "entries": 65,
+     "entries": 67,
      "heats": 8,
-     "start": 695,
+     "start": 696,
      "break_before": 0,
      "duration": 16
     },
@@ -2194,7 +2194,7 @@
      "name": "Boys 11-12 100 IM",
      "entries": 51,
      "heats": 6,
-     "start": 711,
+     "start": 712,
      "break_before": 0,
      "duration": 13
     },
@@ -2202,9 +2202,9 @@
      "round": "Prelims",
      "event": 113,
      "name": "Girls 15 & Over 50 Butterfly",
-     "entries": 91,
+     "entries": 93,
      "heats": 11,
-     "start": 724,
+     "start": 725,
      "break_before": 0,
      "duration": 11
     },
@@ -2214,9 +2214,9 @@
      "name": "Girls 13 & Over 1000 Freestyle",
      "entries": 23,
      "heats": 3,
-     "start": 735,
+     "start": 736,
      "break_before": 0,
-     "duration": 42
+     "duration": 41
     }
    ]
   },
@@ -2227,7 +2227,7 @@
    "day": 4,
    "start": 800,
    "start_timeline": 800,
-   "finish": 927,
+   "finish": 934,
    "warmup": "12:00 PM",
    "warmup_end": null,
    "warmup_note": "no earlier than",
@@ -2247,11 +2247,11 @@
      "round": "Prelims",
      "event": 122,
      "name": "Boys 10 & Under 100 Backstroke",
-     "entries": 72,
-     "heats": 8,
+     "entries": 73,
+     "heats": 9,
      "start": 825,
      "break_before": 0,
-     "duration": 20
+     "duration": 24
     },
     {
      "round": "Prelims",
@@ -2259,7 +2259,7 @@
      "name": "Girls 10 & Under 100 Freestyle",
      "entries": 95,
      "heats": 11,
-     "start": 845,
+     "start": 849,
      "break_before": 0,
      "duration": 22
     },
@@ -2267,19 +2267,19 @@
      "round": "Prelims",
      "event": 126,
      "name": "Boys 10 & Under 100 Freestyle",
-     "entries": 80,
-     "heats": 9,
-     "start": 867,
+     "entries": 82,
+     "heats": 10,
+     "start": 871,
      "break_before": 0,
-     "duration": 18
+     "duration": 21
     },
     {
      "round": "Prelims",
      "event": 129,
      "name": "Girls 10 & Under 100 IM",
-     "entries": 89,
+     "entries": 88,
      "heats": 10,
-     "start": 885,
+     "start": 892,
      "break_before": 0,
      "duration": 23
     },
@@ -2287,9 +2287,9 @@
      "round": "Prelims",
      "event": 130,
      "name": "Boys 10 & Under 100 IM",
-     "entries": 75,
+     "entries": 77,
      "heats": 9,
-     "start": 908,
+     "start": 915,
      "break_before": 0,
      "duration": 19
     }
@@ -2698,9 +2698,9 @@
     "name": "Girls 13 & Over 1650 Freestyle",
     "entries": 15,
     "heats": 2,
-    "start": 1065,
+    "start": 1050,
     "break_before": 0,
-    "duration": 41,
+    "duration": 42,
     "session": 1,
     "day": 1,
     "pool": "Deep End"
@@ -2719,11 +2719,11 @@
     "round": "Finals",
     "event": 2,
     "name": "Boys 13 & Over 1650 Freestyle",
-    "entries": 15,
+    "entries": 16,
     "heats": 2,
-    "start": 1106,
+    "start": 1092,
     "break_before": 0,
-    "duration": 40,
+    "duration": 39,
     "session": 1,
     "day": 1,
     "pool": "Deep End"
@@ -2731,7 +2731,7 @@
    "final": null,
    "fast_to_slow": true,
    "own_timer": true,
-   "field": 15
+   "field": 17
   },
   "3": {
    "event": 3,
@@ -2742,11 +2742,11 @@
     "round": "Finals",
     "event": 3,
     "name": "Girls 11-12 200 IM",
-    "entries": 28,
-    "heats": 4,
-    "start": 1065,
+    "entries": 27,
+    "heats": 3,
+    "start": 1050,
     "break_before": 0,
-    "duration": 14,
+    "duration": 11,
     "session": 2,
     "day": 1,
     "pool": "Shallow End"
@@ -2754,7 +2754,7 @@
    "final": null,
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 28
+   "field": 27
   },
   "4": {
    "event": 4,
@@ -2767,9 +2767,9 @@
     "name": "Boys 11-12 200 IM",
     "entries": 19,
     "heats": 3,
-    "start": 1079,
+    "start": 1061,
     "break_before": 0,
-    "duration": 12,
+    "duration": 11,
     "session": 2,
     "day": 1,
     "pool": "Shallow End"
@@ -2790,9 +2790,9 @@
     "name": "Girls 10 & Under 200 IM",
     "entries": 21,
     "heats": 3,
-    "start": 1091,
+    "start": 1072,
     "break_before": 0,
-    "duration": 11,
+    "duration": 12,
     "session": 2,
     "day": 1,
     "pool": "Shallow End"
@@ -2813,7 +2813,7 @@
     "name": "Boys 10 & Under 200 IM",
     "entries": 21,
     "heats": 3,
-    "start": 1102,
+    "start": 1084,
     "break_before": 0,
     "duration": 12,
     "session": 2,
@@ -2834,11 +2834,11 @@
     "round": "Finals",
     "event": 7,
     "name": "Girls 11-12 500 Freestyle",
-    "entries": 18,
-    "heats": 2,
-    "start": 1114,
+    "entries": 19,
+    "heats": 3,
+    "start": 1096,
     "break_before": 0,
-    "duration": 15,
+    "duration": 25,
     "session": 2,
     "day": 1,
     "pool": "Shallow End"
@@ -2846,7 +2846,7 @@
    "final": null,
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 18
+   "field": 19
   },
   "8": {
    "event": 8,
@@ -2859,7 +2859,7 @@
     "name": "Boys 11-12 500 Freestyle",
     "entries": 16,
     "heats": 2,
-    "start": 1129,
+    "start": 1121,
     "break_before": 0,
     "duration": 14,
     "session": 2,
@@ -2882,9 +2882,9 @@
     "name": "Girls 10 & Under 500 Freestyle",
     "entries": 13,
     "heats": 2,
-    "start": 1143,
+    "start": 1135,
     "break_before": 0,
-    "duration": 18,
+    "duration": 17,
     "session": 2,
     "day": 1,
     "pool": "Shallow End"
@@ -2905,7 +2905,7 @@
     "name": "Boys 10 & Under 500 Freestyle",
     "entries": 12,
     "heats": 2,
-    "start": 1161,
+    "start": 1152,
     "break_before": 0,
     "duration": 18,
     "session": 2,
@@ -2926,7 +2926,7 @@
     "round": "Prelims",
     "event": 11,
     "name": "Girls 13-14 100 Butterfly",
-    "entries": 49,
+    "entries": 48,
     "heats": 6,
     "start": 520,
     "break_before": 0,
@@ -2950,7 +2950,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 49,
+   "field": 47,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -2971,11 +2971,11 @@
     "round": "Prelims",
     "event": 12,
     "name": "Boys 13-14 100 Butterfly",
-    "entries": 56,
+    "entries": 57,
     "heats": 7,
     "start": 531,
     "break_before": 0,
-    "duration": 13,
+    "duration": 12,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -2995,14 +2995,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 56,
+   "field": 57,
    "finals_rule": {
     "per_age": false,
     "count": 18
    },
    "cutoffs": {
     "all": {
-     "finals": "1:01.95",
+     "finals": "1:01.60",
      "a_final": "58.28"
     }
    }
@@ -3063,9 +3063,9 @@
     "name": "Boys 15 & Over 100 Butterfly",
     "entries": 64,
     "heats": 8,
-    "start": 544,
+    "start": 543,
     "break_before": 0,
-    "duration": 12,
+    "duration": 13,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3085,7 +3085,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 64,
+   "field": 63,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -3106,11 +3106,11 @@
     "round": "Prelims",
     "event": 15,
     "name": "Girls 13-14 100 Breaststroke",
-    "entries": 53,
+    "entries": 54,
     "heats": 6,
     "start": 556,
     "break_before": 0,
-    "duration": 12,
+    "duration": 11,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3130,7 +3130,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 53,
+   "field": 55,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -3153,9 +3153,9 @@
     "name": "Boys 13-14 100 Breaststroke",
     "entries": 50,
     "heats": 6,
-    "start": 568,
+    "start": 567,
     "break_before": 0,
-    "duration": 11,
+    "duration": 12,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3168,21 +3168,21 @@
     "heats": 2,
     "start": 1104,
     "break_before": 0,
-    "duration": 5,
+    "duration": 4,
     "session": 7,
     "day": 2,
     "pool": "Deep End"
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 50,
+   "field": 49,
    "finals_rule": {
     "per_age": false,
     "count": 18
    },
    "cutoffs": {
     "all": {
-     "finals": "1:12.88",
+     "finals": "1:13.61",
      "a_final": "1:07.78"
     }
    }
@@ -3196,7 +3196,7 @@
     "round": "Prelims",
     "event": 17,
     "name": "Girls 15 & Over 100 Breaststroke",
-    "entries": 51,
+    "entries": 50,
     "heats": 6,
     "start": 594,
     "break_before": 0,
@@ -3220,7 +3220,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 51,
+   "field": 50,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -3245,7 +3245,7 @@
     "heats": 6,
     "start": 579,
     "break_before": 0,
-    "duration": 11,
+    "duration": 10,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3256,9 +3256,9 @@
     "name": "Boys 15 & Over 100 Breaststroke",
     "entries": 27,
     "heats": 3,
-    "start": 1109,
+    "start": 1108,
     "break_before": 0,
-    "duration": 6,
+    "duration": 7,
     "session": 7,
     "day": 2,
     "pool": "Deep End"
@@ -3286,11 +3286,11 @@
     "round": "Prelims",
     "event": 19,
     "name": "Girls 13-14 200 Freestyle",
-    "entries": 56,
+    "entries": 55,
     "heats": 7,
-    "start": 590,
+    "start": 589,
     "break_before": 0,
-    "duration": 21,
+    "duration": 20,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3333,7 +3333,7 @@
     "name": "Boys 13-14 200 Freestyle",
     "entries": 65,
     "heats": 8,
-    "start": 611,
+    "start": 609,
     "break_before": 0,
     "duration": 23,
     "session": 3,
@@ -3376,11 +3376,11 @@
     "round": "Prelims",
     "event": 21,
     "name": "Girls 15 & Over 200 Freestyle",
-    "entries": 91,
-    "heats": 11,
+    "entries": 90,
+    "heats": 10,
     "start": 622,
     "break_before": 0,
-    "duration": 31,
+    "duration": 27,
     "session": 4,
     "day": 2,
     "pool": "Shallow End"
@@ -3400,7 +3400,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 91,
+   "field": 90,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -3421,9 +3421,9 @@
     "round": "Prelims",
     "event": 22,
     "name": "Boys 15 & Over 200 Freestyle",
-    "entries": 77,
+    "entries": 76,
     "heats": 9,
-    "start": 634,
+    "start": 632,
     "break_before": 0,
     "duration": 23,
     "session": 3,
@@ -3445,14 +3445,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 77,
+   "field": 75,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "1:52.87",
+     "finals": "1:53.11",
      "a_final": "1:50.85"
     }
    }
@@ -3466,11 +3466,11 @@
     "round": "Prelims",
     "event": 23,
     "name": "Girls 13-14 50 Backstroke",
-    "entries": 66,
+    "entries": 65,
     "heats": 8,
-    "start": 657,
+    "start": 655,
     "break_before": 0,
-    "duration": 10,
+    "duration": 11,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3490,7 +3490,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 66,
+   "field": 65,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -3513,9 +3513,9 @@
     "name": "Boys 13-14 50 Backstroke",
     "entries": 65,
     "heats": 8,
-    "start": 667,
+    "start": 666,
     "break_before": 0,
-    "duration": 11,
+    "duration": 10,
     "session": 3,
     "day": 2,
     "pool": "Deep End"
@@ -3535,7 +3535,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 65,
+   "field": 64,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -3556,11 +3556,11 @@
     "round": "Prelims",
     "event": 25,
     "name": "Girls 15 & Over 50 Backstroke",
-    "entries": 73,
-    "heats": 9,
-    "start": 669,
+    "entries": 71,
+    "heats": 8,
+    "start": 664,
     "break_before": 0,
-    "duration": 12,
+    "duration": 11,
     "session": 4,
     "day": 2,
     "pool": "Shallow End"
@@ -3580,15 +3580,15 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 73,
+   "field": 71,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "30.43",
-     "a_final": "28.89"
+     "finals": "30.46",
+     "a_final": "28.95"
     }
    }
   },
@@ -3603,7 +3603,7 @@
     "name": "Boys 15 & Over 50 Backstroke",
     "entries": 53,
     "heats": 6,
-    "start": 678,
+    "start": 676,
     "break_before": 0,
     "duration": 8,
     "session": 3,
@@ -3625,7 +3625,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 53,
+   "field": 52,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -3648,7 +3648,7 @@
     "name": "Girls 13-14 400 IM",
     "entries": 21,
     "heats": 3,
-    "start": 686,
+    "start": 684,
     "break_before": 0,
     "duration": 20,
     "session": 3,
@@ -3693,7 +3693,7 @@
     "name": "Boys 13-14 400 IM",
     "entries": 20,
     "heats": 3,
-    "start": 706,
+    "start": 704,
     "break_before": 0,
     "duration": 18,
     "session": 3,
@@ -3738,7 +3738,7 @@
     "name": "Girls 15 & Over 400 IM",
     "entries": 26,
     "heats": 3,
-    "start": 695,
+    "start": 689,
     "break_before": 0,
     "duration": 18,
     "session": 4,
@@ -3783,7 +3783,7 @@
     "name": "Boys 15 & Over 400 IM",
     "entries": 19,
     "heats": 3,
-    "start": 724,
+    "start": 722,
     "break_before": 0,
     "duration": 17,
     "session": 3,
@@ -3826,7 +3826,7 @@
     "round": "Finals-S",
     "event": 31,
     "name": "Girls 11-12 200 Backstroke",
-    "entries": 31,
+    "entries": 32,
     "heats": 4,
     "start": 520,
     "break_before": 0,
@@ -3850,7 +3850,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 40,
+   "field": 41,
    "finals_rule": {
     "per_age": true,
     "count": 4
@@ -3861,7 +3861,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "2:31.73",
+     "finals": "2:30.47",
      "a_final": null
     }
    }
@@ -3875,7 +3875,7 @@
     "round": "Finals-S",
     "event": 32,
     "name": "Boys 11-12 200 Backstroke",
-    "entries": 16,
+    "entries": 15,
     "heats": 2,
     "start": 535,
     "break_before": 0,
@@ -3899,7 +3899,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 25,
+   "field": 24,
    "finals_rule": {
     "per_age": true,
     "count": 4
@@ -3924,7 +3924,7 @@
     "round": "Prelims",
     "event": 33,
     "name": "Girls 10 & Under 50 Backstroke",
-    "entries": 76,
+    "entries": 75,
     "heats": 9,
     "start": 775,
     "break_before": 0,
@@ -3955,7 +3955,7 @@
    },
    "cutoffs": {
     "all": {
-     "finals": "37.71",
+     "finals": "37.75",
      "a_final": null
     }
    }
@@ -3969,7 +3969,7 @@
     "round": "Prelims",
     "event": 34,
     "name": "Boys 10 & Under 50 Backstroke",
-    "entries": 68,
+    "entries": 69,
     "heats": 8,
     "start": 790,
     "break_before": 0,
@@ -3993,7 +3993,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 68,
+   "field": 69,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -4063,7 +4063,7 @@
     "round": "Prelims",
     "event": 36,
     "name": "Boys 11-12 200 Freestyle",
-    "entries": 43,
+    "entries": 42,
     "heats": 5,
     "start": 578,
     "break_before": 0,
@@ -4087,7 +4087,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 43,
+   "field": 42,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -4112,7 +4112,7 @@
     "round": "Prelims",
     "event": 37,
     "name": "Girls 10 & Under 200 Freestyle",
-    "entries": 47,
+    "entries": 46,
     "heats": 6,
     "start": 802,
     "break_before": 0,
@@ -4157,7 +4157,7 @@
     "round": "Prelims",
     "event": 38,
     "name": "Boys 10 & Under 200 Freestyle",
-    "entries": 48,
+    "entries": 49,
     "heats": 6,
     "start": 824,
     "break_before": 0,
@@ -4181,14 +4181,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 48,
+   "field": 49,
    "finals_rule": {
     "per_age": false,
     "count": 9
    },
    "cutoffs": {
     "all": {
-     "finals": "2:39.79",
+     "finals": "2:30.80",
      "a_final": null
     }
    }
@@ -4202,7 +4202,7 @@
     "round": "Prelims",
     "event": 39,
     "name": "Girls 11-12 100 Butterfly",
-    "entries": 42,
+    "entries": 43,
     "heats": 5,
     "start": 605,
     "break_before": 0,
@@ -4226,7 +4226,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 42,
+   "field": 43,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -4237,7 +4237,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "1:17.83",
+     "finals": "1:15.47",
      "a_final": null
     }
    }
@@ -4324,7 +4324,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 25,
+   "field": 26,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -4392,9 +4392,9 @@
     "name": "Girls 11-12 50 Breaststroke",
     "entries": 63,
     "heats": 7,
-    "start": 653,
+    "start": 649,
     "break_before": 0,
-    "duration": 8,
+    "duration": 9,
     "session": 4,
     "day": 2,
     "pool": "Shallow End"
@@ -4439,11 +4439,11 @@
     "round": "Prelims",
     "event": 44,
     "name": "Boys 11-12 50 Breaststroke",
-    "entries": 46,
-    "heats": 6,
-    "start": 661,
+    "entries": 45,
+    "heats": 5,
+    "start": 658,
     "break_before": 0,
-    "duration": 8,
+    "duration": 6,
     "session": 4,
     "day": 2,
     "pool": "Shallow End"
@@ -4463,7 +4463,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 46,
+   "field": 45,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -4488,11 +4488,11 @@
     "round": "Prelims",
     "event": 45,
     "name": "Girls 10 & Under 50 Breaststroke",
-    "entries": 69,
+    "entries": 68,
     "heats": 8,
     "start": 860,
     "break_before": 0,
-    "duration": 12,
+    "duration": 11,
     "session": 5,
     "day": 2,
     "pool": "Shallow End"
@@ -4512,7 +4512,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 69,
+   "field": 68,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -4533,9 +4533,9 @@
     "round": "Prelims",
     "event": 46,
     "name": "Boys 10 & Under 50 Breaststroke",
-    "entries": 55,
+    "entries": 56,
     "heats": 7,
-    "start": 872,
+    "start": 871,
     "break_before": 0,
     "duration": 10,
     "session": 5,
@@ -4557,14 +4557,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 55,
+   "field": 56,
    "finals_rule": {
     "per_age": false,
     "count": 9
    },
    "cutoffs": {
     "all": {
-     "finals": "46.87",
+     "finals": "46.24",
      "a_final": null
     }
    }
@@ -4580,7 +4580,7 @@
     "name": "Girls 11-12 400 IM",
     "entries": 8,
     "heats": 1,
-    "start": 681,
+    "start": 675,
     "break_before": 0,
     "duration": 8,
     "session": 4,
@@ -4603,7 +4603,7 @@
     "name": "Boys 11-12 400 IM",
     "entries": 5,
     "heats": 1,
-    "start": 689,
+    "start": 683,
     "break_before": 0,
     "duration": 6,
     "session": 4,
@@ -4626,9 +4626,9 @@
     "name": "Girls 10 & Under 200 Medley Relay",
     "entries": 13,
     "heats": 2,
-    "start": 882,
+    "start": 881,
     "break_before": 0,
-    "duration": 7,
+    "duration": 8,
     "session": 5,
     "day": 2,
     "pool": "Shallow End"
@@ -4672,7 +4672,7 @@
     "name": "Girls 11-12 200 Medley Relay",
     "entries": 13,
     "heats": 2,
-    "start": 713,
+    "start": 707,
     "break_before": 0,
     "duration": 7,
     "session": 4,
@@ -4695,7 +4695,7 @@
     "name": "Boys 11-12 200 Medley Relay",
     "entries": 8,
     "heats": 1,
-    "start": 720,
+    "start": 714,
     "break_before": 0,
     "duration": 3,
     "session": 4,
@@ -4762,7 +4762,7 @@
     "round": "Prelims",
     "event": 55,
     "name": "Girls 13-14 100 Backstroke",
-    "entries": 69,
+    "entries": 68,
     "heats": 8,
     "start": 595,
     "break_before": 0,
@@ -4786,7 +4786,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 69,
+   "field": 68,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -4807,7 +4807,7 @@
     "round": "Prelims",
     "event": 56,
     "name": "Boys 13-14 100 Backstroke",
-    "entries": 67,
+    "entries": 69,
     "heats": 8,
     "start": 612,
     "break_before": 0,
@@ -4831,7 +4831,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 67,
+   "field": 69,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -4876,15 +4876,15 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 89,
+   "field": 88,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "1:03.27",
-     "a_final": "1:00.91"
+     "finals": "1:03.37",
+     "a_final": "1:00.94"
     }
    }
   },
@@ -4942,7 +4942,7 @@
     "round": "Prelims",
     "event": 59,
     "name": "Girls 13-14 200 IM",
-    "entries": 57,
+    "entries": 56,
     "heats": 7,
     "start": 641,
     "break_before": 0,
@@ -4966,7 +4966,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 57,
+   "field": 56,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -4987,11 +4987,11 @@
     "round": "Prelims",
     "event": 60,
     "name": "Boys 13-14 200 IM",
-    "entries": 52,
+    "entries": 54,
     "heats": 6,
     "start": 664,
     "break_before": 0,
-    "duration": 19,
+    "duration": 18,
     "session": 8,
     "day": 3,
     "pool": "Deep End"
@@ -5011,7 +5011,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 52,
+   "field": 54,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -5032,7 +5032,7 @@
     "round": "Prelims",
     "event": 61,
     "name": "Girls 15 & Over 200 IM",
-    "entries": 77,
+    "entries": 78,
     "heats": 9,
     "start": 600,
     "break_before": 0,
@@ -5063,8 +5063,8 @@
    },
    "cutoffs": {
     "all": {
-     "finals": "2:19.62",
-     "a_final": "2:14.46"
+     "finals": "2:19.77",
+     "a_final": "2:14.79"
     }
    }
   },
@@ -5079,7 +5079,7 @@
     "name": "Boys 15 & Over 200 IM",
     "entries": 53,
     "heats": 6,
-    "start": 683,
+    "start": 682,
     "break_before": 0,
     "duration": 16,
     "session": 8,
@@ -5122,11 +5122,11 @@
     "round": "Prelims",
     "event": 63,
     "name": "Girls 13-14 50 Freestyle",
-    "entries": 89,
-    "heats": 10,
-    "start": 699,
+    "entries": 91,
+    "heats": 11,
+    "start": 698,
     "break_before": 0,
-    "duration": 10,
+    "duration": 11,
     "session": 8,
     "day": 3,
     "pool": "Deep End"
@@ -5146,7 +5146,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 89,
+   "field": 91,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -5167,7 +5167,7 @@
     "round": "Prelims",
     "event": 64,
     "name": "Boys 13-14 50 Freestyle",
-    "entries": 95,
+    "entries": 96,
     "heats": 11,
     "start": 709,
     "break_before": 0,
@@ -5191,7 +5191,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 95,
+   "field": 96,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -5212,11 +5212,11 @@
     "round": "Prelims",
     "event": 65,
     "name": "Girls 15 & Over 50 Freestyle",
-    "entries": 120,
+    "entries": 119,
     "heats": 14,
-    "start": 704,
+    "start": 707,
     "break_before": 0,
-    "duration": 14,
+    "duration": 13,
     "session": 9,
     "day": 3,
     "pool": "Shallow End"
@@ -5236,14 +5236,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 120,
+   "field": 118,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "25.67",
+     "finals": "25.74",
      "a_final": "25.20"
     }
    }
@@ -5257,7 +5257,7 @@
     "round": "Prelims",
     "event": 66,
     "name": "Boys 15 & Over 50 Freestyle",
-    "entries": 96,
+    "entries": 95,
     "heats": 11,
     "start": 720,
     "break_before": 0,
@@ -5281,7 +5281,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 96,
+   "field": 95,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -5302,7 +5302,7 @@
     "round": "Prelims",
     "event": 67,
     "name": "Girls 13-14 50 Breaststroke",
-    "entries": 57,
+    "entries": 58,
     "heats": 7,
     "start": 730,
     "break_before": 0,
@@ -5326,7 +5326,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 57,
+   "field": 58,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -5351,7 +5351,7 @@
     "heats": 7,
     "start": 739,
     "break_before": 0,
-    "duration": 7,
+    "duration": 8,
     "session": 8,
     "day": 3,
     "pool": "Deep End"
@@ -5392,9 +5392,9 @@
     "round": "Prelims",
     "event": 69,
     "name": "Girls 15 & Over 50 Breaststroke",
-    "entries": 59,
+    "entries": 60,
     "heats": 7,
-    "start": 748,
+    "start": 750,
     "break_before": 0,
     "duration": 8,
     "session": 9,
@@ -5416,14 +5416,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 59,
+   "field": 60,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "34.48",
+     "finals": "34.23",
      "a_final": "32.09"
     }
    }
@@ -5437,11 +5437,11 @@
     "round": "Prelims",
     "event": 70,
     "name": "Boys 15 & Over 50 Breaststroke",
-    "entries": 50,
+    "entries": 51,
     "heats": 6,
-    "start": 746,
+    "start": 747,
     "break_before": 0,
-    "duration": 7,
+    "duration": 6,
     "session": 8,
     "day": 3,
     "pool": "Deep End"
@@ -5461,7 +5461,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 50,
+   "field": 51,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -5482,7 +5482,7 @@
     "round": "Prelims",
     "event": 71,
     "name": "Girls 13-14 500 Freestyle",
-    "entries": 37,
+    "entries": 38,
     "heats": 5,
     "start": 753,
     "break_before": 0,
@@ -5506,14 +5506,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 37,
+   "field": 38,
    "finals_rule": {
     "per_age": false,
     "count": 18
    },
    "cutoffs": {
     "all": {
-     "finals": "6:15.56",
+     "finals": "6:13.45",
      "a_final": "5:48.42"
     }
    }
@@ -5529,7 +5529,7 @@
     "name": "Boys 13-14 500 Freestyle",
     "entries": 34,
     "heats": 4,
-    "start": 806,
+    "start": 808,
     "break_before": 0,
     "duration": 28,
     "session": 9,
@@ -5574,7 +5574,7 @@
     "name": "Girls 15 & Over 500 Freestyle",
     "entries": 46,
     "heats": 6,
-    "start": 767,
+    "start": 769,
     "break_before": 0,
     "duration": 39,
     "session": 9,
@@ -5760,7 +5760,7 @@
     "round": "Prelims",
     "event": 77,
     "name": "Girls 10 & Under 50 Freestyle",
-    "entries": 117,
+    "entries": 116,
     "heats": 13,
     "start": 865,
     "break_before": 0,
@@ -5784,14 +5784,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 117,
+   "field": 116,
    "finals_rule": {
     "per_age": false,
     "count": 9
    },
    "cutoffs": {
     "all": {
-     "finals": "32.17",
+     "finals": "32.30",
      "a_final": null
     }
    }
@@ -5805,7 +5805,7 @@
     "round": "Prelims",
     "event": 78,
     "name": "Boys 10 & Under 50 Freestyle",
-    "entries": 94,
+    "entries": 96,
     "heats": 11,
     "start": 881,
     "break_before": 0,
@@ -5829,7 +5829,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 94,
+   "field": 96,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -5850,7 +5850,7 @@
     "round": "Prelims",
     "event": 79,
     "name": "Girls 11-12 50 Freestyle",
-    "entries": 102,
+    "entries": 104,
     "heats": 12,
     "start": 627,
     "break_before": 0,
@@ -5874,7 +5874,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 102,
+   "field": 104,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -5885,7 +5885,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "29.16",
+     "finals": "28.96",
      "a_final": null
     }
    }
@@ -5899,7 +5899,7 @@
     "round": "Prelims",
     "event": 80,
     "name": "Boys 11-12 50 Freestyle",
-    "entries": 76,
+    "entries": 75,
     "heats": 9,
     "start": 639,
     "break_before": 0,
@@ -5923,7 +5923,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 76,
+   "field": 75,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -5993,7 +5993,7 @@
     "round": "Prelims",
     "event": 82,
     "name": "Boys 10 & Under 100 Breaststroke",
-    "entries": 68,
+    "entries": 70,
     "heats": 8,
     "start": 921,
     "break_before": 0,
@@ -6017,7 +6017,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 68,
+   "field": 70,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -6038,11 +6038,11 @@
     "round": "Prelims",
     "event": 83,
     "name": "Girls 11-12 100 Breaststroke",
-    "entries": 80,
-    "heats": 9,
+    "entries": 82,
+    "heats": 10,
     "start": 668,
     "break_before": 0,
-    "duration": 19,
+    "duration": 21,
     "session": 9,
     "day": 3,
     "pool": "Shallow End"
@@ -6062,7 +6062,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 80,
+   "field": 82,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -6073,7 +6073,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "1:24.25",
+     "finals": "1:23.67",
      "a_final": null
     }
    }
@@ -6087,11 +6087,11 @@
     "round": "Prelims",
     "event": 84,
     "name": "Boys 11-12 100 Breaststroke",
-    "entries": 66,
+    "entries": 65,
     "heats": 8,
-    "start": 687,
+    "start": 689,
     "break_before": 0,
-    "duration": 17,
+    "duration": 18,
     "session": 9,
     "day": 3,
     "pool": "Shallow End"
@@ -6111,7 +6111,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 66,
+   "field": 65,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -6136,7 +6136,7 @@
     "round": "Prelims",
     "event": 85,
     "name": "Girls 10 & Under 50 Butterfly",
-    "entries": 102,
+    "entries": 100,
     "heats": 12,
     "start": 940,
     "break_before": 0,
@@ -6160,7 +6160,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 102,
+   "field": 100,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -6181,7 +6181,7 @@
     "round": "Prelims",
     "event": 86,
     "name": "Boys 10 & Under 50 Butterfly",
-    "entries": 79,
+    "entries": 80,
     "heats": 9,
     "start": 956,
     "break_before": 0,
@@ -6205,7 +6205,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 79,
+   "field": 80,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -6226,9 +6226,9 @@
     "round": "Prelims",
     "event": 87,
     "name": "Girls 11-12 50 Backstroke",
-    "entries": 101,
+    "entries": 103,
     "heats": 12,
-    "start": 718,
+    "start": 720,
     "break_before": 0,
     "duration": 17,
     "session": 9,
@@ -6250,7 +6250,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 101,
+   "field": 103,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -6261,7 +6261,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "33.53",
+     "finals": "33.37",
      "a_final": null
     }
    }
@@ -6275,9 +6275,9 @@
     "round": "Prelims",
     "event": 88,
     "name": "Boys 11-12 50 Backstroke",
-    "entries": 76,
+    "entries": 75,
     "heats": 9,
-    "start": 735,
+    "start": 737,
     "break_before": 0,
     "duration": 13,
     "session": 9,
@@ -6299,7 +6299,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 76,
+   "field": 75,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -6372,7 +6372,7 @@
     "name": "Girls 11-12 200 Freestyle Relay",
     "entries": 17,
     "heats": 2,
-    "start": 756,
+    "start": 758,
     "break_before": 0,
     "duration": 5,
     "session": 9,
@@ -6395,7 +6395,7 @@
     "name": "Boys 11-12 200 Freestyle Relay",
     "entries": 12,
     "heats": 2,
-    "start": 761,
+    "start": 763,
     "break_before": 0,
     "duration": 6,
     "session": 9,
@@ -6507,7 +6507,7 @@
     "round": "Prelims",
     "event": 96,
     "name": "Boys 13-14 200 Butterfly",
-    "entries": 20,
+    "entries": 19,
     "heats": 3,
     "start": 542,
     "break_before": 0,
@@ -6531,14 +6531,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 20,
+   "field": 19,
    "finals_rule": {
     "per_age": false,
     "count": 18
    },
    "cutoffs": {
     "all": {
-     "finals": "2:47.08",
+     "finals": "2:50.16",
      "a_final": "2:19.13"
     }
    }
@@ -6629,7 +6629,7 @@
    "cutoffs": {
     "all": {
      "finals": "2:31.92",
-     "a_final": "2:06.36"
+     "a_final": "2:06.25"
     }
    }
   },
@@ -6642,7 +6642,7 @@
     "round": "Prelims",
     "event": 99,
     "name": "Girls 13-14 100 Freestyle",
-    "entries": 82,
+    "entries": 83,
     "heats": 10,
     "start": 560,
     "break_before": 0,
@@ -6666,7 +6666,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 82,
+   "field": 83,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -6687,7 +6687,7 @@
     "round": "Prelims",
     "event": 100,
     "name": "Boys 13-14 100 Freestyle",
-    "entries": 92,
+    "entries": 93,
     "heats": 11,
     "start": 577,
     "break_before": 0,
@@ -6711,7 +6711,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 92,
+   "field": 94,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -6732,11 +6732,11 @@
     "round": "Prelims",
     "event": 101,
     "name": "Girls 15 & Over 100 Freestyle",
-    "entries": 115,
-    "heats": 13,
+    "entries": 118,
+    "heats": 14,
     "start": 578,
     "break_before": 0,
-    "duration": 20,
+    "duration": 22,
     "session": 14,
     "day": 4,
     "pool": "Shallow End"
@@ -6756,7 +6756,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 115,
+   "field": 119,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -6764,7 +6764,7 @@
    "cutoffs": {
     "all": {
      "finals": "55.98",
-     "a_final": "55.02"
+     "a_final": "55.01"
     }
    }
   },
@@ -6867,11 +6867,11 @@
     "round": "Prelims",
     "event": 104,
     "name": "Boys 13-14 200 Breaststroke",
-    "entries": 44,
+    "entries": 45,
     "heats": 5,
     "start": 626,
     "break_before": 0,
-    "duration": 18,
+    "duration": 17,
     "session": 13,
     "day": 4,
     "pool": "Deep End"
@@ -6891,7 +6891,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 44,
+   "field": 45,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -6912,11 +6912,11 @@
     "round": "Prelims",
     "event": 105,
     "name": "Girls 15 & Over 200 Breaststroke",
-    "entries": 49,
+    "entries": 50,
     "heats": 6,
-    "start": 625,
+    "start": 626,
     "break_before": 0,
-    "duration": 19,
+    "duration": 20,
     "session": 14,
     "day": 4,
     "pool": "Shallow End"
@@ -6936,15 +6936,15 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 49,
+   "field": 50,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "2:41.77",
-     "a_final": "2:33.56"
+     "finals": "2:39.68",
+     "a_final": "2:33.20"
     }
    }
   },
@@ -6957,11 +6957,11 @@
     "round": "Prelims",
     "event": 106,
     "name": "Boys 15 & Over 200 Breaststroke",
-    "entries": 36,
-    "heats": 4,
-    "start": 644,
+    "entries": 37,
+    "heats": 5,
+    "start": 643,
     "break_before": 0,
-    "duration": 12,
+    "duration": 16,
     "session": 13,
     "day": 4,
     "pool": "Deep End"
@@ -6981,14 +6981,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 36,
+   "field": 37,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "2:33.93",
+     "finals": "2:33.18",
      "a_final": "2:22.27"
     }
    }
@@ -7004,7 +7004,7 @@
     "name": "Girls 13-14 200 Backstroke",
     "entries": 44,
     "heats": 5,
-    "start": 656,
+    "start": 659,
     "break_before": 0,
     "duration": 17,
     "session": 13,
@@ -7049,7 +7049,7 @@
     "name": "Boys 13-14 200 Backstroke",
     "entries": 39,
     "heats": 5,
-    "start": 673,
+    "start": 676,
     "break_before": 0,
     "duration": 17,
     "session": 13,
@@ -7092,9 +7092,9 @@
     "round": "Prelims",
     "event": 109,
     "name": "Girls 15 & Over 200 Backstroke",
-    "entries": 62,
+    "entries": 61,
     "heats": 7,
-    "start": 672,
+    "start": 673,
     "break_before": 0,
     "duration": 23,
     "session": 14,
@@ -7116,7 +7116,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 62,
+   "field": 60,
    "finals_rule": {
     "per_age": false,
     "count": 27
@@ -7124,7 +7124,7 @@
    "cutoffs": {
     "all": {
      "finals": "2:20.12",
-     "a_final": "2:14.95"
+     "a_final": "2:15.45"
     }
    }
   },
@@ -7137,9 +7137,9 @@
     "round": "Prelims",
     "event": 110,
     "name": "Boys 15 & Over 200 Backstroke",
-    "entries": 36,
+    "entries": 35,
     "heats": 4,
-    "start": 690,
+    "start": 693,
     "break_before": 0,
     "duration": 13,
     "session": 13,
@@ -7161,14 +7161,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 36,
+   "field": 35,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "2:16.40",
+     "finals": "2:16.53",
      "a_final": "2:05.46"
     }
    }
@@ -7182,9 +7182,9 @@
     "round": "Prelims",
     "event": 111,
     "name": "Girls 13-14 50 Butterfly",
-    "entries": 75,
+    "entries": 76,
     "heats": 9,
-    "start": 703,
+    "start": 706,
     "break_before": 0,
     "duration": 9,
     "session": 13,
@@ -7206,7 +7206,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 75,
+   "field": 76,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -7227,9 +7227,9 @@
     "round": "Prelims",
     "event": 112,
     "name": "Boys 13-14 50 Butterfly",
-    "entries": 83,
+    "entries": 84,
     "heats": 10,
-    "start": 712,
+    "start": 715,
     "break_before": 0,
     "duration": 11,
     "session": 13,
@@ -7251,7 +7251,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 83,
+   "field": 85,
    "finals_rule": {
     "per_age": false,
     "count": 18
@@ -7272,9 +7272,9 @@
     "round": "Prelims",
     "event": 113,
     "name": "Girls 15 & Over 50 Butterfly",
-    "entries": 91,
+    "entries": 93,
     "heats": 11,
-    "start": 724,
+    "start": 725,
     "break_before": 0,
     "duration": 11,
     "session": 14,
@@ -7296,15 +7296,15 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 91,
+   "field": 95,
    "finals_rule": {
     "per_age": false,
     "count": 27
    },
    "cutoffs": {
     "all": {
-     "finals": "28.30",
-     "a_final": "27.68"
+     "finals": "28.26",
+     "a_final": "27.44"
     }
    }
   },
@@ -7319,7 +7319,7 @@
     "name": "Boys 15 & Over 50 Butterfly",
     "entries": 67,
     "heats": 8,
-    "start": 723,
+    "start": 726,
     "break_before": 0,
     "duration": 8,
     "session": 13,
@@ -7364,9 +7364,9 @@
     "name": "Girls 13 & Over 1000 Freestyle",
     "entries": 23,
     "heats": 3,
-    "start": 735,
+    "start": 736,
     "break_before": 0,
-    "duration": 42,
+    "duration": 41,
     "session": 14,
     "day": 4,
     "pool": "Shallow End"
@@ -7374,7 +7374,7 @@
    "final": null,
    "fast_to_slow": true,
    "own_timer": false,
-   "field": 23
+   "field": 22
   },
   "116": {
    "event": 116,
@@ -7385,9 +7385,9 @@
     "round": "Finals",
     "event": 116,
     "name": "Boys 13 & Over 1000 Freestyle",
-    "entries": 24,
+    "entries": 23,
     "heats": 3,
-    "start": 731,
+    "start": 734,
     "break_before": 0,
     "duration": 36,
     "session": 13,
@@ -7397,7 +7397,7 @@
    "final": null,
    "fast_to_slow": true,
    "own_timer": false,
-   "field": 24
+   "field": 23
   },
   "117": {
    "event": 117,
@@ -7457,7 +7457,7 @@
     "round": "Finals-S",
     "event": 118,
     "name": "Boys 11-12 200 Breaststroke",
-    "entries": 5,
+    "entries": 6,
     "heats": 1,
     "start": 544,
     "break_before": 0,
@@ -7481,14 +7481,14 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 14,
+   "field": 15,
    "finals_rule": {
     "per_age": true,
     "count": 4
    },
    "cutoffs": {
     "11": {
-     "finals": "3:47.34",
+     "finals": "3:38.38",
      "a_final": null
     },
     "12": {
@@ -7506,7 +7506,7 @@
     "round": "Prelims",
     "event": 119,
     "name": "Girls 11-12 50 Butterfly",
-    "entries": 74,
+    "entries": 76,
     "heats": 9,
     "start": 560,
     "break_before": 0,
@@ -7530,7 +7530,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 74,
+   "field": 77,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -7541,7 +7541,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "31.71",
+     "finals": "31.64",
      "a_final": null
     }
    }
@@ -7649,11 +7649,11 @@
     "round": "Prelims",
     "event": 122,
     "name": "Boys 10 & Under 100 Backstroke",
-    "entries": 72,
-    "heats": 8,
+    "entries": 73,
+    "heats": 9,
     "start": 825,
     "break_before": 0,
-    "duration": 20,
+    "duration": 24,
     "session": 15,
     "day": 4,
     "pool": "Shallow End"
@@ -7673,7 +7673,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 72,
+   "field": 73,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -7696,7 +7696,7 @@
     "name": "Girls 11-12 100 Backstroke",
     "entries": 55,
     "heats": 7,
-    "start": 598,
+    "start": 600,
     "break_before": 0,
     "duration": 15,
     "session": 14,
@@ -7718,7 +7718,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 55,
+   "field": 56,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -7743,11 +7743,11 @@
     "round": "Prelims",
     "event": 124,
     "name": "Boys 11-12 100 Backstroke",
-    "entries": 37,
+    "entries": 38,
     "heats": 5,
-    "start": 613,
+    "start": 615,
     "break_before": 0,
-    "duration": 12,
+    "duration": 11,
     "session": 14,
     "day": 4,
     "pool": "Shallow End"
@@ -7767,7 +7767,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 37,
+   "field": 38,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -7794,7 +7794,7 @@
     "name": "Girls 10 & Under 100 Freestyle",
     "entries": 95,
     "heats": 11,
-    "start": 845,
+    "start": 849,
     "break_before": 0,
     "duration": 22,
     "session": 15,
@@ -7837,11 +7837,11 @@
     "round": "Prelims",
     "event": 126,
     "name": "Boys 10 & Under 100 Freestyle",
-    "entries": 80,
-    "heats": 9,
-    "start": 867,
+    "entries": 82,
+    "heats": 10,
+    "start": 871,
     "break_before": 0,
-    "duration": 18,
+    "duration": 21,
     "session": 15,
     "day": 4,
     "pool": "Shallow End"
@@ -7861,7 +7861,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 80,
+   "field": 82,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -7882,11 +7882,11 @@
     "round": "Prelims",
     "event": 127,
     "name": "Girls 11-12 100 Freestyle",
-    "entries": 77,
+    "entries": 79,
     "heats": 9,
-    "start": 644,
+    "start": 646,
     "break_before": 0,
-    "duration": 16,
+    "duration": 15,
     "session": 14,
     "day": 4,
     "pool": "Shallow End"
@@ -7906,7 +7906,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 77,
+   "field": 80,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -7917,7 +7917,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "1:03.26",
+     "finals": "1:03.21",
      "a_final": null
     }
    }
@@ -7931,9 +7931,9 @@
     "round": "Prelims",
     "event": 128,
     "name": "Boys 11-12 100 Freestyle",
-    "entries": 56,
+    "entries": 57,
     "heats": 7,
-    "start": 660,
+    "start": 661,
     "break_before": 0,
     "duration": 12,
     "session": 14,
@@ -7955,7 +7955,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 56,
+   "field": 57,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -7980,9 +7980,9 @@
     "round": "Prelims",
     "event": 129,
     "name": "Girls 10 & Under 100 IM",
-    "entries": 89,
+    "entries": 88,
     "heats": 10,
-    "start": 885,
+    "start": 892,
     "break_before": 0,
     "duration": 23,
     "session": 15,
@@ -8004,7 +8004,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 89,
+   "field": 88,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -8025,9 +8025,9 @@
     "round": "Prelims",
     "event": 130,
     "name": "Boys 10 & Under 100 IM",
-    "entries": 75,
+    "entries": 77,
     "heats": 9,
-    "start": 908,
+    "start": 915,
     "break_before": 0,
     "duration": 19,
     "session": 15,
@@ -8049,7 +8049,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 75,
+   "field": 77,
    "finals_rule": {
     "per_age": false,
     "count": 9
@@ -8070,9 +8070,9 @@
     "round": "Prelims",
     "event": 131,
     "name": "Girls 11-12 100 IM",
-    "entries": 65,
+    "entries": 67,
     "heats": 8,
-    "start": 695,
+    "start": 696,
     "break_before": 0,
     "duration": 16,
     "session": 14,
@@ -8094,7 +8094,7 @@
    },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 65,
+   "field": 67,
    "finals_rule": {
     "per_age": true,
     "count": 9
@@ -8105,7 +8105,7 @@
      "a_final": null
     },
     "12": {
-     "finals": "1:19.08",
+     "finals": "1:17.96",
      "a_final": null
     }
    }
@@ -8121,7 +8121,7 @@
     "name": "Boys 11-12 100 IM",
     "entries": 51,
     "heats": 6,
-    "start": 711,
+    "start": 712,
     "break_before": 0,
     "duration": 13,
     "session": 14,
@@ -8170,10 +8170,10 @@
     {
      "event": 12,
      "seed": "1:00.97",
-     "rank": 15,
-     "of": 56,
-     "band_rank": 15,
-     "band_of": 56,
+     "rank": 16,
+     "of": 57,
+     "band_rank": 16,
+     "band_of": 57,
      "dist": 100,
      "cuts": [
       {
@@ -8220,62 +8220,21 @@
     },
     {
      "event": 16,
-     "seed": "1:09.89",
-     "rank": 13,
-     "of": 50,
-     "band_rank": 13,
-     "band_of": 50,
+     "seed": "NT",
+     "rank": 49,
+     "of": 49,
+     "band_rank": 49,
+     "band_of": 49,
      "dist": 100,
-     "cuts": [
-      {
-       "label": "USRY",
-       "name": "Upper Southeast Regional YMCA (2026 cuts)",
-       "cut": "1:19.79",
-       "met": true,
-       "gap": -9.9,
-       "provisional": true
-      },
-      {
-       "label": "YOTA",
-       "name": "2026 YOTA Capital Classic",
-       "cut": "1:11.79",
-       "met": true,
-       "gap": -1.9,
-       "provisional": false
-      },
-      {
-       "label": "VA AG",
-       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
-       "cut": "1:08.59",
-       "met": false,
-       "gap": 1.3,
-       "provisional": false
-      },
-      {
-       "label": "VSI Sr",
-       "name": "VSI Senior Champs 2025\u20132028",
-       "cut": "1:03.39",
-       "met": false,
-       "gap": 6.5,
-       "provisional": false
-      },
-      {
-       "label": "Y Nats",
-       "name": "2027 YMCA Short Course Nationals",
-       "cut": "1:00.69",
-       "met": false,
-       "gap": 9.2,
-       "provisional": false
-      }
-     ]
+     "cuts": []
     },
     {
      "event": 64,
      "seed": "26.27",
      "rank": 34,
-     "of": 95,
+     "of": 96,
      "band_rank": 34,
-     "band_of": 95,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -8334,9 +8293,9 @@
      "event": 100,
      "seed": "56.52",
      "rank": 21,
-     "of": 92,
+     "of": 94,
      "band_rank": 21,
-     "band_of": 92,
+     "band_of": 94,
      "dist": 100,
      "cuts": [
       {
@@ -8385,9 +8344,9 @@
      "event": 112,
      "seed": "26.95",
      "rank": 11,
-     "of": 83,
+     "of": 85,
      "band_rank": 11,
-     "band_of": 83,
+     "band_of": 85,
      "dist": 50,
      "cuts": [
       {
@@ -8418,9 +8377,9 @@
      "event": 124,
      "seed": "1:27.51",
      "rank": 23,
-     "of": 37,
+     "of": 38,
      "band_rank": 11,
-     "band_of": 18,
+     "band_of": 19,
      "dist": 100,
      "cuts": [
       {
@@ -8469,9 +8428,9 @@
      "event": 128,
      "seed": "1:14.22",
      "rank": 38,
-     "of": 56,
+     "of": 57,
      "band_rank": 15,
-     "band_of": 27,
+     "band_of": 28,
      "dist": 100,
      "cuts": [
       {
@@ -8555,10 +8514,10 @@
     {
      "event": 16,
      "seed": "1:20.12",
-     "rank": 29,
-     "of": 50,
-     "band_rank": 29,
-     "band_of": 50,
+     "rank": 28,
+     "of": 49,
+     "band_rank": 28,
+     "band_of": 49,
      "dist": 100,
      "cuts": [
       {
@@ -8607,9 +8566,9 @@
      "event": 24,
      "seed": "35.71",
      "rank": 47,
-     "of": 65,
+     "of": 64,
      "band_rank": 47,
-     "band_of": 65,
+     "band_of": 64,
      "dist": 50,
      "cuts": [
       {
@@ -8626,9 +8585,9 @@
      "event": 64,
      "seed": "28.33",
      "rank": 55,
-     "of": 95,
+     "of": 96,
      "band_rank": 55,
-     "band_of": 95,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -8695,10 +8654,10 @@
     {
      "event": 100,
      "seed": "1:02.83",
-     "rank": 54,
-     "of": 92,
-     "band_rank": 54,
-     "band_of": 92,
+     "rank": 55,
+     "of": 94,
+     "band_rank": 55,
+     "band_of": 94,
      "dist": 100,
      "cuts": [
       {
@@ -8747,9 +8706,9 @@
      "event": 112,
      "seed": "31.03",
      "rank": 41,
-     "of": 83,
+     "of": 85,
      "band_rank": 41,
-     "band_of": 83,
+     "band_of": 85,
      "dist": 50,
      "cuts": [
       {
@@ -8780,9 +8739,9 @@
      "event": 34,
      "seed": "36.33",
      "rank": 6,
-     "of": 68,
+     "of": 69,
      "band_rank": 6,
-     "band_of": 68,
+     "band_of": 69,
      "dist": 50,
      "cuts": [
       {
@@ -8858,9 +8817,9 @@
      "event": 78,
      "seed": "31.08",
      "rank": 10,
-     "of": 94,
+     "of": 96,
      "band_rank": 10,
-     "band_of": 94,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -8909,9 +8868,9 @@
      "event": 86,
      "seed": "35.30",
      "rank": 9,
-     "of": 79,
+     "of": 80,
      "band_rank": 9,
-     "band_of": 79,
+     "band_of": 80,
      "dist": 50,
      "cuts": [
       {
@@ -8936,9 +8895,9 @@
      "event": 122,
      "seed": "1:22.19",
      "rank": 9,
-     "of": 72,
+     "of": 73,
      "band_rank": 9,
-     "band_of": 72,
+     "band_of": 73,
      "dist": 100,
      "cuts": [
       {
@@ -8987,9 +8946,9 @@
      "event": 130,
      "seed": "1:16.57",
      "rank": 5,
-     "of": 75,
+     "of": 77,
      "band_rank": 5,
-     "band_of": 75,
+     "band_of": 77,
      "dist": 100,
      "cuts": [
       {
@@ -9031,10 +8990,10 @@
     {
      "event": 57,
      "seed": "1:13.20",
-     "rank": 77,
-     "of": 89,
-     "band_rank": 77,
-     "band_of": 89,
+     "rank": 76,
+     "of": 88,
+     "band_rank": 76,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -9074,10 +9033,10 @@
     {
      "event": 65,
      "seed": "29.09",
-     "rank": 103,
-     "of": 120,
-     "band_rank": 103,
-     "band_of": 120,
+     "rank": 101,
+     "of": 118,
+     "band_rank": 101,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -9132,9 +9091,9 @@
      "event": 15,
      "seed": "1:22.38",
      "rank": 26,
-     "of": 53,
+     "of": 55,
      "band_rank": 26,
-     "band_of": 53,
+     "band_of": 55,
      "dist": 100,
      "cuts": [
       {
@@ -9183,9 +9142,9 @@
      "event": 23,
      "seed": "36.01",
      "rank": 45,
-     "of": 66,
+     "of": 65,
      "band_rank": 45,
-     "band_of": 66,
+     "band_of": 65,
      "dist": 50,
      "cuts": [
       {
@@ -9201,10 +9160,10 @@
     {
      "event": 63,
      "seed": "29.45",
-     "rank": 47,
-     "of": 89,
-     "band_rank": 47,
-     "band_of": 89,
+     "rank": 48,
+     "of": 91,
+     "band_rank": 48,
+     "band_of": 91,
      "dist": 50,
      "cuts": [
       {
@@ -9253,9 +9212,9 @@
      "event": 67,
      "seed": "38.79",
      "rank": 31,
-     "of": 57,
+     "of": 58,
      "band_rank": 31,
-     "band_of": 57,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -9316,10 +9275,10 @@
     {
      "event": 45,
      "seed": "50.88",
-     "rank": 27,
-     "of": 69,
-     "band_rank": 27,
-     "band_of": 69,
+     "rank": 28,
+     "of": 68,
+     "band_rank": 28,
+     "band_of": 68,
      "dist": 50,
      "cuts": [
       {
@@ -9394,10 +9353,10 @@
     {
      "event": 85,
      "seed": "NT",
-     "rank": 92,
-     "of": 102,
-     "band_rank": 92,
-     "band_of": 102,
+     "rank": 89,
+     "of": 100,
+     "band_rank": 89,
+     "band_of": 100,
      "dist": 50,
      "cuts": []
     }
@@ -9422,20 +9381,20 @@
     {
      "event": 2,
      "seed": "NT",
-     "rank": 15,
-     "of": 15,
-     "band_rank": 15,
-     "band_of": 15,
+     "rank": 17,
+     "of": 17,
+     "band_rank": 17,
+     "band_of": 17,
      "dist": 1650,
      "cuts": []
     },
     {
      "event": 16,
      "seed": "1:17.85",
-     "rank": 25,
-     "of": 50,
-     "band_rank": 25,
-     "band_of": 50,
+     "rank": 24,
+     "of": 49,
+     "band_rank": 24,
+     "band_of": 49,
      "dist": 100,
      "cuts": [
       {
@@ -9484,9 +9443,9 @@
      "event": 24,
      "seed": "31.39",
      "rank": 25,
-     "of": 65,
+     "of": 64,
      "band_rank": 25,
-     "band_of": 65,
+     "band_of": 64,
      "dist": 50,
      "cuts": [
       {
@@ -9503,9 +9462,9 @@
      "event": 56,
      "seed": "1:07.42",
      "rank": 25,
-     "of": 67,
+     "of": 69,
      "band_rank": 25,
-     "band_of": 67,
+     "band_of": 69,
      "dist": 100,
      "cuts": [
       {
@@ -9553,10 +9512,10 @@
     {
      "event": 64,
      "seed": "26.99",
-     "rank": 44,
-     "of": 95,
-     "band_rank": 44,
-     "band_of": 95,
+     "rank": 43,
+     "of": 96,
+     "band_rank": 43,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -9655,10 +9614,10 @@
     {
      "event": 100,
      "seed": "1:00.78",
-     "rank": 47,
-     "of": 92,
-     "band_rank": 47,
-     "band_of": 92,
+     "rank": 48,
+     "of": 94,
+     "band_rank": 48,
+     "band_of": 94,
      "dist": 100,
      "cuts": [
       {
@@ -9758,9 +9717,9 @@
      "event": 112,
      "seed": "33.45",
      "rank": 58,
-     "of": 83,
+     "of": 85,
      "band_rank": 58,
-     "band_of": 83,
+     "band_of": 85,
      "dist": 50,
      "cuts": [
       {
@@ -9790,10 +9749,10 @@
     {
      "event": 79,
      "seed": "36.41",
-     "rank": 90,
-     "of": 102,
-     "band_rank": 54,
-     "band_of": 57,
+     "rank": 92,
+     "of": 104,
+     "band_rank": 55,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -9841,10 +9800,10 @@
     {
      "event": 83,
      "seed": "1:41.77",
-     "rank": 56,
-     "of": 80,
-     "band_rank": 39,
-     "band_of": 49,
+     "rank": 58,
+     "of": 82,
+     "band_rank": 40,
+     "band_of": 50,
      "dist": 100,
      "cuts": [
       {
@@ -9892,10 +9851,10 @@
     {
      "event": 87,
      "seed": "44.27",
-     "rank": 89,
-     "of": 101,
-     "band_rank": 54,
-     "band_of": 58,
+     "rank": 90,
+     "of": 103,
+     "band_rank": 55,
+     "band_of": 59,
      "dist": 50,
      "cuts": [
       {
@@ -9933,10 +9892,10 @@
     {
      "event": 78,
      "seed": "40.09",
-     "rank": 50,
-     "of": 94,
-     "band_rank": 50,
-     "band_of": 94,
+     "rank": 51,
+     "of": 96,
+     "band_rank": 51,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -9984,10 +9943,10 @@
     {
      "event": 86,
      "seed": "NT",
-     "rank": 69,
-     "of": 79,
-     "band_rank": 69,
-     "band_of": 79,
+     "rank": 66,
+     "of": 80,
+     "band_rank": 66,
+     "band_of": 80,
      "dist": 50,
      "cuts": []
     }
@@ -10008,8 +9967,8 @@
     {
      "event": 31,
      "seed": "NT",
-     "rank": 36,
-     "of": 40,
+     "rank": 37,
+     "of": 41,
      "band_rank": 11,
      "band_of": 13,
      "dist": 200,
@@ -10028,20 +9987,20 @@
     {
      "event": 79,
      "seed": "NT",
-     "rank": 102,
-     "of": 102,
-     "band_rank": 45,
-     "band_of": 45,
+     "rank": 104,
+     "of": 104,
+     "band_rank": 46,
+     "band_of": 46,
      "dist": 50,
      "cuts": []
     },
     {
      "event": 87,
      "seed": "51.34",
-     "rank": 99,
-     "of": 101,
+     "rank": 100,
+     "of": 103,
      "band_rank": 41,
-     "band_of": 43,
+     "band_of": 44,
      "dist": 50,
      "cuts": [
       {
@@ -10079,9 +10038,9 @@
     {
      "event": 33,
      "seed": "38.59",
-     "rank": 12,
+     "rank": 11,
      "of": 76,
-     "band_rank": 12,
+     "band_rank": 11,
      "band_of": 76,
      "dist": 50,
      "cuts": [
@@ -10157,10 +10116,10 @@
     {
      "event": 45,
      "seed": "49.19",
-     "rank": 20,
-     "of": 69,
-     "band_rank": 20,
-     "band_of": 69,
+     "rank": 21,
+     "of": 68,
+     "band_rank": 21,
+     "band_of": 68,
      "dist": 50,
      "cuts": [
       {
@@ -10184,10 +10143,10 @@
     {
      "event": 77,
      "seed": "33.49",
-     "rank": 19,
-     "of": 117,
-     "band_rank": 19,
-     "band_of": 117,
+     "rank": 18,
+     "of": 116,
+     "band_rank": 18,
+     "band_of": 116,
      "dist": 50,
      "cuts": [
       {
@@ -10236,9 +10195,9 @@
      "event": 85,
      "seed": "40.86",
      "rank": 23,
-     "of": 102,
+     "of": 100,
      "band_rank": 23,
-     "band_of": 102,
+     "band_of": 100,
      "dist": 50,
      "cuts": [
       {
@@ -10365,9 +10324,9 @@
      "event": 129,
      "seed": "1:25.72",
      "rank": 17,
-     "of": 89,
+     "of": 88,
      "band_rank": 17,
-     "band_of": 89,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -10409,10 +10368,10 @@
     {
      "event": 36,
      "seed": "NT",
-     "rank": 42,
-     "of": 43,
-     "band_rank": 21,
-     "band_of": 21,
+     "rank": 41,
+     "of": 42,
+     "band_rank": 20,
+     "band_of": 20,
      "dist": 200,
      "cuts": []
     },
@@ -10420,9 +10379,9 @@
      "event": 44,
      "seed": "43.19",
      "rank": 23,
-     "of": 46,
+     "of": 45,
      "band_rank": 15,
-     "band_of": 27,
+     "band_of": 26,
      "dist": 50,
      "cuts": [
       {
@@ -10447,9 +10406,9 @@
      "event": 80,
      "seed": "32.30",
      "rank": 45,
-     "of": 76,
+     "of": 75,
      "band_rank": 16,
-     "band_of": 39,
+     "band_of": 38,
      "dist": 50,
      "cuts": [
       {
@@ -10498,9 +10457,9 @@
      "event": 84,
      "seed": "1:36.27",
      "rank": 33,
-     "of": 66,
+     "of": 65,
      "band_rank": 16,
-     "band_of": 35,
+     "band_of": 34,
      "dist": 100,
      "cuts": [
       {
@@ -10549,9 +10508,9 @@
      "event": 88,
      "seed": "40.74",
      "rank": 53,
-     "of": 76,
+     "of": 75,
      "band_rank": 21,
-     "band_of": 37,
+     "band_of": 36,
      "dist": 50,
      "cuts": [
       {
@@ -10603,9 +10562,9 @@
      "event": 128,
      "seed": "1:12.10",
      "rank": 32,
-     "of": 56,
+     "of": 57,
      "band_rank": 11,
-     "band_of": 27,
+     "band_of": 28,
      "dist": 100,
      "cuts": [
       {
@@ -10689,20 +10648,20 @@
     {
      "event": 34,
      "seed": "NT",
-     "rank": 65,
-     "of": 68,
-     "band_rank": 65,
-     "band_of": 68,
+     "rank": 66,
+     "of": 69,
+     "band_rank": 66,
+     "band_of": 69,
      "dist": 50,
      "cuts": []
     },
     {
      "event": 46,
      "seed": "1:09.38",
-     "rank": 49,
-     "of": 55,
-     "band_rank": 49,
-     "band_of": 55,
+     "rank": 50,
+     "of": 56,
+     "band_rank": 50,
+     "band_of": 56,
      "dist": 50,
      "cuts": [
       {
@@ -10726,10 +10685,10 @@
     {
      "event": 78,
      "seed": "52.52",
-     "rank": 79,
-     "of": 94,
-     "band_rank": 79,
-     "band_of": 94,
+     "rank": 81,
+     "of": 96,
+     "band_rank": 81,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -10777,10 +10736,10 @@
     {
      "event": 86,
      "seed": "NT",
-     "rank": 70,
-     "of": 79,
-     "band_rank": 70,
-     "band_of": 79,
+     "rank": 67,
+     "of": 80,
+     "band_rank": 67,
+     "band_of": 80,
      "dist": 50,
      "cuts": []
     }
@@ -10805,9 +10764,9 @@
     {
      "event": 33,
      "seed": "1:10.07",
-     "rank": 72,
+     "rank": 71,
      "of": 76,
-     "band_rank": 72,
+     "band_rank": 71,
      "band_of": 76,
      "dist": 50,
      "cuts": [
@@ -10833,9 +10792,9 @@
      "event": 45,
      "seed": "1:10.76",
      "rank": 58,
-     "of": 69,
+     "of": 68,
      "band_rank": 58,
-     "band_of": 69,
+     "band_of": 68,
      "dist": 50,
      "cuts": [
       {
@@ -10874,9 +10833,9 @@
      "event": 14,
      "seed": "1:03.76",
      "rank": 50,
-     "of": 64,
+     "of": 63,
      "band_rank": 50,
-     "band_of": 64,
+     "band_of": 63,
      "dist": 100,
      "cuts": [
       {
@@ -10916,10 +10875,10 @@
     {
      "event": 22,
      "seed": "2:03.18",
-     "rank": 60,
-     "of": 77,
-     "band_rank": 60,
-     "band_of": 77,
+     "rank": 59,
+     "of": 75,
+     "band_rank": 59,
+     "band_of": 75,
      "dist": 200,
      "cuts": [
       {
@@ -11002,10 +10961,10 @@
     {
      "event": 66,
      "seed": "26.13",
-     "rank": 89,
-     "of": 96,
-     "band_rank": 89,
-     "band_of": 96,
+     "rank": 88,
+     "of": 95,
+     "band_rank": 88,
+     "band_of": 95,
      "dist": 50,
      "cuts": [
       {
@@ -11060,9 +11019,9 @@
      "event": 14,
      "seed": "1:00.93",
      "rank": 43,
-     "of": 64,
+     "of": 63,
      "band_rank": 43,
-     "band_of": 64,
+     "band_of": 63,
      "dist": 100,
      "cuts": [
       {
@@ -11103,9 +11062,9 @@
      "event": 26,
      "seed": "28.80",
      "rank": 30,
-     "of": 53,
+     "of": 52,
      "band_rank": 30,
-     "band_of": 53,
+     "band_of": 52,
      "dist": 50,
      "cuts": []
     },
@@ -11156,9 +11115,9 @@
      "event": 66,
      "seed": "23.96",
      "rank": 45,
-     "of": 96,
+     "of": 95,
      "band_rank": 45,
-     "band_of": 96,
+     "band_of": 95,
      "dist": 50,
      "cuts": [
       {
@@ -11266,9 +11225,9 @@
      "event": 80,
      "seed": "26.00",
      "rank": 2,
-     "of": 76,
+     "of": 75,
      "band_rank": 1,
-     "band_of": 39,
+     "band_of": 38,
      "dist": 50,
      "cuts": [
       {
@@ -11316,10 +11275,10 @@
     {
      "event": 84,
      "seed": "NT",
-     "rank": 65,
-     "of": 66,
-     "band_rank": 35,
-     "band_of": 35,
+     "rank": 64,
+     "of": 65,
+     "band_rank": 34,
+     "band_of": 34,
      "dist": 100,
      "cuts": []
     },
@@ -11327,9 +11286,9 @@
      "event": 88,
      "seed": "33.48",
      "rank": 9,
-     "of": 76,
+     "of": 75,
      "band_rank": 1,
-     "band_of": 37,
+     "band_of": 36,
      "dist": 50,
      "cuts": [
       {
@@ -11518,10 +11477,10 @@
     {
      "event": 34,
      "seed": "43.15",
-     "rank": 22,
-     "of": 68,
-     "band_rank": 22,
-     "band_of": 68,
+     "rank": 23,
+     "of": 69,
+     "band_rank": 23,
+     "band_of": 69,
      "dist": 50,
      "cuts": [
       {
@@ -11545,10 +11504,10 @@
     {
      "event": 38,
      "seed": "3:14.87",
-     "rank": 33,
-     "of": 48,
-     "band_rank": 33,
-     "band_of": 48,
+     "rank": 34,
+     "of": 49,
+     "band_rank": 34,
+     "band_of": 49,
      "dist": 200,
      "cuts": [
       {
@@ -11596,10 +11555,10 @@
     {
      "event": 46,
      "seed": "47.20",
-     "rank": 11,
-     "of": 55,
-     "band_rank": 11,
-     "band_of": 55,
+     "rank": 12,
+     "of": 56,
+     "band_rank": 12,
+     "band_of": 56,
      "dist": 50,
      "cuts": [
       {
@@ -11637,10 +11596,10 @@
     {
      "event": 3,
      "seed": "3:26.12",
-     "rank": 26,
-     "of": 28,
-     "band_rank": 26,
-     "band_of": 28,
+     "rank": 25,
+     "of": 27,
+     "band_rank": 25,
+     "band_of": 27,
      "dist": 200,
      "cuts": [
       {
@@ -11688,10 +11647,10 @@
     {
      "event": 7,
      "seed": "8:23.92",
-     "rank": 16,
-     "of": 18,
-     "band_rank": 16,
-     "band_of": 18,
+     "rank": 17,
+     "of": 19,
+     "band_rank": 17,
+     "band_of": 19,
      "dist": 500,
      "cuts": [
       {
@@ -11790,8 +11749,8 @@
     {
      "event": 39,
      "seed": "1:48.72",
-     "rank": 38,
-     "of": 42,
+     "rank": 39,
+     "of": 43,
      "band_rank": 18,
      "band_of": 22,
      "dist": 100,
@@ -11925,10 +11884,10 @@
     {
      "event": 66,
      "seed": "24.45",
-     "rank": 59,
-     "of": 96,
-     "band_rank": 59,
-     "band_of": 96,
+     "rank": 58,
+     "of": 95,
+     "band_rank": 58,
+     "band_of": 95,
      "dist": 50,
      "cuts": [
       {
@@ -11969,9 +11928,9 @@
      "event": 70,
      "seed": "28.77",
      "rank": 8,
-     "of": 50,
+     "of": 51,
      "band_rank": 8,
-     "band_of": 50,
+     "band_of": 51,
      "dist": 50,
      "cuts": []
     }
@@ -11993,9 +11952,9 @@
      "event": 55,
      "seed": "1:15.21",
      "rank": 38,
-     "of": 69,
+     "of": 68,
      "band_rank": 38,
-     "band_of": 69,
+     "band_of": 68,
      "dist": 100,
      "cuts": [
       {
@@ -12043,10 +12002,10 @@
     {
      "event": 63,
      "seed": "29.41",
-     "rank": 46,
-     "of": 89,
-     "band_rank": 46,
-     "band_of": 89,
+     "rank": 47,
+     "of": 91,
+     "band_rank": 47,
+     "band_of": 91,
      "dist": 50,
      "cuts": [
       {
@@ -12095,9 +12054,9 @@
      "event": 99,
      "seed": "1:03.64",
      "rank": 38,
-     "of": 82,
+     "of": 83,
      "band_rank": 38,
-     "band_of": 82,
+     "band_of": 83,
      "dist": 100,
      "cuts": [
       {
@@ -12146,9 +12105,9 @@
      "event": 111,
      "seed": "33.62",
      "rank": 45,
-     "of": 75,
+     "of": 76,
      "band_rank": 45,
-     "band_of": 75,
+     "band_of": 76,
      "dist": 50,
      "cuts": [
       {
@@ -12173,10 +12132,10 @@
     {
      "event": 57,
      "seed": "1:08.96",
-     "rank": 64,
-     "of": 89,
-     "band_rank": 64,
-     "band_of": 89,
+     "rank": 63,
+     "of": 88,
+     "band_rank": 63,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -12216,10 +12175,10 @@
     {
      "event": 65,
      "seed": "26.72",
-     "rank": 64,
-     "of": 120,
-     "band_rank": 64,
-     "band_of": 120,
+     "rank": 62,
+     "of": 118,
+     "band_rank": 62,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -12260,9 +12219,9 @@
      "event": 101,
      "seed": "58.09",
      "rank": 57,
-     "of": 115,
+     "of": 119,
      "band_rank": 57,
-     "band_of": 115,
+     "band_of": 119,
      "dist": 100,
      "cuts": [
       {
@@ -12302,10 +12261,10 @@
     {
      "event": 109,
      "seed": "2:29.27",
-     "rank": 42,
-     "of": 62,
-     "band_rank": 42,
-     "band_of": 62,
+     "rank": 41,
+     "of": 60,
+     "band_rank": 41,
+     "band_of": 60,
      "dist": 200,
      "cuts": [
       {
@@ -12345,10 +12304,10 @@
     {
      "event": 113,
      "seed": "30.73",
-     "rank": 61,
-     "of": 91,
-     "band_rank": 61,
-     "band_of": 91,
+     "rank": 63,
+     "of": 95,
+     "band_rank": 63,
+     "band_of": 95,
      "dist": 50,
      "cuts": []
     }
@@ -12364,10 +12323,10 @@
     {
      "event": 77,
      "seed": "37.13",
-     "rank": 41,
-     "of": 117,
-     "band_rank": 41,
-     "band_of": 117,
+     "rank": 40,
+     "of": 116,
+     "band_rank": 40,
+     "band_of": 116,
      "dist": 50,
      "cuts": [
       {
@@ -12415,9 +12374,9 @@
     {
      "event": 81,
      "seed": "NT",
-     "rank": 84,
+     "rank": 81,
      "of": 91,
-     "band_rank": 84,
+     "band_rank": 81,
      "band_of": 91,
      "dist": 100,
      "cuts": []
@@ -12426,9 +12385,9 @@
      "event": 85,
      "seed": "44.58",
      "rank": 38,
-     "of": 102,
+     "of": 100,
      "band_rank": 38,
-     "band_of": 102,
+     "band_of": 100,
      "dist": 50,
      "cuts": [
       {
@@ -12555,9 +12514,9 @@
      "event": 129,
      "seed": "1:34.83",
      "rank": 33,
-     "of": 89,
+     "of": 88,
      "band_rank": 33,
-     "band_of": 89,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -12595,19 +12554,19 @@
     {
      "event": 77,
      "seed": "NT",
-     "rank": 114,
-     "of": 117,
-     "band_rank": 114,
-     "band_of": 117,
+     "rank": 113,
+     "of": 116,
+     "band_rank": 113,
+     "band_of": 116,
      "dist": 50,
      "cuts": []
     },
     {
      "event": 81,
      "seed": "NT",
-     "rank": 85,
+     "rank": 82,
      "of": 91,
-     "band_rank": 85,
+     "band_rank": 82,
      "band_of": 91,
      "dist": 100,
      "cuts": []
@@ -12615,9 +12574,9 @@
     {
      "event": 121,
      "seed": "NT",
-     "rank": 82,
+     "rank": 80,
      "of": 89,
-     "band_rank": 82,
+     "band_rank": 80,
      "band_of": 89,
      "dist": 100,
      "cuts": []
@@ -12690,8 +12649,8 @@
     {
      "event": 39,
      "seed": "1:17.47",
-     "rank": 12,
-     "of": 42,
+     "rank": 13,
+     "of": 43,
      "band_rank": 4,
      "band_of": 22,
      "dist": 100,
@@ -12768,10 +12727,10 @@
     {
      "event": 79,
      "seed": "29.39",
-     "rank": 13,
-     "of": 102,
+     "rank": 14,
+     "of": 104,
      "band_rank": 3,
-     "band_of": 45,
+     "band_of": 46,
      "dist": 50,
      "cuts": [
       {
@@ -12819,10 +12778,10 @@
     {
      "event": 87,
      "seed": "38.57",
-     "rank": 50,
-     "of": 101,
+     "rank": 51,
+     "of": 103,
      "band_rank": 16,
-     "band_of": 43,
+     "band_of": 44,
      "dist": 50,
      "cuts": [
       {
@@ -12846,10 +12805,10 @@
     {
      "event": 119,
      "seed": "30.54",
-     "rank": 2,
-     "of": 74,
+     "rank": 3,
+     "of": 77,
      "band_rank": 1,
-     "band_of": 32,
+     "band_of": 33,
      "dist": 50,
      "cuts": [
       {
@@ -12873,10 +12832,10 @@
     {
      "event": 127,
      "seed": "1:02.15",
-     "rank": 6,
-     "of": 77,
+     "rank": 7,
+     "of": 80,
      "band_rank": 2,
-     "band_of": 28,
+     "band_of": 29,
      "dist": 100,
      "cuts": [
       {
@@ -12924,10 +12883,10 @@
     {
      "event": 131,
      "seed": "1:11.79",
-     "rank": 3,
-     "of": 65,
+     "rank": 4,
+     "of": 67,
      "band_rank": 1,
-     "band_of": 34,
+     "band_of": 35,
      "dist": 100,
      "cuts": [
       {
@@ -12969,10 +12928,10 @@
     {
      "event": 55,
      "seed": "1:22.34",
-     "rank": 57,
-     "of": 69,
-     "band_rank": 57,
-     "band_of": 69,
+     "rank": 56,
+     "of": 68,
+     "band_rank": 56,
+     "band_of": 68,
      "dist": 100,
      "cuts": [
       {
@@ -13020,10 +12979,10 @@
     {
      "event": 59,
      "seed": "2:59.72",
-     "rank": 43,
-     "of": 57,
-     "band_rank": 43,
-     "band_of": 57,
+     "rank": 42,
+     "of": 56,
+     "band_rank": 42,
+     "band_of": 56,
      "dist": 200,
      "cuts": [
       {
@@ -13072,9 +13031,9 @@
      "event": 67,
      "seed": "40.74",
      "rank": 39,
-     "of": 57,
+     "of": 58,
      "band_rank": 39,
-     "band_of": 57,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -13105,9 +13064,9 @@
      "event": 21,
      "seed": "2:00.62",
      "rank": 22,
-     "of": 91,
+     "of": 90,
      "band_rank": 22,
-     "band_of": 91,
+     "band_of": 90,
      "dist": 200,
      "cuts": [
       {
@@ -13148,9 +13107,9 @@
      "event": 65,
      "seed": "24.80",
      "rank": 9,
-     "of": 120,
+     "of": 118,
      "band_rank": 9,
-     "band_of": 120,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -13191,9 +13150,9 @@
      "event": 69,
      "seed": "30.81",
      "rank": 6,
-     "of": 59,
+     "of": 60,
      "band_rank": 6,
-     "band_of": 59,
+     "band_of": 60,
      "dist": 50,
      "cuts": []
     }
@@ -13215,9 +13174,9 @@
      "event": 80,
      "seed": "31.39",
      "rank": 35,
-     "of": 76,
+     "of": 75,
      "band_rank": 12,
-     "band_of": 39,
+     "band_of": 38,
      "dist": 50,
      "cuts": [
       {
@@ -13266,9 +13225,9 @@
      "event": 84,
      "seed": "1:38.29",
      "rank": 40,
-     "of": 66,
+     "of": 65,
      "band_rank": 19,
-     "band_of": 35,
+     "band_of": 34,
      "dist": 100,
      "cuts": [
       {
@@ -13317,9 +13276,9 @@
      "event": 88,
      "seed": "38.28",
      "rank": 40,
-     "of": 76,
+     "of": 75,
      "band_rank": 12,
-     "band_of": 37,
+     "band_of": 36,
      "dist": 50,
      "cuts": [
       {
@@ -13371,9 +13330,9 @@
      "event": 128,
      "seed": "1:13.17",
      "rank": 35,
-     "of": 56,
+     "of": 57,
      "band_rank": 12,
-     "band_of": 27,
+     "band_of": 28,
      "dist": 100,
      "cuts": [
       {
@@ -13458,9 +13417,9 @@
      "event": 60,
      "seed": "2:23.98",
      "rank": 18,
-     "of": 52,
+     "of": 54,
      "band_rank": 18,
-     "band_of": 52,
+     "band_of": 54,
      "dist": 200,
      "cuts": [
       {
@@ -13578,10 +13537,10 @@
     {
      "event": 100,
      "seed": "59.36",
-     "rank": 40,
-     "of": 92,
-     "band_rank": 40,
-     "band_of": 92,
+     "rank": 41,
+     "of": 94,
+     "band_rank": 41,
+     "band_of": 94,
      "dist": 100,
      "cuts": [
       {
@@ -13630,9 +13589,9 @@
      "event": 104,
      "seed": "2:40.78",
      "rank": 18,
-     "of": 44,
+     "of": 45,
      "band_rank": 18,
-     "band_of": 44,
+     "band_of": 45,
      "dist": 200,
      "cuts": [
       {
@@ -13681,9 +13640,9 @@
      "event": 112,
      "seed": "30.49",
      "rank": 37,
-     "of": 83,
+     "of": 85,
      "band_rank": 37,
-     "band_of": 83,
+     "band_of": 85,
      "dist": 50,
      "cuts": [
       {
@@ -13714,9 +13673,9 @@
      "event": 14,
      "seed": "1:01.38",
      "rank": 45,
-     "of": 64,
+     "of": 63,
      "band_rank": 45,
-     "band_of": 64,
+     "band_of": 63,
      "dist": 100,
      "cuts": [
       {
@@ -13756,10 +13715,10 @@
     {
      "event": 22,
      "seed": "2:01.68",
-     "rank": 58,
-     "of": 77,
-     "band_rank": 58,
-     "band_of": 77,
+     "rank": 57,
+     "of": 75,
+     "band_rank": 57,
+     "band_of": 75,
      "dist": 200,
      "cuts": [
       {
@@ -13843,9 +13802,9 @@
      "event": 70,
      "seed": "32.21",
      "rank": 31,
-     "of": 50,
+     "of": 51,
      "band_rank": 31,
-     "band_of": 50,
+     "band_of": 51,
      "dist": 50,
      "cuts": []
     },
@@ -13921,12 +13880,63 @@
    "age": 14,
    "entries": [
     {
+     "event": 12,
+     "seed": "59.48",
+     "rank": 11,
+     "of": 57,
+     "band_rank": 11,
+     "band_of": 57,
+     "dist": 100,
+     "cuts": [
+      {
+       "label": "USRY",
+       "name": "Upper Southeast Regional YMCA (2026 cuts)",
+       "cut": "1:08.09",
+       "met": true,
+       "gap": -8.61,
+       "provisional": true
+      },
+      {
+       "label": "YOTA",
+       "name": "2026 YOTA Capital Classic",
+       "cut": "1:00.69",
+       "met": true,
+       "gap": -1.21,
+       "provisional": false
+      },
+      {
+       "label": "VA AG",
+       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+       "cut": "59.19",
+       "met": false,
+       "gap": 0.29,
+       "provisional": false
+      },
+      {
+       "label": "VSI Sr",
+       "name": "VSI Senior Champs 2025\u20132028",
+       "cut": "54.39",
+       "met": false,
+       "gap": 5.09,
+       "provisional": false
+      },
+      {
+       "label": "Y Nats",
+       "name": "2027 YMCA Short Course Nationals",
+       "cut": "52.79",
+       "met": false,
+       "gap": 6.69,
+       "provisional": false
+      }
+     ]
+    },
+    {
      "event": 56,
      "seed": "1:05.85",
      "rank": 20,
-     "of": 67,
+     "of": 69,
      "band_rank": 20,
-     "band_of": 67,
+     "band_of": 69,
      "dist": 100,
      "cuts": [
       {
@@ -13970,127 +13980,6 @@
        "provisional": false
       }
      ]
-    },
-    {
-     "event": 64,
-     "seed": "26.32",
-     "rank": 35,
-     "of": 95,
-     "band_rank": 35,
-     "band_of": 95,
-     "dist": 50,
-     "cuts": [
-      {
-       "label": "USRY",
-       "name": "Upper Southeast Regional YMCA (2026 cuts)",
-       "cut": "27.39",
-       "met": true,
-       "gap": -1.07,
-       "provisional": true
-      },
-      {
-       "label": "VA AG",
-       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
-       "cut": "24.49",
-       "met": false,
-       "gap": 1.83,
-       "provisional": false
-      },
-      {
-       "label": "YOTA",
-       "name": "2026 YOTA Capital Classic",
-       "cut": "24.39",
-       "met": false,
-       "gap": 1.93,
-       "provisional": false
-      },
-      {
-       "label": "VSI Sr",
-       "name": "VSI Senior Champs 2025\u20132028",
-       "cut": "22.79",
-       "met": false,
-       "gap": 3.53,
-       "provisional": false
-      },
-      {
-       "label": "Y Nats",
-       "name": "2027 YMCA Short Course Nationals",
-       "cut": "22.09",
-       "met": false,
-       "gap": 4.23,
-       "provisional": false
-      }
-     ]
-    },
-    {
-     "event": 96,
-     "seed": "2:29.62",
-     "rank": 15,
-     "of": 20,
-     "band_rank": 15,
-     "band_of": 20,
-     "dist": 200,
-     "cuts": [
-      {
-       "label": "USRY",
-       "name": "Upper Southeast Regional YMCA (2026 cuts)",
-       "cut": "2:25.90",
-       "met": false,
-       "gap": 3.72,
-       "provisional": true
-      },
-      {
-       "label": "YOTA",
-       "name": "2026 YOTA Capital Classic",
-       "cut": "2:18.39",
-       "met": false,
-       "gap": 11.23,
-       "provisional": false
-      },
-      {
-       "label": "VA AG",
-       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
-       "cut": "2:14.99",
-       "met": false,
-       "gap": 14.63,
-       "provisional": false
-      },
-      {
-       "label": "VSI Sr",
-       "name": "VSI Senior Champs 2025\u20132028",
-       "cut": "2:02.59",
-       "met": false,
-       "gap": 27.03,
-       "provisional": false
-      },
-      {
-       "label": "Y Nats",
-       "name": "2027 YMCA Short Course Nationals",
-       "cut": "1:57.79",
-       "met": false,
-       "gap": 31.83,
-       "provisional": false
-      }
-     ]
-    },
-    {
-     "event": 112,
-     "seed": "27.30",
-     "rank": 12,
-     "of": 83,
-     "band_rank": 12,
-     "band_of": 83,
-     "dist": 50,
-     "cuts": [
-      {
-       "label": "VA AG",
-       "name": "Virginia Swimming Age Group Champs 2025\u20132028",
-       "cut": "27.19",
-       "met": false,
-       "gap": 0.11,
-       "provisional": false
-      }
-     ]
     }
    ],
    "relays": []
@@ -14105,9 +13994,9 @@
      "event": 14,
      "seed": "56.30",
      "rank": 20,
-     "of": 64,
+     "of": 63,
      "band_rank": 20,
-     "band_of": 64,
+     "band_of": 63,
      "dist": 100,
      "cuts": [
       {
@@ -14147,10 +14036,10 @@
     {
      "event": 22,
      "seed": "1:58.95",
-     "rank": 49,
-     "of": 77,
-     "band_rank": 49,
-     "band_of": 77,
+     "rank": 48,
+     "of": 75,
+     "band_rank": 48,
+     "band_of": 75,
      "dist": 200,
      "cuts": [
       {
@@ -14257,10 +14146,10 @@
     {
      "event": 57,
      "seed": "1:05.95",
-     "rank": 49,
-     "of": 89,
-     "band_rank": 49,
-     "band_of": 89,
+     "rank": 47,
+     "of": 88,
+     "band_rank": 47,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -14300,10 +14189,10 @@
     {
      "event": 65,
      "seed": "26.27",
-     "rank": 45,
-     "of": 120,
-     "band_rank": 45,
-     "band_of": 120,
+     "rank": 43,
+     "of": 118,
+     "band_rank": 43,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -14344,9 +14233,9 @@
      "event": 101,
      "seed": "58.21",
      "rank": 58,
-     "of": 115,
+     "of": 119,
      "band_rank": 58,
-     "band_of": 115,
+     "band_of": 119,
      "dist": 100,
      "cuts": [
       {
@@ -14386,10 +14275,10 @@
     {
      "event": 113,
      "seed": "29.60",
-     "rank": 46,
-     "of": 91,
-     "band_rank": 46,
-     "band_of": 91,
+     "rank": 48,
+     "of": 95,
+     "band_rank": 48,
+     "band_of": 95,
      "dist": 50,
      "cuts": []
     }
@@ -14410,10 +14299,10 @@
     {
      "event": 34,
      "seed": "42.36",
-     "rank": 19,
-     "of": 68,
-     "band_rank": 19,
-     "band_of": 68,
+     "rank": 20,
+     "of": 69,
+     "band_rank": 20,
+     "band_of": 69,
      "dist": 50,
      "cuts": [
       {
@@ -14437,10 +14326,10 @@
     {
      "event": 38,
      "seed": "3:06.25",
-     "rank": 24,
-     "of": 48,
-     "band_rank": 24,
-     "band_of": 48,
+     "rank": 25,
+     "of": 49,
+     "band_rank": 25,
+     "band_of": 49,
      "dist": 200,
      "cuts": [
       {
@@ -14488,10 +14377,10 @@
     {
      "event": 46,
      "seed": "52.68",
-     "rank": 22,
-     "of": 55,
-     "band_rank": 22,
-     "band_of": 55,
+     "rank": 23,
+     "of": 56,
+     "band_rank": 23,
+     "band_of": 56,
      "dist": 50,
      "cuts": [
       {
@@ -14515,10 +14404,10 @@
     {
      "event": 78,
      "seed": "34.29",
-     "rank": 25,
-     "of": 94,
-     "band_rank": 25,
-     "band_of": 94,
+     "rank": 26,
+     "of": 96,
+     "band_rank": 26,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -14566,10 +14455,10 @@
     {
      "event": 82,
      "seed": "1:56.13",
-     "rank": 36,
-     "of": 68,
-     "band_rank": 36,
-     "band_of": 68,
+     "rank": 37,
+     "of": 70,
+     "band_rank": 37,
+     "band_of": 70,
      "dist": 100,
      "cuts": [
       {
@@ -14617,10 +14506,10 @@
     {
      "event": 86,
      "seed": "NT",
-     "rank": 68,
-     "of": 79,
-     "band_rank": 68,
-     "band_of": 79,
+     "rank": 65,
+     "of": 80,
+     "band_rank": 65,
+     "band_of": 80,
      "dist": 50,
      "cuts": []
     }
@@ -14645,10 +14534,10 @@
     {
      "event": 79,
      "seed": "34.13",
-     "rank": 78,
-     "of": 102,
-     "band_rank": 49,
-     "band_of": 57,
+     "rank": 80,
+     "of": 104,
+     "band_rank": 50,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -14696,10 +14585,10 @@
     {
      "event": 83,
      "seed": "1:47.82",
-     "rank": 70,
-     "of": 80,
-     "band_rank": 45,
-     "band_of": 49,
+     "rank": 72,
+     "of": 82,
+     "band_rank": 46,
+     "band_of": 50,
      "dist": 100,
      "cuts": [
       {
@@ -14747,10 +14636,10 @@
     {
      "event": 87,
      "seed": "39.15",
-     "rank": 53,
-     "of": 101,
-     "band_rank": 37,
-     "band_of": 58,
+     "rank": 54,
+     "of": 103,
+     "band_rank": 38,
+     "band_of": 59,
      "dist": 50,
      "cuts": [
       {
@@ -14774,10 +14663,10 @@
     {
      "event": 119,
      "seed": "43.39",
-     "rank": 63,
-     "of": 74,
-     "band_rank": 37,
-     "band_of": 42,
+     "rank": 66,
+     "of": 77,
+     "band_rank": 39,
+     "band_of": 44,
      "dist": 50,
      "cuts": [
       {
@@ -14801,10 +14690,10 @@
     {
      "event": 123,
      "seed": "1:30.04",
-     "rank": 39,
-     "of": 55,
-     "band_rank": 29,
-     "band_of": 34,
+     "rank": 40,
+     "of": 56,
+     "band_rank": 30,
+     "band_of": 35,
      "dist": 100,
      "cuts": [
       {
@@ -14852,10 +14741,10 @@
     {
      "event": 127,
      "seed": "1:18.54",
-     "rank": 61,
-     "of": 77,
-     "band_rank": 43,
-     "band_of": 49,
+     "rank": 63,
+     "of": 80,
+     "band_rank": 45,
+     "band_of": 51,
      "dist": 100,
      "cuts": [
       {
@@ -14917,10 +14806,10 @@
     {
      "event": 79,
      "seed": "34.63",
-     "rank": 79,
-     "of": 102,
-     "band_rank": 50,
-     "band_of": 57,
+     "rank": 81,
+     "of": 104,
+     "band_rank": 51,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -14968,10 +14857,10 @@
     {
      "event": 83,
      "seed": "1:45.08",
-     "rank": 65,
-     "of": 80,
-     "band_rank": 44,
-     "band_of": 49,
+     "rank": 67,
+     "of": 82,
+     "band_rank": 45,
+     "band_of": 50,
      "dist": 100,
      "cuts": [
       {
@@ -15019,10 +14908,10 @@
     {
      "event": 87,
      "seed": "37.83",
-     "rank": 41,
-     "of": 101,
-     "band_rank": 31,
-     "band_of": 58,
+     "rank": 42,
+     "of": 103,
+     "band_rank": 32,
+     "band_of": 59,
      "dist": 50,
      "cuts": [
       {
@@ -15046,10 +14935,10 @@
     {
      "event": 119,
      "seed": "37.62",
-     "rank": 41,
-     "of": 74,
-     "band_rank": 27,
-     "band_of": 42,
+     "rank": 43,
+     "of": 77,
+     "band_rank": 28,
+     "band_of": 44,
      "dist": 50,
      "cuts": [
       {
@@ -15073,10 +14962,10 @@
     {
      "event": 123,
      "seed": "1:21.96",
-     "rank": 24,
-     "of": 55,
-     "band_rank": 19,
-     "band_of": 34,
+     "rank": 25,
+     "of": 56,
+     "band_rank": 20,
+     "band_of": 35,
      "dist": 100,
      "cuts": [
       {
@@ -15124,10 +15013,10 @@
     {
      "event": 131,
      "seed": "1:23.68",
-     "rank": 32,
-     "of": 65,
-     "band_rank": 19,
-     "band_of": 31,
+     "rank": 33,
+     "of": 67,
+     "band_rank": 20,
+     "band_of": 32,
      "dist": 100,
      "cuts": [
       {
@@ -15165,10 +15054,10 @@
     {
      "event": 59,
      "seed": "2:46.04",
-     "rank": 31,
-     "of": 57,
-     "band_rank": 31,
-     "band_of": 57,
+     "rank": 30,
+     "of": 56,
+     "band_rank": 30,
+     "band_of": 56,
      "dist": 200,
      "cuts": [
       {
@@ -15217,9 +15106,9 @@
      "event": 63,
      "seed": "28.94",
      "rank": 42,
-     "of": 89,
+     "of": 91,
      "band_rank": 42,
-     "band_of": 89,
+     "band_of": 91,
      "dist": 50,
      "cuts": [
       {
@@ -15268,9 +15157,9 @@
      "event": 67,
      "seed": "37.90",
      "rank": 25,
-     "of": 57,
+     "of": 58,
      "band_rank": 25,
-     "band_of": 57,
+     "band_of": 58,
      "dist": 50,
      "cuts": [
       {
@@ -15343,10 +15232,10 @@
     {
      "event": 65,
      "seed": "26.75",
-     "rank": 68,
-     "of": 120,
-     "band_rank": 68,
-     "band_of": 120,
+     "rank": 66,
+     "of": 118,
+     "band_rank": 66,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -15386,10 +15275,10 @@
     {
      "event": 69,
      "seed": "34.19",
-     "rank": 25,
-     "of": 59,
-     "band_rank": 25,
-     "band_of": 59,
+     "rank": 26,
+     "of": 60,
+     "band_rank": 26,
+     "band_of": 60,
      "dist": 50,
      "cuts": []
     }
@@ -15410,10 +15299,10 @@
     {
      "event": 25,
      "seed": "29.02",
-     "rank": 15,
-     "of": 73,
-     "band_rank": 15,
-     "band_of": 73,
+     "rank": 14,
+     "of": 71,
+     "band_rank": 14,
+     "band_of": 71,
      "dist": 50,
      "cuts": []
     },
@@ -15477,9 +15366,9 @@
     {
      "event": 61,
      "seed": "2:17.05",
-     "rank": 19,
+     "rank": 18,
      "of": 77,
-     "band_rank": 19,
+     "band_rank": 18,
      "band_of": 77,
      "dist": 200,
      "cuts": [
@@ -15521,9 +15410,9 @@
      "event": 65,
      "seed": "25.33",
      "rank": 16,
-     "of": 120,
+     "of": 118,
      "band_rank": 16,
-     "band_of": 120,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -15573,9 +15462,9 @@
      "event": 11,
      "seed": "1:00.66",
      "rank": 4,
-     "of": 49,
+     "of": 47,
      "band_rank": 4,
-     "band_of": 49,
+     "band_of": 47,
      "dist": 100,
      "cuts": [
       {
@@ -15624,9 +15513,9 @@
      "event": 23,
      "seed": "28.56",
      "rank": 3,
-     "of": 66,
+     "of": 65,
      "band_rank": 3,
-     "band_of": 66,
+     "band_of": 65,
      "dist": 50,
      "cuts": [
       {
@@ -15643,9 +15532,9 @@
      "event": 55,
      "seed": "1:00.75",
      "rank": 3,
-     "of": 69,
+     "of": 68,
      "band_rank": 3,
-     "band_of": 69,
+     "band_of": 68,
      "dist": 100,
      "cuts": [
       {
@@ -15694,9 +15583,9 @@
      "event": 63,
      "seed": "26.57",
      "rank": 11,
-     "of": 89,
+     "of": 91,
      "band_rank": 11,
-     "band_of": 89,
+     "band_of": 91,
      "dist": 50,
      "cuts": [
       {
@@ -15796,9 +15685,9 @@
      "event": 111,
      "seed": "28.05",
      "rank": 9,
-     "of": 75,
+     "of": 76,
      "band_rank": 9,
-     "band_of": 75,
+     "band_of": 76,
      "dist": 50,
      "cuts": [
       {
@@ -15833,9 +15722,9 @@
      "event": 12,
      "seed": "57.39",
      "rank": 6,
-     "of": 56,
+     "of": 57,
      "band_rank": 6,
-     "band_of": 56,
+     "band_of": 57,
      "dist": 100,
      "cuts": [
       {
@@ -15884,9 +15773,9 @@
      "event": 24,
      "seed": "26.87",
      "rank": 3,
-     "of": 65,
+     "of": 64,
      "band_rank": 3,
-     "band_of": 65,
+     "band_of": 64,
      "dist": 50,
      "cuts": [
       {
@@ -15903,9 +15792,9 @@
      "event": 56,
      "seed": "57.29",
      "rank": 4,
-     "of": 67,
+     "of": 69,
      "band_rank": 4,
-     "band_of": 67,
+     "band_of": 69,
      "dist": 100,
      "cuts": [
       {
@@ -15954,9 +15843,9 @@
      "event": 64,
      "seed": "25.48",
      "rank": 21,
-     "of": 95,
+     "of": 96,
      "band_rank": 21,
-     "band_of": 95,
+     "band_of": 96,
      "dist": 50,
      "cuts": [
       {
@@ -16005,9 +15894,9 @@
      "event": 96,
      "seed": "2:14.08",
      "rank": 8,
-     "of": 20,
+     "of": 19,
      "band_rank": 8,
-     "band_of": 20,
+     "band_of": 19,
      "dist": 200,
      "cuts": [
       {
@@ -16056,9 +15945,9 @@
      "event": 112,
      "seed": "26.03",
      "rank": 5,
-     "of": 83,
+     "of": 85,
      "band_rank": 5,
-     "band_of": 83,
+     "band_of": 85,
      "dist": 50,
      "cuts": [
       {
@@ -16088,10 +15977,10 @@
     {
      "event": 16,
      "seed": "1:22.15",
-     "rank": 33,
-     "of": 50,
-     "band_rank": 33,
-     "band_of": 50,
+     "rank": 32,
+     "of": 49,
+     "band_rank": 32,
+     "band_of": 49,
      "dist": 100,
      "cuts": [
       {
@@ -16140,9 +16029,9 @@
      "event": 24,
      "seed": "32.44",
      "rank": 31,
-     "of": 65,
+     "of": 64,
      "band_rank": 31,
-     "band_of": 65,
+     "band_of": 64,
      "dist": 50,
      "cuts": [
       {
@@ -16158,10 +16047,10 @@
     {
      "event": 100,
      "seed": "1:03.38",
-     "rank": 57,
-     "of": 92,
-     "band_rank": 57,
-     "band_of": 92,
+     "rank": 58,
+     "of": 94,
+     "band_rank": 58,
+     "band_of": 94,
      "dist": 100,
      "cuts": [
       {
@@ -16210,9 +16099,9 @@
      "event": 104,
      "seed": "3:31.84",
      "rank": 35,
-     "of": 44,
+     "of": 45,
      "band_rank": 35,
-     "band_of": 44,
+     "band_of": 45,
      "dist": 200,
      "cuts": [
       {
@@ -16364,9 +16253,9 @@
      "event": 66,
      "seed": "23.00",
      "rank": 20,
-     "of": 96,
+     "of": 95,
      "band_rank": 20,
-     "band_of": 96,
+     "band_of": 95,
      "dist": 50,
      "cuts": [
       {
@@ -16407,9 +16296,9 @@
      "event": 70,
      "seed": "27.87",
      "rank": 4,
-     "of": 50,
+     "of": 51,
      "band_rank": 4,
-     "band_of": 50,
+     "band_of": 51,
      "dist": 50,
      "cuts": []
     }
@@ -16430,10 +16319,10 @@
     {
      "event": 57,
      "seed": "1:03.48",
-     "rank": 31,
-     "of": 89,
-     "band_rank": 31,
-     "band_of": 89,
+     "rank": 29,
+     "of": 88,
+     "band_rank": 29,
+     "band_of": 88,
      "dist": 100,
      "cuts": [
       {
@@ -16473,10 +16362,10 @@
     {
      "event": 65,
      "seed": "26.63",
-     "rank": 61,
-     "of": 120,
-     "band_rank": 61,
-     "band_of": 120,
+     "rank": 59,
+     "of": 118,
+     "band_rank": 59,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -16516,10 +16405,10 @@
     {
      "event": 69,
      "seed": "37.27",
-     "rank": 40,
-     "of": 59,
-     "band_rank": 40,
-     "band_of": 59,
+     "rank": 41,
+     "of": 60,
+     "band_rank": 41,
+     "band_of": 60,
      "dist": 50,
      "cuts": []
     }
@@ -16535,10 +16424,10 @@
     {
      "event": 31,
      "seed": "2:45.50",
-     "rank": 15,
-     "of": 40,
-     "band_rank": 13,
-     "band_of": 27,
+     "rank": 16,
+     "of": 41,
+     "band_rank": 14,
+     "band_of": 28,
      "dist": 200,
      "cuts": [
       {
@@ -16637,10 +16526,10 @@
     {
      "event": 83,
      "seed": "1:36.54",
-     "rank": 34,
-     "of": 80,
-     "band_rank": 27,
-     "band_of": 49,
+     "rank": 35,
+     "of": 82,
+     "band_rank": 28,
+     "band_of": 50,
      "dist": 100,
      "cuts": [
       {
@@ -16688,10 +16577,10 @@
     {
      "event": 87,
      "seed": "37.98",
-     "rank": 44,
-     "of": 101,
-     "band_rank": 33,
-     "band_of": 58,
+     "rank": 45,
+     "of": 103,
+     "band_rank": 34,
+     "band_of": 59,
      "dist": 50,
      "cuts": [
       {
@@ -16766,10 +16655,10 @@
     {
      "event": 127,
      "seed": "1:09.79",
-     "rank": 33,
-     "of": 77,
-     "band_rank": 26,
-     "band_of": 49,
+     "rank": 34,
+     "of": 80,
+     "band_rank": 27,
+     "band_of": 51,
      "dist": 100,
      "cuts": [
       {
@@ -16817,10 +16706,10 @@
     {
      "event": 131,
      "seed": "1:24.59",
-     "rank": 37,
-     "of": 65,
-     "band_rank": 23,
-     "band_of": 31,
+     "rank": 38,
+     "of": 67,
+     "band_rank": 24,
+     "band_of": 32,
      "dist": 100,
      "cuts": [
       {
@@ -16859,9 +16748,9 @@
      "event": 111,
      "seed": "26.34",
      "rank": 2,
-     "of": 75,
+     "of": 76,
      "band_rank": 2,
-     "band_of": 75,
+     "band_of": 76,
      "dist": 50,
      "cuts": [
       {
@@ -16937,10 +16826,10 @@
     {
      "event": 45,
      "seed": "57.57",
-     "rank": 41,
-     "of": 69,
-     "band_rank": 41,
-     "band_of": 69,
+     "rank": 40,
+     "of": 68,
+     "band_rank": 40,
+     "band_of": 68,
      "dist": 50,
      "cuts": [
       {
@@ -16964,10 +16853,10 @@
     {
      "event": 77,
      "seed": "38.95",
-     "rank": 49,
-     "of": 117,
-     "band_rank": 49,
-     "band_of": 117,
+     "rank": 48,
+     "of": 116,
+     "band_rank": 48,
+     "band_of": 116,
      "dist": 50,
      "cuts": [
       {
@@ -17015,10 +16904,10 @@
     {
      "event": 85,
      "seed": "57.50",
-     "rank": 69,
-     "of": 102,
-     "band_rank": 69,
-     "band_of": 102,
+     "rank": 68,
+     "of": 100,
+     "band_rank": 68,
+     "band_of": 100,
      "dist": 50,
      "cuts": [
       {
@@ -17056,10 +16945,10 @@
     {
      "event": 65,
      "seed": "28.78",
-     "rank": 99,
-     "of": 120,
-     "band_rank": 99,
-     "band_of": 120,
+     "rank": 97,
+     "of": 118,
+     "band_rank": 97,
+     "band_of": 118,
      "dist": 50,
      "cuts": [
       {
@@ -17099,20 +16988,20 @@
     {
      "event": 69,
      "seed": "36.84",
-     "rank": 39,
-     "of": 59,
-     "band_rank": 39,
-     "band_of": 59,
+     "rank": 40,
+     "of": 60,
+     "band_rank": 40,
+     "band_of": 60,
      "dist": 50,
      "cuts": []
     },
     {
      "event": 101,
      "seed": "1:00.72",
-     "rank": 84,
-     "of": 115,
-     "band_rank": 84,
-     "band_of": 115,
+     "rank": 86,
+     "of": 119,
+     "band_rank": 86,
+     "band_of": 119,
      "dist": 100,
      "cuts": [
       {
@@ -17152,20 +17041,20 @@
     {
      "event": 105,
      "seed": "NT",
-     "rank": 49,
-     "of": 49,
-     "band_rank": 49,
-     "band_of": 49,
+     "rank": 50,
+     "of": 50,
+     "band_rank": 50,
+     "band_of": 50,
      "dist": 200,
      "cuts": []
     },
     {
      "event": 113,
      "seed": "33.16",
-     "rank": 77,
-     "of": 91,
-     "band_rank": 77,
-     "band_of": 91,
+     "rank": 79,
+     "of": 95,
+     "band_rank": 79,
+     "band_of": 95,
      "dist": 50,
      "cuts": []
     }
