@@ -6,7 +6,7 @@ build log prints a WARNING.
 """
 import json, re, datetime
 from pathlib import Path
-from hytek import first_text, DAYNAMES
+from hytek import first_text, DAYNAMES, printed_date, pdf_written_date
 from build_meet import parse_timeline, parse_psych, detect_course, mins
 
 TIME = r"(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?"
@@ -149,6 +149,12 @@ def generate(meet_dir, team, start, end, meet_name):
     sessions = parse_timeline(src / "timeline.pdf")
     inv = read_invite(src / "invite.pdf") if (src / "invite.pdf").exists() else None
     warnings = []
+    # Which is newer? A session report printed AFTER the invite was written reflects later schedule
+    # changes, so its start times win over the invite's (2026-12 Winter Champs: invite of Oct 9 said
+    # Thursday starts 5:45; the Nov 30 session report and the host's warm-up sheet say 5:30).
+    tl_date = printed_date(src / "timeline.pdf")
+    inv_date = pdf_written_date(src / "invite.pdf") if inv else None
+    timeline_newer = bool(tl_date and inv_date and tl_date > inv_date)
     if not inv:
         warnings.append("no invite yet: warm-up times are approximate (1 hour before each session)")
 
@@ -171,7 +177,11 @@ def generate(meet_dir, team, start, end, meet_name):
             if e.get("warmup_end"):
                 c["warmup_end"] = fmt(e["warmup_end"])
                 if e.get("start") and s["start"] < e["warmup_end"]:
-                    c["start_override"] = fmt(e["start"])  # timeline start overlaps warm-ups: trust the invite
+                    if timeline_newer:  # the host moved things after the invite: keep the timeline's start
+                        print(f"session {s['id']}: invite says start {fmt(e['start'])}, but the timeline "
+                              f"(printed {tl_date}) is newer than the invite ({inv_date}): using {fmt(s['start'])}")
+                    else:  # timeline start overlaps the invite's warm-ups: trust the invite
+                        c["start_override"] = fmt(e["start"])
         else:
             c["warmup"] = fmt(s["start"] - 60)
             c["warmup_note"] = "about"

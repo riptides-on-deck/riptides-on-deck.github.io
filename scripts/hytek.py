@@ -64,6 +64,22 @@ def month_num(s):
     return next(v for k, v in MONTHS.items() if k.startswith(s[:3]))
 
 
+def printed_date(path):
+    """The DATE the host printed this PDF ('YYYY-MM-DD'), from the HY-TEK stamp on page 1, with or
+    without a time ("HY-TEK's MEET MANAGER 8.0 - 11/30/2026 Page 1"), or None."""
+    m = re.search(r"HY-TEK'?s MEET MANAGER[^-]*-\s*(?:\d{1,2}:\d{2}\s*[AP]M\s+)?(\d{1,2})/(\d{1,2})/(\d{4})", first_text(path), re.I)
+    return f"{int(m[3]):04d}-{int(m[1]):02d}-{int(m[2]):02d}" if m else None
+
+
+def pdf_written_date(path):
+    """The date a non-HY-TEK PDF (the invite) was last written, from its PDF metadata
+    (ModDate, else CreationDate, 'D:20261009145852-04'00'') as 'YYYY-MM-DD', or None."""
+    with pdfplumber.open(path) as pdf:
+        meta = pdf.metadata or {}
+    m = re.match(r"D:(\d{4})(\d{2})(\d{2})", str(meta.get("ModDate") or meta.get("CreationDate") or ""))
+    return f"{m[1]}-{m[2]}-{m[3]}" if m else None
+
+
 def printed_at(path):
     """When the host PRINTED this PDF, from the HY-TEK stamp on page 1
     ("HY-TEK's MEET MANAGER 8.0 - 6:18 PM 11/14/2026") as 'YYYY-MM-DDTHH:MM', or None.
