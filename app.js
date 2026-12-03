@@ -28,8 +28,8 @@
     .replace("Breaststroke", "Breast").replace("Butterfly", "Fly").replace("Individual Medley", "IM").replace(" & Over", "&O").replace(" & Under", "&U");
   const dayCfg = d => M.meet.days[String(d)];
   const session = id => M.sessions.find(s => s.id === id);
-  const teamWu = sid => TW?.sessions?.[String(sid)] || null;
-  const teamDay = day => TW?.days?.[String(day)] || null;  // {shirt}  // {warmup, on_deck, lanes, pool, source}
+  const teamWu = sid => TW?.sessions?.[String(sid)] || null;  // {warmup, on_deck, lanes, pool, source, note}
+  const teamDay = day => TW?.days?.[String(day)] || null;     // {shirt}
   const twDetail = (w, samePool) => [w.lanes ? `lanes ${w.lanes}` : "", w.pool && w.pool !== samePool ? `${w.pool} pool` : ""].filter(Boolean).join(" · ");
   const ev = n => M.events[String(n)];
   const needsCheckin = e => !M.checkin_events_match || new RegExp(M.checkin_events_match, "i").test(e.name);
@@ -129,22 +129,51 @@
     }
     return h;
   }
-  function sessionHeader(sid, maybeOnly) {
-    const s = session(sid), d = dayCfg(s.day);
-    const isFinal = /final/i.test(s.name);
+  const isFinalSess = s => /final/i.test(s.name);
+  function sessionTitle(s) {
+    const d = dayCfg(s.day), isFinal = isFinalSess(s);
     const isPrelim = !isFinal && s.rows.some(r => r.round === "Prelims");  // non-prelim/final meets keep morning/afternoon/evening
     const part = s.start < 720 ? "Morning" : s.start < 960 ? "Afternoon" : "Evening";
-    const title = isFinal ? `${d.label} Finals${maybeOnly ? " — if they qualify" : ""}` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
-    const tw = teamWu(sid);
-    const td = teamDay(s.day);
-    const wu = tw ? "" : s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
+    return isFinal ? `${d.label} Finals` : `${d.label} ${part} ${isPrelim ? "Prelims" : "Session"}`;
+  }
+  // the Riptides' own warm-up line (pool named only when it differs from `pool`)
+  const twLine = (tw, pool) => tw ? `<div><b>Riptides warm-up ${esc(tw.warmup)}</b>${tw.on_deck ? ` · on deck by ${esc(tw.on_deck)}` : ""}${twDetail(tw, pool) ? " · " + esc(twDetail(tw, pool)) : ""}</div>` : "";
+  const twNote = tw => tw?.note ? `<div>${esc(tw.note.trim().replace(/[.\s]+$/, ""))}.</div>` : "";
+  const shirtLine = day => teamDay(day)?.shirt ? `<div><b>Shirt:</b> ${esc(teamDay(day).shirt)}</div>` : "";
+  const invWu = s => s.warmup ? `Warm-ups ${s.warmup_note ? esc(s.warmup_note) + " " : ""}${esc(s.warmup)}` : "";
+  function sessionHeader(sid, maybeOnly) {
+    const s = session(sid), tw = teamWu(sid);
+    const title = sessionTitle(s) + (isFinalSess(s) && maybeOnly ? " — if they qualify" : "");
+    const wu = tw ? "" : invWu(s);
     // the Riptides' own warm-up, the day's shirt and any session note sit in the header itself
-    const team = [
-      tw ? `<div><b>Riptides warm-up ${esc(tw.warmup)}</b>${tw.on_deck ? ` · on deck by ${esc(tw.on_deck)}` : ""}${twDetail(tw, s.pool) ? " · " + esc(twDetail(tw, s.pool)) : ""}</div>` : "",
-      td?.shirt ? `<div><b>Shirt:</b> ${esc(td.shirt)}</div>` : "",
-      tw?.note ? `<div>${esc(tw.note.trim().replace(/[.\s]+$/, ""))}.</div>` : "",
-    ].join("");
+    const team = twLine(tw, s.pool) + shirtLine(s.day) + twNote(tw);
     return `<header><h2>${esc(title)}</h2><div class="meta">${esc(s.pool ? s.pool + " pool" : "")}${wu ? " · " + wu : ""} · Starts ~${fmt(s.start)}</div>${team ? `<div class="team-wu">${team}</div>` : ""}</header>`;
+  }
+
+  // ---------- age groups, worked out from the host's event names (no per-meet settings) ----------
+  // "Girls 11-12 200 IM" -> {sex: "G", lo: 11, hi: 12}; "Boys 10 & Under ..." -> lo 0; "... 15 & Over" -> hi 99
+  function band(name) {
+    const m = /^(Girls|Women|Boys|Men|Mixed)?\s*(?:(\d+)\s*&\s*(Under|Over)|(\d+)\s*-\s*(\d+)|Open)\s/i.exec(name);
+    if (!m) return null;
+    const sex = !m[1] || /mixed/i.test(m[1]) ? "BG" : /girls|women/i.test(m[1]) ? "G" : "B";
+    if (m[2]) return /under/i.test(m[3]) ? { sex, lo: 0, hi: +m[2] } : { sex, lo: +m[2], hi: 99 };
+    if (m[4]) return { sex, lo: +m[4], hi: +m[5] };
+    return { sex, lo: 0, hi: 99 };
+  }
+  const rangeText = (lo, hi) => lo === 0 && hi === 99 ? "" : lo === 0 ? `${hi} & Under` : hi === 99 ? `${lo} & Over` : lo === hi ? `${lo}` : `${lo}-${hi}`;
+  function groupAges(sessions) {   // whole group: "11 & Over", "10 & Under", or "" when every age swims
+    const bs = sessions.flatMap(s => s.rows.map(r => band(r.name))).filter(Boolean);
+    return bs.length ? rangeText(Math.min(...bs.map(b => b.lo)), Math.max(...bs.map(b => b.hi))) : "";
+  }
+  // sessions that run at the same time on the same day (one per pool) and are the same kind
+  function sessionGroups(sids) {
+    const ss = sids.map(session).sort((a, b) => a.start - b.start || a.id - b.id), out = [];
+    for (const s of ss) {
+      const g = out.find(g => g.day === s.day && g.final === isFinalSess(s) && s.start < g.end && (s.finish ?? s.start + 1) > g.start);
+      if (g) { g.sessions.push(s); g.end = Math.max(g.end, s.finish ?? s.start + 1); }
+      else out.push({ day: s.day, final: isFinalSess(s), start: s.start, end: s.finish ?? s.start + 1, sessions: [s] });
+    }
+    return out;
   }
   function swimRow(it, sw) {
     const { en, e } = it;
@@ -237,27 +266,49 @@
     let html = `<div class="sub-tabs">${tabs.map(([k, l]) => `<button data-tt="${k}" class="${state.teamTab === k ? "on" : ""}">${l}</button>`).join("")}</div>`;
 
     if (state.teamTab === "schedule") {
-      const bySess = new Map();
-      for (const it of di.filter(i => i.kind !== "final" || i.definite || i.seededIn)) { if (!bySess.has(it.session)) bySess.set(it.session, []); bySess.get(it.session).push(it); }
-      const order = [...bySess.keys()].sort((a, b) => session(a).start - session(b).start || a - b);
-      if (!order.length) html += `<div class="empty">No ${esc(M.meet.team)} swims this day.</div>`;
-      for (const sid of order) {
+      // which sessions the team swims in today; finals sessions count as soon as anyone has a prelim swim
+      const sessOf = new Map();
+      for (const it of di) { if (!sessOf.has(it.session)) sessOf.set(it.session, []); sessOf.get(it.session).push(it); }
+      const groups = sessionGroups([...sessOf.keys()]);
+      if (!groups.length) html += `<div class="empty">No ${esc(M.meet.team)} swims this day.</div>`;
+      const evList = list => {
         const byEv = new Map();
-        for (const it of bySess.get(sid)) { const k = it.e.event; if (!byEv.has(k)) byEv.set(k, []); byEv.get(k).push(it); }
-        const evs = [...byEv.entries()].sort((a, b) => a[1][0].row.start - b[1][0].row.start);
-        const isFinal = /final/i.test(session(sid).name);
-        html += `<section class="block ${isFinal ? "final" : ""}">${sessionHeader(sid, false).replace(" — if they qualify", "")}
-          ${isFinal && !evs.some(([, l]) => l.some(i => i.spot?.loaded)) ? `<div class="callout">Before results: lists swimmers seeded inside the finals cutoff, plus relays.</div>` : ""}
-          ${evs.map(([num, list]) => {
-            const e = ev(num), row = list[0].row;
-            return `<div class="team-ev"><div class="h"><b>Ev ${num} · ${esc(shortEv(e.name))}</b><span>~${fmt(row.start)} est.</span></div><ul>${
-              list.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
-                const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
-                if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
-                if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
-                return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
-              }).join("")}</ul></div>`;
-          }).join("")}</section>`;
+        for (const it of list) { const k = it.e.event; if (!byEv.has(k)) byEv.set(k, []); byEv.get(k).push(it); }
+        return [...byEv.entries()].sort((a, b) => a[1][0].row.start - b[1][0].row.start || a[0] - b[0]).map(([num, l]) => {  // swim order (= event order unless the host moved an event)
+          const e = ev(num), row = l[0].row;
+          return `<div class="team-ev"><div class="h"><b>Ev ${num} · ${esc(shortEv(e.name))}</b><span>~${fmt(row.start)} est.</span></div><ul>${
+            l.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
+              const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
+              if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
+              if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
+              return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
+            }).join("")}</ul></div>`;
+        }).join("");
+      };
+      for (const g of groups) {
+        const ss = g.sessions, multi = ss.length > 1, s0 = ss[0];
+        const ages = groupAges(ss);
+        // finals: nobody is listed until the host's finals heat sheet is in (relays too -- lineups change)
+        const posted = !g.final || ss.some(s => sessOf.get(s.id).some(i => i.spot?.loaded));
+        const shown = s => sessOf.get(s.id).filter(i => !g.final || (i.spot?.loaded && (i.kind !== "final" || i.spot.heat || i.spot.alternate)));
+        // warm-ups: once for the block when every pool has the same, otherwise under each pool
+        const tws = ss.map(s => teamWu(s.id)), key = w => w ? JSON.stringify({ ...w, source: 0 }) : "";
+        const sameWu = tws.every(w => key(w) === key(tws[0]));
+        const sameStart = ss.every(s => s.start === s0.start);
+        const head = `${sameWu ? twLine(tws[0], multi ? null : s0.pool) : ""}${shirtLine(g.day)}${sameWu ? twNote(tws[0]) : ""}`;
+        const inv = !tws[0] && sameWu ? invWu(s0) : "";
+        const meta = [esc(multi ? ss.map(s => s.pool).filter(Boolean).join(" & ") + " pools" : (s0.pool ? s0.pool + " pool" : "")),
+          inv, sameStart ? `Starts ~${fmt(s0.start)}` : ""].filter(Boolean).join(" · ");  // inv is already escaped
+        html += `<section class="block ${g.final ? "final" : ""}"><header><h2>${esc(sessionTitle(s0))}${ages ? ` · ${esc(ages)}` : ""}</h2><div class="meta">${meta}</div>${head ? `<div class="team-wu">${head}</div>` : ""}</header>`;
+        if (!posted) html += `<div class="callout">Finals information will be posted after the prelim sessions have concluded.</div>`;
+        else if (!multi) html += evList(shown(s0));
+        else for (const s of ss) {
+          const l = shown(s); if (!l.length) continue;
+          const tw = teamWu(s.id);
+          const sub = [!sameWu ? (tw ? `Riptides warm-up ${esc(tw.warmup)}${tw.on_deck ? ` · on deck by ${esc(tw.on_deck)}` : ""}${twDetail(tw, s.pool) ? " · " + esc(twDetail(tw, s.pool)) : ""}` : invWu(s)) : "", !sameStart ? `Starts ~${fmt(s.start)}` : ""].filter(Boolean).join(" · ");
+          html += `<div class="pool-h"><b>${esc(s.pool || "Pool")} Pool</b>${sub ? `<small>${sub}</small>` : ""}</div>${evList(l)}`;
+        }
+        html += `</section>`;
       }
     }
 

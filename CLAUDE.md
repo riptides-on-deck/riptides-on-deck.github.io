@@ -42,6 +42,12 @@ Live at https://riptides.pooldeck.team (GitHub Pages custom domain; riptides-on-
   `prelim_final` events. The coach calls morning sessions **"Prelims"**: a non-finals session
   containing Prelims rows is titled "<Day> Morning/Afternoon Prelims" (before noon / before 4 PM),
   finals sessions "<Day> Finals", and anything else "<Day> Morning/Afternoon/Evening Session".
+- **Team → Schedule groups by time slot (2026-12-02):** sessions on the same day, same kind
+  (prelims/finals) and overlapping times are ONE block ("Friday Morning Prelims · 11 & Over"), warm-up
+  shown once (per pool only if the pools differ), then a plain "<Pool> Pool" sub-heading per pool
+  (no ages there — the coach finds them redundant). One pool → no sub-headings. The block's age label
+  comes from the host's event names (`band()`/`groupAges()` in app.js), never typed in. **Finals blocks list nobody — not even relays — until a finals heat sheet is in**;
+  until then a tan box says finals info comes after prelims. Events within a pool are in swim order.
 - **Course comes from the psych sheet's event names** ("Yard" → SCY, "LC Meter" → LCM, "SC Meter" →
   SCM; `detect_course()`), stored in config.json and meet.json, never assumed. Bare "Meter", or mixed
   → course blank, no cut tags, WARNING.

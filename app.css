@@ -74,6 +74,9 @@ table.arm th,table.arm td{padding:8px 10px;border-top:1px solid var(--line);text
 table.arm th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-top:0}
 table.arm td.big{font-weight:700;font-size:16px}
 
+.pool-h{padding:9px 14px;background:var(--sea-soft);border-top:1px solid var(--head-line);color:var(--navy);font-size:14px}
+.pool-h small{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+.pool-h + .team-ev{border-top:0}
 .team-ev{padding:10px 14px;border-top:1px solid var(--line)}
 .team-ev:first-of-type{border-top:0}
 .team-ev .h{display:flex;justify-content:space-between;gap:8px}
