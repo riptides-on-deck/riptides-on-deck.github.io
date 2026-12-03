@@ -49,6 +49,7 @@
       if (e) return { loaded: true, ...e };
       const alt = src.alternates?.[key];
       if (alt) return { loaded: true, alternate: alt };
+      if (src.partial) return null;  // from a deck photo: not on it yet is NOT "not on sheet"
       return { loaded: true, missing: true };
     };
     const first = look(bucket);
@@ -238,10 +239,22 @@
   function renderArm(sw, items) {
     const rows = items.filter(i => i.kind !== "final" || i.definite).sort((a, b) => a.day - b.day || a.t - b.t);
     const any = rows.some(r => r.spot?.heat);
-    $("#view").innerHTML = `<section class="block"><header><h2>Arm marks · ${esc(sw.name)}</h2><div class="meta">Event / heat / lane</div></header>
-      <table class="arm"><tr><th>Day</th><th>Event</th><th>Heat</th><th>Lane</th><th></th></tr>
-      ${rows.map(r => `<tr><td>${esc(dayCfg(r.day).short)}</td><td class="big">${r.e.event}</td><td class="big">${r.spot?.heat ?? "—"}</td><td class="big">${r.spot?.lane ?? "—"}</td><td>${esc(shortEv(r.e.name))}</td></tr>`).join("")}
-      </table>${any ? "" : `<div class="callout">Heats and lanes fill in when the host posts heat sheets.</div>`}</section>`;
+    const row = r => `<tr><td class="big">${r.e.event}</td><td class="big">${r.spot?.heat ?? "—"}</td><td class="big">${r.spot?.lane ?? "—"}</td><td>${esc(shortEv(r.e.name))}${r.kind === "final" ? ` <span class="pill in">Final${r.spot?.final ? " " + esc(r.spot.final) : ""}</span>` : ""}</td></tr>`;
+    // one card per session ("Friday Morning Prelims", "Friday Finals"): finals reuse the prelim event
+    // number, so they get their own card below the day's prelims -- and only once there's a swim in it
+    const cards = [];
+    for (const r of rows) {
+      const title = sessionTitle(session(r.session));
+      let c = cards.find(c => c.day === r.day && c.title === title);
+      if (!c) cards.push(c = { day: r.day, title, start: session(r.session).start, rows: [] });
+      c.rows.push(r);
+    }
+    cards.sort((a, b) => a.day - b.day || a.start - b.start);
+    $("#view").innerHTML = `<div class="arm-title"><h2>Arm marks · ${esc(sw.name)}</h2><small>Event / heat / lane</small></div>
+      ${cards.map(c => `<section class="block"><header><h2>${esc(c.title)}</h2></header>
+        <table class="arm"><colgroup><col class="n"><col class="n"><col class="n"><col></colgroup>
+        <tr><th>Event</th><th>Heat</th><th>Lane</th><th></th></tr>${c.rows.map(row).join("")}</table></section>`).join("")}
+      ${any ? "" : `<div class="callout arm-note">Heats and lanes fill in when the host posts heat sheets.</div>`}`;
   }
 
   // ---------- team view ----------

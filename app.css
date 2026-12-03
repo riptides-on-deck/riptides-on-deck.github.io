@@ -69,10 +69,15 @@ body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 .callout{font-size:13px;padding:10px 14px;background:var(--gold-soft);color:#6b4a12;border-top:1px solid #f2e2c2}
 .empty{padding:22px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;margin:14px 0}
 
-table.arm{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+table.arm{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;table-layout:fixed}
+table.arm col.n{width:68px}
 table.arm th,table.arm td{padding:8px 10px;border-top:1px solid var(--line);text-align:left;font-size:14px}
 table.arm th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-top:0}
 table.arm td.big{font-weight:700;font-size:16px}
+.arm-title{display:flex;justify-content:space-between;align-items:baseline;margin:14px 2px 0}
+.arm-title h2{margin:0;font-size:17px;color:var(--navy)}
+.arm-title small{color:var(--muted);font-size:13px}
+.callout.arm-note{border-radius:12px;border:1px solid #f2e2c2}
 
 .pool-h{padding:9px 14px;background:var(--head-pool);border-top:1px solid var(--head-line);color:var(--navy);font-size:14px}
 .pool-h small{display:block;color:var(--muted);font-size:12px;margin-top:1px}

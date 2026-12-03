@@ -44,6 +44,15 @@ def merge(sheets, team):
                 for x in a["entries"]:
                     if x["team"].split("-")[0] == team and "name" in x:
                         slot["alternates"][swimmer_key(x["name"], x["age"], x["team"])] = x["rank"]
+            if sh.get("source") == "photo":
+                # a photo shows only part of an event (photo_heats.py): it ADDS swimmers, and a second
+                # photo of the same event combines with the first instead of replacing it
+                slot["partial"] = True
+                prev = out[b].get(str(e["event"]))
+                if prev and prev.get("partial"):
+                    prev["entries"].update(slot["entries"]); prev["alternates"].update(slot["alternates"])
+                    prev["of"] = prev["of"] or slot["of"]
+                    continue
             out[b][str(e["event"])] = slot  # later sheets win
     return out
 
@@ -84,7 +93,9 @@ def rebuild(meet_dir, team):
         return 0
     # Later sheets win per event. Order by the HOST'S print time, so a resent older sheet never overwrites
     # a newer one; sheets without a stamp fall back to upload time (QA M2, 2026-11-30).
-    sheets.sort(key=lambda s: (s.get("printed") or s.get("uploaded", "")[:16], s.get("uploaded", ""), s.get("file", "")))
+    # Deck PHOTOS (photo_heats.py) sort before every PDF, so a host PDF for the same event always wins.
+    sheets.sort(key=lambda s: (s.get("source") != "photo", s.get("printed") or s.get("uploaded", "")[:16],
+                               s.get("uploaded", ""), s.get("file", "")))
     merged = merge(sheets, team)
     merged["updated"] = max(s["uploaded"] for s in sheets)
     merged["sheets"] = [{"file": s["file"], "label": s["label"], "uploaded": s["uploaded"], "printed": s.get("printed")}

@@ -7,7 +7,8 @@ Live at https://riptides.pooldeck.team (GitHub Pages custom domain; riptides-on-
 
 ## Hard rules — never break
 - **NEVER guess or estimate heats or lanes.** They come only from a real heat sheet
-  (`update_heats.py` → `heats.json`). No PDF, no heat/lane on the page.
+  (`update_heats.py` → `heats.json`): a host PDF, or a deck PHOTO read and checked with
+  `photo_heats.py` and confirmed by the coach (see Heat sheet photos). Nothing else, no heat/lane on the page.
 - **Every time of day is labeled an estimate ("est.").** Event start = host timeline.
   With a heat sheet in: heat time = event start + (heat − 1) × the event's average heat length
   (event duration from the timeline ÷ number of heats). See `heatTime()` in `app.js`.
@@ -107,6 +108,22 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
   guess, and never ask about pools when there's only one match. `pool` in the entry is optional.
 - A change replaces the entry; "cancel that" deletes it (the invite time comes back). app.js re-polls
   the file every 2 minutes, so open pages update without a reload.
+
+## Heat sheet photos from the deck (`scripts/photo_heats.py`, added 2026-12-02)
+The coach sends phone photos of heat sheets in THIS chat. A photo has no text layer, so Claude reads it.
+**Host PDF first:** if the host has posted the heat sheet PDF (event page), use that instead.
+1. **Zoom before reading** (crop + enlarge with PIL); read ONLY the team's lines: event, heat (and "of N"
+   if printed), lane, swimmer or relay letter, final letter / alternate rank on finals sheets. Anything
+   not clearly legible: leave it out and say so — never fill a gap.
+2. Write a draft JSON in the scratchpad (shape in the script's docstring) and run
+   `~/.venvs/riptides/bin/python scripts/photo_heats.py check meets/<slug> <draft>`. Fix misreads; an
+   ERROR is never pushed. `"override": true` only after the coach confirms the photo really shows it.
+3. **Read back the check output to the coach and wait for "post it".**
+4. `photo_heats.py add meets/<slug> <draft> <photo files>` writes `heat-sheets/photo-<stamp>.json`;
+   commit just that file, `git pull --rebase`, push, watch the run.
+- Merge rules (`update_heats.py`): photos sort before every PDF, so a host PDF for an event always wins;
+  photos only ADD swimmers (`partial`), so someone missing from a photo stays "after heat sheet", and
+  two photos of one event combine. The photos themselves stay OFF the public repo (`~/riptides-photos/`).
 
 ## Mail watcher (`scripts/mail_watch.py`, added 2026-11-30)
 Reads the team inbox READ-ONLY on a timer and auto-publishes meet PDFs; the docstring has the full rules.
