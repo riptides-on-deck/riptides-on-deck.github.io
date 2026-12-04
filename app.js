@@ -388,9 +388,13 @@
 
   function renderStatus() {
     const sheets = H?.sheets || [];
-    $("#status").innerHTML = sheets.length
-      ? `<b>Heat sheets in:</b> ${sheets.map(s => esc(s.label)).join(" · ")} <span class="pill live">updated ${esc(new Date(H.updated).toLocaleString(undefined, { weekday: "short", hour: "numeric", minute: "2-digit" }))}</span>`
-      : `<span class="pill est">Estimated times</span> Heats and lanes appear when the host posts heat sheets.`;
+    // the tag sits in the top banner after the pool link; the list of sheets lives under Good to know (coach, 2026-12-04)
+    $("#status-tag").innerHTML = sheets.length
+      ? `· Updated ${esc(new Date(H.updated).toLocaleString(undefined, { weekday: "short", hour: "numeric", minute: "2-digit" }))}`
+      : `· Estimated times`;
+    $("#sheets-info").innerHTML = sheets.length
+      ? `<b>Heat sheets in:</b> ${sheets.map(s => esc(s.label)).join(" · ")}`
+      : `Heats and lanes appear when the host posts heat sheets.`;
   }
   function render() {
     document.querySelectorAll(".mode button").forEach(b => b.classList.toggle("on", b.dataset.mode === state.mode));
@@ -427,7 +431,7 @@
     const m = M.meet;
     document.title = `VABR Riptides · Pool Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
-    $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""}`;
+    $("#meet-sub").innerHTML = `${esc(m.dates)}${m.course ? " · " + esc(m.course) : ""}${m.venue ? ` · <a href="https://maps.google.com/?q=${encodeURIComponent(m.venue + ", " + m.address)}" target="_blank" rel="noopener">${esc(m.venue)}</a>` : ""} <span id="status-tag"></span>`;
     const stdNote = (M.standards || []).length ? [`Cut tags compare each seed time with: ${M.standards.map(x => `${x.label} = ${x.name}${x.provisional ? "*" : ""}`).join("; ")}.${M.standards.some(x => x.provisional) ? " *" + M.standards.filter(x => x.provisional).map(x => x.note).join(" ") : ""}`] : [];
     renderNotes = () => { $("#notes").innerHTML = [...(m.notes || []), ...stdNote].map(n => `<li>${esc(n)}</li>`).join("") + (m.has_invite ? "" : `<li>Waiting for the meet invite: warm-up times are approximate (1 hour before each session).</li>`); };
     renderNotes();

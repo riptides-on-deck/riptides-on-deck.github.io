@@ -15,6 +15,7 @@ body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
 @media(max-width:380px){.logo{width:52px;height:52px}.top h1{font-size:19px}}
 .sub{color:#c9d6e2;font-size:14px}
 .sub a{color:#bfe3f8}
+#status-tag{white-space:nowrap}
 
 .mode{display:flex;gap:0;margin:16px 0 12px;background:#e6ecf1;border-radius:10px;padding:3px}
 .mode button{flex:1;border:0;background:transparent;padding:9px;border-radius:8px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
