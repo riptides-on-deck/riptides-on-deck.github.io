@@ -4,9 +4,15 @@ A photo has no text layer, so a person (Claude, in the coach's chat) reads ONLY 
 it into a small draft file. This script then checks every line against what the host already
 published and prints a read-back for the coach. Nothing goes live until the coach says "post it".
 
-  check <meet_dir> <draft.json>             -- validate + print the read-back (exit 1 on any ERROR)
-  add   <meet_dir> <draft.json> [photo ...] -- check again, then write
-                                               meets/<slug>/heat-sheets/photo-<stamp>.json
+  check <meet_dir> <draft.json>                        -- validate + print the read-back and its CODE
+                                                          (exit 1 on any ERROR)
+  add   <meet_dir> <draft.json> --code XXXX [photo ...] -- check again, then write
+                                                          meets/<slug>/heat-sheets/photo-<stamp>.json
+
+READ-BACK CODE (2026-12-03): `check` prints a 4-character code computed from the read-back text.
+`add` refuses unless --code matches the CURRENT draft's read-back, so what gets published is exactly
+what the coach confirmed. Change the draft -> new read-back -> new code -> read it back again.
+(On 12-03 a stale draft went live for 5 minutes because `add` ran on the wrong file.)
 
 Draft (written by Claude from the photo; only what the photo SHOWS -- never fill a gap):
   {"round": "prelims" | "finals",            # prelims also covers timed-final events
@@ -33,12 +39,12 @@ Notes (not errors): team swimmers entered in an event the photo covers but not o
 -- often just on the next page), and events a host PDF already covers (the PDF stays in charge).
 
 How it merges (update_heats.py): photo sheets sort BEFORE every PDF, so a host PDF for the same event
-always wins. Photos only ADD swimmers: a swimmer missing from a photo stays "after heat sheet", never
+wins for every heat it prints. Photos only ADD swimmers: a swimmer missing from a photo stays "after heat sheet", never
 "not on sheet", and two photos of one event (page 1, page 2) combine.
 
 The photos themselves stay OFF the public repo: copied to ~/riptides-photos/<slug>/ for the record.
 """
-import json, re, sys, shutil, datetime
+import json, re, sys, shutil, datetime, hashlib
 from pathlib import Path
 
 PHOTO_STORE = Path.home() / "riptides-photos"
@@ -195,21 +201,35 @@ def to_sheet(draft, good, team, stamp):
             "uploaded": now, "file": f"photo-{stamp}.json", "events": list(events.values()), "_unparsed": []}
 
 
+def code_of(text):
+    return hashlib.sha256(text.encode()).hexdigest()[:4].upper()
+
+
 def main():
-    if len(sys.argv) < 4 or sys.argv[1] not in ("check", "add"):
+    args = sys.argv[1:]
+    code = None
+    if "--code" in args:
+        i = args.index("--code"); code = args[i + 1].upper() if i + 1 < len(args) else ""; del args[i:i + 2]
+    if len(args) < 3 or args[0] not in ("check", "add"):
         print(__doc__); sys.exit(2)
-    cmd, meet_dir, draft_path, photos = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]), sys.argv[4:]
+    cmd, meet_dir, draft_path, photos = args[0], Path(args[1]), Path(args[2]), args[3:]
     draft = json.loads(draft_path.read_text())
     errors, notes, good, meet = check(meet_dir, draft)
-    print(readback(draft, good) if good else "(nothing usable)")
+    rb = readback(draft, good) if good else "(nothing usable)"
+    print(rb)
     for n in notes:
         print("NOTE  " + n)
     for e in errors:
         print("ERROR " + e)
     if errors:
         sys.exit(1)
+    print(f"READ-BACK CODE {code_of(rb)}")
     if cmd == "check":
         return
+    if code != code_of(rb):
+        print(f"REFUSED: --code {code or '(none)'} doesn't match this draft's read-back ({code_of(rb)}). "
+              "Read THIS read-back to the coach and get \"post it\" for it first.")
+        sys.exit(1)
     team = json.loads((meet_dir.parent.parent / "team.json").read_text())["team"]
     stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
     for g in good:

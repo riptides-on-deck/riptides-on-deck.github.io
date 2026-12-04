@@ -63,6 +63,19 @@ On every push to main (and manual dispatch): Python 3.12, `pip install pdfplumbe
 `python scripts/process.py`, commit `meets` + `incoming` as **on-deck-bot**, push, deploy Pages.
 **The remote moves after every upload — always `git pull --rebase` before pushing.**
 Unrecognized PDFs → `incoming/unrecognized/` with a `WARNING` line in the Actions log.
+Runs queue one at a time and build the NEWEST main (`ref: main`); if a push lands mid-build, the commit
+step resets to origin/main and rebuilds instead of hand-merging generated files (2026-12-03). GitHub
+cancels a queued run that a newer one supersedes — that's normal; the watcher ignores `cancelled`.
+**Still: one push at a time — wait for each run to finish before the next push.**
+
+**Heat sheet PDFs (reader hardened 2026-12-03):** `parse_heatsheet.py` handles "Event N"/"#N" headings,
+2–3 columns (from HY-TEK's column rules, else where "Lane"/"Heat" lines start), combined
+"Event 1 / 2 Girls / Boys" heats (swimmer gets the COMBINED heat number, "of" = all combined heats —
+coach's call), continued events, and the host's "Starts at". A later sheet replaces only the heats it
+PRINTS (one heat can be on two session sheets). **Safety net:** a team line whose swimmer/relay isn't
+entered in that event on the psych sheet is dropped and logged `ERROR` (→ watcher push).
+**After ANY reader change run `~/.venvs/riptides/bin/python scripts/test_heatsheets.py` — must print OK.**
+A new host layout that fails it: add a test sheet to `scripts/tests/` from the real page, then fix.
 
 ## Maintainer machine notes
 Machine-specific notes (the host it runs on, push auth, local preview, the phone Remote Control
@@ -118,10 +131,12 @@ The coach sends phone photos of heat sheets in THIS chat. A photo has no text la
 2. Write a draft JSON in the scratchpad (shape in the script's docstring) and run
    `~/.venvs/riptides/bin/python scripts/photo_heats.py check meets/<slug> <draft>`. Fix misreads; an
    ERROR is never pushed. `"override": true` only after the coach confirms the photo really shows it.
-3. **Read back the check output to the coach and wait for "post it".**
-4. `photo_heats.py add meets/<slug> <draft> <photo files>` writes `heat-sheets/photo-<stamp>.json`;
+3. **Read back the check output to the coach and wait for "post it".** `check` prints a READ-BACK CODE;
+   `add` needs `--code <it>` and refuses if the draft changed since that read-back (12-03: a stale draft
+   went live). After `add`, compare the written file with the confirmed read-back before committing.
+4. `photo_heats.py add meets/<slug> <draft> --code XXXX <photo files>` writes `heat-sheets/photo-<stamp>.json`;
    commit just that file, `git pull --rebase`, push, watch the run.
-- Merge rules (`update_heats.py`): photos sort before every PDF, so a host PDF for an event always wins;
+- Merge rules (`update_heats.py`): photos sort before every PDF, so a host PDF wins for every heat it prints;
   photos only ADD swimmers (`partial`), so someone missing from a photo stays "after heat sheet", and
   two photos of one event combine. The photos themselves stay OFF the public repo (`~/riptides-photos/`).
 

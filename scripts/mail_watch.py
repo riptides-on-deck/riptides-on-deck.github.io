@@ -200,13 +200,20 @@ def meet_window(repo):
 
 
 def wait_for_run(cfg, sha, minutes=10):
+    """The site run that published `sha`. A queued run that GitHub cancels because a newer push queued
+    behind it is NOT a failure: every run builds the newest main, so follow the newest run instead."""
     deadline = time.time() + minutes * 60
+    follow = False
     while time.time() < deadline:
-        out = run(["gh", "run", "list", "-R", cfg["gh_repo"], "--commit", sha, "--json",
+        args = ["-b", "main", "-L", "1"] if follow else ["--commit", sha]
+        out = run(["gh", "run", "list", "-R", cfg["gh_repo"], *args, "--json",
                    "databaseId,status,conclusion"], check=False)
         runs = json.loads(out or "[]")
         if runs and runs[0]["status"] == "completed":
-            return runs[0]
+            if runs[0]["conclusion"] != "cancelled":
+                return runs[0]
+            follow = True
+            continue
         time.sleep(20)
     return None
 
@@ -342,6 +349,8 @@ def check_site_runs(cfg, st, notify, dry):
         seen.add(r["databaseId"])
         if first:
             continue  # first run: just remember what's there
+        if r["conclusion"] == "cancelled":
+            continue  # superseded by a newer queued run, which builds the newest main and is checked itself
         if r["conclusion"] != "success":
             notify("Pool Deck: site update FAILED", f"'{r['displayTitle'][:80]}' — the site did not update. "
                    "Open Riptides Pool Deck: 'why did the last run fail?'", cfg["claude_url"])

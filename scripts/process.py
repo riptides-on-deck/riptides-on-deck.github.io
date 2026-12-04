@@ -93,7 +93,7 @@ def main():
             if not out["meet"]["course"]:
                 log.append(f"WARNING meet {meet_dir.name}: couldn't tell yards from meters on the psych sheet; "
                            "course left blank and no cut tags shown")
-            n_sheets = update_heats.rebuild(meet_dir, team["team"])
+            n_sheets = update_heats.rebuild(meet_dir, team["team"], log)
         except Exception as e:
             # keep serving this meet's last good files; other meets still rebuild (C2)
             log.append(f"ERROR meet {meet_dir.name}: rebuild failed ({type(e).__name__}: {e}); "

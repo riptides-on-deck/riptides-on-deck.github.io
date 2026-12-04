@@ -5,6 +5,15 @@ Handles prelims / timed-finals sheets ("Heat 3 of 7 Finals"), finals sheets
 ("Heat 2 13-14 A - Final", plus Alternates), individual and relay events,
 and events that continue across columns/pages.
 
+Host variations (Christiansburg, 2026-12-03 — test PDFs of those pages: scripts/tests/):
+- event headings "Event 3 ..." OR "#3 ...";
+- 2 or 3 columns a page: columns come from the vertical rules HY-TEK draws between them,
+  else from where the "Lane"/"Heat" lines start, else page halves;
+- combined pairs "Event 1 / 2 Girls / Boys 13&O 1650 Free" with heats
+  "Heat 4 (Heat 2 Boys 1650 Free) Starts at 06:35 PM": the swimmer goes to the event of that
+  sex, in the COMBINED heat number (4) — what the deck announces — "of" = all combined heats;
+- continued events with or without the round word: "Heat 2 (#8 Boys 11-12 500 Yard Freestyle)".
+
 Usage: parse_heatsheet.py SHEET.pdf [--team VABR] [-o out.json]
 """
 import argparse, json, re, sys
@@ -13,23 +22,47 @@ import pdfplumber
 TEAM = r"[A-Za-z0-9$&'. ]{1,30}?-[A-Z]{2}"
 TIME = r"(?:NT|NS|DQ|SCR|\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2})[A-Z]?"
 
-RE_EVENT = re.compile(r"^Event\s+(\d+)\s+(.+)$")
+RE_EVENT = re.compile(r"^(?:Event\s+|#)(\d+)(?:\s*/\s*(\d+))?\s+(.+)$")
+RE_PAIR_HEAT = re.compile(r"^Heat\s+(\d+)\s+\(Heat\s+(\d+)\s+(Girls|Boys|Women|Men)\b[^)]*\)", re.I)
 RE_HEAT_OF = re.compile(r"^Heat\s+(\d+)\s+of\s+(\d+)\s+(Prelims|Finals|Timed Finals|Swim-off)\b", re.I)
-RE_HEAT_CONT = re.compile(r"^Heat\s+(\d+)\s+(Prelims|Finals|Timed Finals)\s+\(#(\d+)\s+(.+)\)$", re.I)
-RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(.+?)\s+([A-C])\s*-\s*Final$", re.I)
+RE_HEAT_CONT = re.compile(r"^Heat\s+(\d+)\s+(?:(Prelims|Finals|Timed Finals)\s+)?\(#(\d+)\s+([^)]+)\)", re.I)
+RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(.+?)\s+([A-C])\s*-\s*Final\b(?!s)", re.I)
 RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
 RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s+({TEAM})\s+({TIME})(?:\s+_+)?$")
 RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?$")
-RE_EMPTY = re.compile(r"^(\d{1,2})\s+_+$")
+RE_EMPTY = re.compile(r"^(\d{1,2})(?:\s+_+)?$")
 SKIP = re.compile(r"^(Lane\s|Name\s+Age\s+Team|.*\s-\s\d+/\d+/\d{4}( to \d+/\d+/\d{4})?$|HY-TEK|Meet Program|\d{1,2}:\d{2}\.\d{2}\s+\S+.*Standards$|[\d.:]+\s+.*Time Standards$)")
 
 
+def body_top(page):
+    """y just below the page header (the "Meet Program - ..." line), so header pieces never land in a column."""
+    for w in page.extract_words():
+        if w["text"] == "Program" and w["top"] < page.height / 4:
+            return w["bottom"] + 1
+    return 0
+
+
+def column_edges(page, top):
+    """x positions splitting the page into columns: vertical rules first, else empty gutters, else halves."""
+    w, tall = page.width, (page.height - top) * 0.3
+    xs = sorted({round((r["x0"] + r["x1"]) / 2) for r in page.rects + page.lines
+                 if abs(r["x1"] - r["x0"]) < 3 and r["bottom"] - r["top"] > tall and 0.1 * w < r["x0"] < 0.9 * w})
+    rules = [x for i, x in enumerate(xs) if i == 0 or x - xs[i - 1] > 10]
+    if rules:
+        return rules
+    # no rules: every column starts with "Lane Name ..." / "Heat ..." lines, so their left edges mark the columns
+    starts = sorted(w["x0"] for w in page.extract_words() if w["top"] >= top and w["text"] in ("Heat", "Lane"))
+    lefts = [x for i, x in enumerate(starts) if i == 0 or x - starts[i - 1] > 40]
+    return [x - 4 for x in lefts[1:]] or [w / 2]
+
+
 def column_lines(pdf):
-    """Yield text lines in reading order: page by page, left column then right."""
+    """Yield text lines in reading order: page by page, columns left to right."""
     for page in pdf.pages:
-        w = page.width
-        for i in range(2):
-            text = page.crop((i * w / 2, 0, (i + 1) * w / 2, page.height)).extract_text() or ""
+        top = body_top(page)
+        edges = [0] + column_edges(page, top) + [page.width]
+        for x0, x1 in zip(edges, edges[1:]):
+            text = page.crop((x0, top, x1, page.height)).extract_text() or ""
             for line in text.splitlines():
                 yield line.strip()
 
@@ -50,6 +83,7 @@ def parse(path):
     pdf = pdfplumber.open(path)
     out = header(pdf)
     events, ev, heat = {}, None, None
+    pair = None  # {"girls": event, "boys": event} under a combined "Event 1 / 2 Girls / Boys" heading
     unparsed = []
     header_lines = 3  # skip page-header fragments at the top of each column
 
@@ -66,24 +100,55 @@ def parse(path):
         if not line:
             continue
         if m := RE_EVENT.match(line):
-            ev, heat = get_event(int(m.group(1)), m.group(2).strip()), None
+            heat, pair = None, None
+            name = m.group(3).strip()
+            if m.group(2):  # combined pair: "Girls / Boys 13&O 1650 Free" -> two events
+                pm = re.match(r"^(\w+)\s*/\s*(\w+)\s+(.+)$", name)
+                if not pm:
+                    unparsed.append(line); ev = None; continue
+                a = get_event(int(m.group(1)), f"{pm.group(1)} {pm.group(3)}")
+                b = get_event(int(m.group(2)), f"{pm.group(2)} {pm.group(3)}")
+                pair, ev = {pm.group(1).lower(): a, pm.group(2).lower(): b}, None
+                a["paired"] = b["paired"] = [a["event"], b["event"]]
+            else:
+                ev = get_event(int(m.group(1)), name)
+        elif pair and (m := RE_PAIR_HEAT.match(line)):
+            ev = pair.get(m.group(3).lower())
+            if ev is None:
+                unparsed.append(line); heat = None; continue
+            n = int(m.group(1))
+            heat = next((h for h in ev["heats"] if h["heat"] == n), None)
+            if heat is None:
+                heat = {"heat": n, "of": None, "round": "Finals", "sex_heat": int(m.group(2)), "entries": [], **starts(line)}
+                ev["heats"].append(heat)
         elif m := RE_HEAT_CONT.match(line):
             ev = get_event(int(m.group(3)), m.group(4).strip())
             heat = next((h for h in ev["heats"] if h["heat"] == int(m.group(1))), None)
             if heat is None:
-                heat = {"heat": int(m.group(1)), "of": None, "round": m.group(2).title(), "entries": [], **starts(line)}
+                heat = {"heat": int(m.group(1)), "of": None, "round": (m.group(2) or "Finals").title(), "entries": [],
+                        **starts(line)}
                 ev["heats"].append(heat)
+            elif starts(line) and not heat.get("start"):
+                heat.update(starts(line))
+        elif (m := RE_HEAT_OF.match(line)) and ev is None:
+            unparsed.append(line); heat = None
         elif m := RE_HEAT_OF.match(line):
             heat = {"heat": int(m.group(1)), "of": int(m.group(2)), "round": m.group(3).title(), "entries": [], **starts(line)}
             ev["heats"].append(heat)
+        elif (m := RE_HEAT_FINAL.match(line)) and ev is None:
+            unparsed.append(line); heat = None
         elif m := RE_HEAT_FINAL.match(line):
             heat = {"heat": int(m.group(1)), "of": None, "round": "Finals",
                     "group": m.group(2).strip(), "final": m.group(3).upper(), "entries": [], **starts(line)}
             ev["heats"].append(heat)
+        elif RE_ALT.match(line) and ev is None:
+            unparsed.append(line); heat = None
         elif m := RE_ALT.match(line):
             heat = {"alternates": True, "group": m.group(1).strip(), "entries": []}
             ev["alternates"].append(heat)
         elif (m := RE_SWIMMER.match(line)) or (m2 := RE_RELAY.match(line)):
+            if ev is None:  # swimmer line with no event heading above it: report, never guess
+                unparsed.append(line); continue
             if heat is None:  # ranked list, not yet seeded into heats (deck-seeded event)
                 heat = {"heat": None, "of": None, "round": "Unseeded", "unseeded": True, "entries": []}
                 ev["heats"].append(heat)
@@ -101,6 +166,8 @@ def parse(path):
     # fill in "of" for continuation heats and rename alternates' lane -> rank
     for e in events.values():
         n = max((h["of"] or 0 for h in e["heats"]), default=0) or len(e["heats"])
+        if e.get("paired"):  # combined heats are numbered across both events
+            n = max((h["heat"] for p in e["paired"] for h in events[p]["heats"]), default=0)
         for h in e["heats"]:
             h["of"] = h["of"] or (n if "final" not in h and not h.get("unseeded") else None)
         for a in e["alternates"] + [h for h in e["heats"] if h.get("unseeded")]:

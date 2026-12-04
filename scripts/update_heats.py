@@ -55,6 +55,18 @@ def merge(sheets, team):
                     prev["entries"].update(slot["entries"]); prev["alternates"].update(slot["alternates"])
                     prev["of"] = prev["of"] or slot["of"]
                     continue
+            else:
+                # A later PDF wins only for the heats it PRINTS: one heat can appear on two session sheets
+                # ("Heat 2 of 2 Finals - Swimming with Finals" on the 12&U sheet AND on the 1650 sheet,
+                # 2026-12-03), and the sheet showing just that heat must not erase the event's other heats.
+                prev = out[b].get(str(e["event"]))
+                covers = {h["heat"] for h in seeded}
+                if prev:
+                    kept = {k: v for k, v in prev["entries"].items()
+                            if v.get("heat") not in covers and k not in slot["entries"]}
+                    slot["entries"] = {**kept, **slot["entries"]}
+                    if kept and prev.get("partial"):
+                        slot["partial"] = True
             out[b][str(e["event"])] = slot  # later sheets win
     return out
 
@@ -85,7 +97,36 @@ def file_sheet(pdf, meet_dir):
     return msg
 
 
-def rebuild(meet_dir, team):
+def check_entries(merged, meet_dir):
+    """Safety net (2026-12-03): every team swimmer/relay on a heat sheet must be ENTERED in that event on the
+    psych sheet (meet.json). Anything else means the sheet was misread — dropped, never shown, and reported
+    as ERROR (which pushes an alert to the maintainer). Returns the ERROR lines."""
+    mj = Path(meet_dir) / "meet.json"
+    if not mj.exists():
+        return []
+    meet = json.loads(mj.read_text())
+    entered = {(s["id"], x["event"]) for s in meet["swimmers"] for x in s["entries"]}
+    relays = {(r["event"], r["relay"]) for r in meet["relays"]}
+    errors = []
+    for b in ("heats", "finals"):
+        for ev, slot in merged[b].items():
+            for key in list(slot["entries"]):
+                letter = key.split("|")[1] if key.count("|") == 1 else None
+                ok = (int(ev), letter) in relays if letter else (key, int(ev)) in entered
+                if not ok:
+                    errors.append(f"ERROR heat sheet {slot['sheet']}: event {ev} lists {key} "
+                                  f"(heat {slot['entries'][key].get('heat')}, lane {slot['entries'][key].get('lane')}), "
+                                  "who isn't entered in that event on the psych sheet — left OFF the site; check the sheet")
+                    del slot["entries"][key]
+            for key in list(slot["alternates"]):
+                if (key, int(ev)) not in entered:
+                    errors.append(f"ERROR heat sheet {slot['sheet']}: event {ev} lists alternate {key}, "
+                                  "who isn't entered in that event on the psych sheet — left OFF the site")
+                    del slot["alternates"][key]
+    return errors
+
+
+def rebuild(meet_dir, team, log=None):
     store = Path(meet_dir) / "heat-sheets"
     sheets = [json.loads(p.read_text()) for p in store.glob("*.json")] if store.exists() else []
     out = Path(meet_dir) / "heats.json"
@@ -99,6 +140,11 @@ def rebuild(meet_dir, team):
     sheets.sort(key=lambda s: (s.get("source") != "photo", s.get("printed") or s.get("uploaded", "")[:16],
                                s.get("uploaded", ""), s.get("file", "")))
     merged = merge(sheets, team)
+    errors = check_entries(merged, meet_dir)
+    if log is not None:
+        log += errors
+    else:
+        print("\n".join(errors), file=sys.stderr) if errors else None
     merged["updated"] = max(s["uploaded"] for s in sheets)
     merged["sheets"] = [{"file": s["file"], "label": s["label"], "uploaded": s["uploaded"], "printed": s.get("printed")}
                         for s in sheets]

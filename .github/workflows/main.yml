@@ -20,7 +20,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Build the NEWEST main, not the commit that queued this run: runs wait their turn (concurrency
+      # above), and a queued run working on an old commit is what collided on 2026-12-03.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -37,10 +41,21 @@ jobs:
         run: |
           git config user.name "on-deck-bot"
           git config user.email "on-deck-bot@users.noreply.github.com"
-          git add -A meets incoming
-          git diff --cached --quiet || git commit -m "Update meet data and heat sheets"
-          git pull --rebase
-          git push
+          # If someone pushed while this run was building, the two generated heats.json files collide.
+          # Never hand-merge generated files: start over from the newest main and rebuild (2026-12-03).
+          for try in 1 2 3 4 5; do
+            git add -A meets incoming
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Update meet data and heat sheets"
+            if git pull --rebase && git push; then exit 0; fi
+            echo "collision with a newer push (try $try) - rebuilding from the newest main"
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            git clean -fdq meets incoming
+            python scripts/process.py
+          done
+          echo "ERROR: could not publish after 5 tries"; exit 1
 
       # Publish ONLY what the page needs: no scripts, notes, source PDFs or uploads (QA M7, 2026-11-30)
       - name: Stage the site
