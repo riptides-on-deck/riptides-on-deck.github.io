@@ -31,7 +31,7 @@ RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
 RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s+({TEAM})\s+({TIME})(?:\s+_+)?$")
 RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?$")
 RE_EMPTY = re.compile(r"^(\d{1,2})(?:\s+_+)?$")
-SKIP = re.compile(r"^(Lane\s|Name\s+Age\s+Team|.*\s-\s\d+/\d+/\d{4}( to \d+/\d+/\d{4})?$|HY-TEK|Meet Program|\d{1,2}:\d{2}\.\d{2}\s+\S+.*Standards$|[\d.:]+\s+.*Time Standards$)")
+SKIP = re.compile(r"^(\d\)\s.+\d$|Lane\s|Name\s+Age\s+Team|.*\s-\s\d+/\d+/\d{4}( to \d+/\d+/\d{4})?$|HY-TEK|Meet Program|\d{1,2}:\d{2}\.\d{2}\s+\S+.*Standards$|[\d.:]+\s+.*Time Standards$)")
 
 
 def body_top(page):
