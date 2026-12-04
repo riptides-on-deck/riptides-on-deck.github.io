@@ -1,0 +1,860 @@
+{
+ "host": "Christiansburg Aquatic Center - Site License",
+ "meet": "15th Annual Swim & Tri Speedo Winter Champs -",
+ "start": "12/3/2026",
+ "end": "12/6/2026",
+ "session": "Friday Finals: Girls Pool Shallow End",
+ "events": [
+  {
+   "event": 11,
+   "name": "Girls 13-14 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 13,
+   "name": "Girls 15 & Over 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": []
+  },
+  {
+   "event": 15,
+   "name": "Girls 13-14 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 17,
+   "name": "Girls 15 & Over 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "...(#17 Girls 15 & Over 100 Yard Breaststroke)",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 19,
+   "name": "Girls 13-14 200 Yard Freestyle",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 21,
+   "name": "Girls 15 & Over 200 Yard Freestyle",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 23,
+   "name": "Girls 13-14 50 Yard Backstroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 25,
+   "name": "Girls 15 & Over 50 Yard Backstroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 27,
+   "name": "Girls 13-14 400 Yard IM 5 SMAC-VA B 4:51.94",
+   "relay": false,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "team": "6 FSC-MD",
+       "relay": "G",
+       "seed": "4:53.82",
+       "rank": 1
+      },
+      {
+       "team": "CCA-VA",
+       "relay": "C",
+       "seed": "5:11.46",
+       "rank": 7
+      },
+      {
+       "team": "FIRE-VA",
+       "relay": "A",
+       "seed": "4:40.80",
+       "rank": 2
+      },
+      {
+       "team": "FSC-MD",
+       "relay": "E",
+       "seed": "4:33.11",
+       "rank": 3
+      },
+      {
+       "team": "BSC-SE",
+       "relay": "B",
+       "seed": "4:32.00",
+       "rank": 4
+      },
+      {
+       "team": "CCA-VA",
+       "relay": "B",
+       "seed": "4:27.23",
+       "rank": 5
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 29,
+   "name": "Girls 15 & Over 400 Yard IM Lombardo, Michaele D 17 Carver, Lily K 14",
+   "relay": false,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "team": "HOKI-VA",
+       "relay": "E",
+       "seed": "4:41.78",
+       "rank": 9
+      }
+     ]
+    },
+    {
+     "heat": 3,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "PWSC-VA",
+       "relay": "B",
+       "seed": "4:23.37"
+      },
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "D",
+       "seed": "4:21.02"
+      },
+      {
+       "lane": 3,
+       "team": "SMAC-VA",
+       "relay": "A",
+       "seed": "4:19.08"
+      },
+      {
+       "lane": 4,
+       "team": "HOKI-VA",
+       "relay": "C",
+       "seed": "4:16.28"
+      },
+      {
+       "lane": 5,
+       "team": "FSC-MD",
+       "relay": "C",
+       "seed": "4:14.91"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "4:16.10"
+      },
+      {
+       "lane": 7,
+       "team": "757-VA",
+       "relay": "D",
+       "seed": "4:17.07"
+      },
+      {
+       "lane": 8,
+       "team": "HOKI-VA",
+       "relay": "D",
+       "seed": "4:20.03"
+      },
+      {
+       "lane": 9,
+       "team": "757-VA",
+       "relay": "F",
+       "seed": "4:22.38"
+      }
+     ],
+     "start": "07:57 PM"
+    },
+    {
+     "heat": 4,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "MAC-NC",
+       "relay": "D",
+       "seed": "4:14.90"
+      },
+      {
+       "lane": 2,
+       "team": "CCA-VA",
+       "relay": "A",
+       "seed": "4:13.33"
+      },
+      {
+       "lane": 3,
+       "team": "PWSC-VA",
+       "relay": "A",
+       "seed": "4:12.34"
+      },
+      {
+       "lane": 4,
+       "team": "757-VA",
+       "relay": "E",
+       "seed": "4:10.15"
+      },
+      {
+       "lane": 5,
+       "team": "757-VA",
+       "relay": "C",
+       "seed": "4:08.17"
+      },
+      {
+       "lane": 6,
+       "team": "MAC-NC",
+       "relay": "B",
+       "seed": "4:09.25"
+      },
+      {
+       "lane": 7,
+       "team": "MAC-NC",
+       "relay": "C",
+       "seed": "4:11.78"
+      },
+      {
+       "lane": 8,
+       "team": "GNBC-MA",
+       "relay": "A",
+       "seed": "4:12.51"
+      },
+      {
+       "lane": 9,
+       "team": "LAC-VA",
+       "relay": "A",
+       "seed": "4:14.75"
+      }
+     ],
+     "start": "08:03 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 31,
+   "name": "Girls 11-12 200 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 5,
+     "of": 5,
+     "round": "Finals",
+     "entries": [],
+     "start": "05:55 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 35,
+   "name": "Girls 11-12 200 Yard Freestyle 1 Carpenter, Lainee S 13CCA-VA 1:18.30",
+   "relay": false,
+   "heats": [],
+   "alternates": []
+  },
+  {
+   "event": 39,
+   "name": "Girls 11-12 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 43,
+   "name": "Girls 11-12 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 1,
+     "round": "Finals",
+     "entries": []
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 53,
+   "name": "Girls 13 & Over 400 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 3,
+       "team": "FSC-MD",
+       "relay": "H",
+       "seed": "5:18.26"
+      }
+     ],
+     "start": "07:44 PM"
+    },
+    {
+     "heat": 5,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "BSC-SE",
+       "relay": "A",
+       "seed": "4:08.00"
+      },
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "A",
+       "seed": "4:06.27"
+      },
+      {
+       "lane": 3,
+       "team": "757-VA",
+       "relay": "B",
+       "seed": "4:00.70"
+      },
+      {
+       "lane": 4,
+       "team": "FSC-MD",
+       "relay": "B",
+       "seed": "3:57.77"
+      },
+      {
+       "lane": 5,
+       "team": "HOKI-VA",
+       "relay": "A",
+       "seed": "3:46.19"
+      },
+      {
+       "lane": 6,
+       "team": "757-VA",
+       "relay": "A",
+       "seed": "3:51.05"
+      },
+      {
+       "lane": 7,
+       "team": "MAC-NC",
+       "relay": "A",
+       "seed": "3:59.75"
+      },
+      {
+       "lane": 8,
+       "team": "HOKI-VA",
+       "relay": "B",
+       "seed": "4:04.00"
+      },
+      {
+       "lane": 9,
+       "team": "ACAC-VA",
+       "relay": "A",
+       "seed": "4:07.42"
+      }
+     ]
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "12 Year Olds Najafi, Kimiya 15 Melson, Amber E 16",
+     "entries": []
+    }
+   ]
+  }
+ ],
+ "_unparsed": [
+  "1 Shelhorse Gogonea, Nadia L 11FSC-MD 2:38.78",
+  "2 Morrison, Dabney 12FIRE-VA 2:35.40",
+  "3 Smith, Lily Kate 12LASO-VA 2:33.67",
+  "4 Long, Kate 12BSC-SE 2:26.29",
+  "5 Jones, Kathryn M 12CCA-VA 2:18.88",
+  "6 Johnson, Alexis G 12FSC-MD 2:25.34",
+  "7 Scott, Parker H 12FSC-MD 2:31.73",
+  "8 Kessel, Evie E 12757-VA 2:34.99",
+  "9 Courtois, Chloe C 12FSC-MD 2:36.91",
+  "Heat 1 B - Final Starts at 06:00 PM",
+  "1 Kitta, Julia M 14PWSC-VA 1:07.42",
+  "2 Feser, Amelia M 13PWSC-VA 1:07.10",
+  "3 Fee, Leah R 13PWSC-VA 1:06.40",
+  "4 Dolan, Karleigh A 13LAC-VA 1:05.32",
+  "5 Huneycutt, Alaina E 14MAC-NC 1:04.34",
+  "6 Diggans, June E 13ACAC-VA 1:05.24",
+  "7 Burcham, Maddie G 13CCA-VA 1:05.89",
+  "8 Jamme, M-L P 13ACAC-VA 1:06.97",
+  "9 Milam, Josie G 13LAC-VA 1:07.12",
+  "Heat 2 A - Final Starts at 06:02 PM",
+  "1 Fountain, Nora 13757-VA 1:03.21",
+  "2 Ballin, Alivia D 14757-VA 1:02.66",
+  "3 Hamilton, Keller R 14757-VA 1:01.62",
+  "4 Austin, Skyler L 14757-VA 59.81",
+  "5 Devine, Maddie G 14FSC-MD 57.26",
+  "6 Gundrum, Hazel M 13FSC-MD 58.60",
+  "7 Queen, Mallory A 13VABR-VA 1:00.01",
+  "8 Vanyo, Vivian 13ACAC-VA 1:02.60",
+  "9 Simons, Harper E 14FSC-MD 1:03.06",
+  "1 Ishihara, Rina 13HOKI-VA 1:07.86",
+  "2 Louden, Lyla H 13BSC-SE 1:08.35",
+  "Heat 1 C - Final Starts at 06:04 PM",
+  "1 Mahland, Kaelyn M 17LAC-VA 1:03.71",
+  "2 O'Dell, Sarah G 17MAC-NC 1:02.91",
+  "3 Haas, Natalie R 18757-VA 1:02.64",
+  "4 Long, Kate E 16757-VA 1:02.14",
+  "5 Carmody, Ellie M 15FSC-MD 1:01.69",
+  "6 Heale, Annie Chase C 18SMAC-VA 1:01.86",
+  "7 Combs, Lylah L 18BSC-SE 1:02.41",
+  "8 Thomasson, Addison K 16MAC-NC 1:02.73",
+  "9 Stisser, Evie D 15SMAC-VA 1:03.48",
+  "Heat 2 B - Final Starts at 06:07 PM",
+  "1 Angelopoulou, Sophia M 15BSC-SE 1:01.59",
+  "2 Carter, Cachel L 17MAC-NC 1:01.26",
+  "Heat 1 B - Final Starts at 06:19 PM",
+  "3 Banks, Chloe M 16757-VA 1:00.45",
+  "1 Burcham, Maddie G 13CCA-VA 1:17.24",
+  "4 Bonner, Maria E 15FSC-MD 1:00.41",
+  "2 Mara, Madeline A 13FSC-MD 1:16.37",
+  "5 Murphy, Vivie E 15BSC-SE 1:00.26",
+  "3 Loper, Lucy L 14LAC-VA 1:15.37",
+  "6 Hinman, Jules 17MAC-NC 1:00.37",
+  "4 Scianandre, Gina G 13757-VA 1:14.99",
+  "7 Bica, Lily V 16MAC-NC 1:00.41",
+  "5 Fee, Leah R 13PWSC-VA 1:12.89",
+  "8 Camp, Sophia E 17CCA-VA 1:00.54",
+  "6 Bailey, Mackenzie S 14LGSC-VA 1:13.76",
+  "9 Smithey, Mallory E 15MAC-NC 1:01.40",
+  "7 McHose, Eleanor 13757-VA 1:15.12",
+  "Heat 3 A - Final Starts at 06:09 PM",
+  "8 Toliver, Evelyn E 14PWSC-VA 1:15.70",
+  "1 Schleicher, Kaylynn M 15757-VA 1:00.02",
+  "9 Vaughan, Leelynn M 13CCA-VA 1:17.08",
+  "2 Meyer, Amelie G 17ACAC-VA 59.37",
+  "Heat 2 A - Final Starts at 06:21 PM",
+  "3 Pence, Kora G 17HOKI-VA 59.23",
+  "1 Wright, Bella G 14LGSC-VA 1:12.87",
+  "4 Smith, Giana M 15757-VA 57.99",
+  "2 Huneycutt, Alaina E 14MAC-NC 1:11.44",
+  "5 Rhee, Emmie G 15FSC-MD 57.01",
+  "3 Rivera, Catherine E 14FSC-MD 1:11.33",
+  "6 Rash, Alayna J 16FSC-MD 57.63",
+  "4 Stocker, Cora 13FLYR-SE 1:10.09",
+  "7 Fillo, Caitlin A 17HOKI-VA 58.30",
+  "5 Long, Tessa K 14757-VA 1:07.62",
+  "8 Cyrus, Campbelle L 17MAC-NC 59.32",
+  "6 Keister, J.T. T 13HOKI-VA 1:09.90",
+  "9 Maryanski, Ally F 15MAC-NC 59.96",
+  "7 Kolar, Olivia K 14757-VA 1:10.41",
+  "8 Combs, Eleanor M 14BSC-SE 1:11.40",
+  "1 White, Mary C 15FSC-MD 1:03.91",
+  "9 Diggans, June E 13ACAC-VA 1:12.49",
+  "2 Lingafelt, Kara P 17PWSC-VA 1:04.32",
+  "Heat 1 11 Year Olds Finals Starts at 06:11 PM",
+  "1 Noakes, Violet A 11BSC-SE 2:37.12",
+  "2 Bettis, Nora J 11FSC-MD 2:32.32",
+  "Heat 1 C - Final Starts at 06:24 PM",
+  "3 Clawson, Joncie R 11SMAC-VA 2:28.33",
+  "1 Morris, Whitney S 17LGSC-VA 1:15.55",
+  "4 Nichols, Reid C 11LAC-VA 2:24.37",
+  "2 Karolyi, Katherine S 15CCA-VA 1:14.91",
+  "5 Honaker, Shae E 11VABR-VA 2:17.32",
+  "3 Bonyadlou, Taraneh B 17757-VA 1:14.42",
+  "6 Pickeral, Charlotte R 11FIRE-VA 2:19.48",
+  "4 Freer, Reese R 17HOKI-VA 1:13.87",
+  "7 Talley, Hadley E 11FSC-MD 2:25.31",
+  "5 Klockars, Payton M 16GNBC-MA 1:13.01",
+  "8 Kagarise, Audrey 11ACAC-VA 2:30.00",
+  "6 Karolyi, Amelia E 15CCA-VA 1:13.30",
+  "9 Sykes, Paige M 11CCA-VA 2:35.82",
+  "7 Voith, Amy C 18PWSC-VA 1:14.06",
+  "8 Carter, Lizzie B 15CCA-VA 1:14.70",
+  "1 Waddell, Olivia A 11HOKI-VA 2:37.77",
+  "9 Stisser, Evie D 15SMAC-VA 1:15.25",
+  "2 Herrington, Ella G 11HOKI-VA 2:38.37",
+  "Heat 2 B - Final Starts at 06:26 PM",
+  "Heat 2 12 Year Olds Finals Starts at 06:15 PM",
+  "1 Gribben, Natalie E 15SMAC-NC 1:12.59",
+  "1 Oswald, Daylie J 12SMAC-VA 2:26.19",
+  "2 Margiano, Victoria A 17757-VA 1:12.40",
+  "2 Thompson, Leah S 12FSC-MD 2:19.71",
+  "3 Robinson, Amelia E 15MAC-NC 1:11.77",
+  "3 Long, Kate 12BSC-SE 2:13.33",
+  "4 Winters, Taylor L 17FSC-MD 1:11.16",
+  "4 Johnson, Alexis G 12FSC-MD 2:12.22",
+  "5 Mills, Emily G 16PWSC-VA 1:10.45",
+  "5 Grigg, Wynslow R 12HOKI-VA 2:06.25",
+  "6 Fischer, Annabelle G 15LAC-VA 1:10.90",
+  "6 Hallmark, Kamdyn A 12BSC-SE 2:11.62",
+  "7 Hinman, Jules 17MAC-NC 1:11.19",
+  "7 Long, Gabby 12BSC-SE 2:12.42",
+  "8 Karamikian, Gigi M 15MAC-NC 1:12.22",
+  "8 Scott, Parker H 12FSC-MD 2:17.41",
+  "9 FitzGerald, Elizabeth J 15FSC-MD 1:12.48",
+  "9 Romero Morales, Sofia S 12HOKI-VA 2:24.21",
+  "Heat 3 A - Final Starts at 06:29 PM",
+  "1 Clark, Jaelyn A 17HOKI-VA 1:10.43",
+  "1 Loveday, Alex S 12FSC-MD 2:27.77",
+  "2 Knag, Kolby L 16MAC-NC 1:09.19",
+  "2 Schnetzler, Blake B 12VABR-VA 2:29.42",
+  "3 Henshaw, Emerson F 15757-VA 1:08.53",
+  "4 Fillo, Caitlin A 17HOKI-VA 1:07.34",
+  "5 Dameron, Finley K 15757-VA 1:05.00",
+  "6 Cherry, Ava E 18FSC-MD 1:05.31",
+  "7 Tomlinson, Sophia G 15FSC-MD 1:08.17",
+  "8 Carter, Cachel L 17MAC-NC 1:09.13",
+  "9 Mahland, Kaelyn M 17LAC-VA 1:10.21",
+  "1 Stone, Sarah Jane 17YMST-VA 1:15.82",
+  "2 Smithey, Mallory E 15MAC-NC 1:16.10",
+  "Heat 1 11 Year Olds Finals Starts at 06:31 PM",
+  "1 Corona, Emily A 11LASO-VA 1:25.55",
+  "2 Talley, Hadley E 11FSC-MD 1:21.87",
+  "3 Kagarise, Audrey 11ACAC-VA 1:19.58",
+  "4 Honaker, Shae E 11VABR-VA 1:15.47",
+  "5 Shelhorse Gogonea, Nadia L 11FSC-MD 1:09.16",
+  "6 Swartzel, Reagan J 11757-VA 1:12.51",
+  "7 Waddell, Olivia A 11HOKI-VA 1:17.59",
+  "8 Clawson, Joncie R 11SMAC-VA 1:21.41",
+  "9 Noakes, Violet A 11BSC-SE 1:22.68",
+  "1 Morse, Abbie V 11FSC-MD 1:27.61",
+  "2 Kennon, Kora E 11ACAC-VA 1:29.56",
+  "Heat 2 12 Year Olds Finals Starts at 06:34 PM",
+  "1 Long, Kate 12BSC-SE 1:14.44",
+  "2 Thompson, Leah S 12FSC-MD 1:12.65",
+  "3 Morrison, Dabney 12FIRE-VA 1:11.89",
+  "4 Courtois, Chloe C 12FSC-MD 1:07.84",
+  "5 Grigg, Wynslow R 12HOKI-VA 1:05.65",
+  "6 Long, Gabby 12BSC-SE 1:07.31",
+  "7 Jones, Kathryn M 12CCA-VA 1:08.33",
+  "8 Smith, Lily Kate 12LASO-VA 1:12.09",
+  "9 Saha, Ahona A 12PWSC-VA 1:13.80",
+  "1 King, Katelyn V 12PWSC-VA 1:15.79",
+  "2 Hallmark, Kamdyn A 12BSC-SE 1:17.30",
+  "Heat 1 B - Final Starts at 06:36 PM",
+  "1 Carver, Lily K 14SMAC-NC 2:14.59",
+  "2 Bashi, Fiona M 14FSC-MD 2:13.00",
+  "3 Bailey, Mackenzie S 14LGSC-VA 2:10.01",
+  "4 McKenna, Logan A 14FSC-MD 2:09.10",
+  "5 Knicely, Ellie V 13SMAC-VA 2:06.73",
+  "6 Shaffer, Zoe E 14FSC-MD 2:07.85",
+  "7 Dolan, Karleigh A 13LAC-VA 2:09.91",
+  "8 Huneycutt, Alaina E 14MAC-NC 2:10.74",
+  "9 Ishihara, Rina 13HOKI-VA 2:13.46",
+  "Heat 2 A - Final Starts at 06:40 PM",
+  "1 Keister, J.T. T 13HOKI-VA 2:05.10",
+  "2 Rivera, Catherine E 14FSC-MD 2:04.65",
+  "3 Simons, Harper E 14FSC-MD 2:01.82",
+  "4 Courtois, Summer C 13FSC-MD 1:59.44",
+  "5 Devine, Maddie G 14FSC-MD 1:57.39",
+  "6 Vanyo, Vivian 13ACAC-VA 1:57.57",
+  "7 Combs, Eleanor M 14BSC-SE 2:00.86",
+  "8 Gundrum, Hazel M 13FSC-MD 2:04.05",
+  "9 Hamilton, Keller R 14757-VA 2:04.92",
+  "1 Milam, Josie G 13LAC-VA 2:15.13",
+  "2 Wu, Kailey W 13PWSC-VA 2:15.75",
+  "Heat 1 C - Final Starts at 06:43 PM",
+  "1 Chen, Viena 18HOKI-VA 2:03.21",
+  "2 Bica, Lily V 16MAC-NC 2:02.31",
+  "3 Cyrus, Campbelle L 17MAC-NC 2:01.90",
+  "4 FitzGerald, Elizabeth J 15FSC-MD 2:01.79",
+  "5 White, Mary C 15FSC-MD 2:00.87",
+  "6 Tomlinson, Sophia G 15FSC-MD 2:01.08",
+  "7 Clark, Jaelyn A 17HOKI-VA 2:01.83",
+  "8 Carmody, Ellie M 15FSC-MD 2:02.15",
+  "9 Leng, Evelyn 15HOKI-VA 2:02.85",
+  "Heat 2 B - Final Starts at 06:47 PM",
+  "1 Combs, Lylah L 18BSC-SE 2:00.25",
+  "2 Cherry, Ava E 18FSC-MD 1:59.59",
+  "3 White, Addie L 15HOKI-VA 1:59.44",
+  "4 Pence, Kora G 17HOKI-VA 1:58.93",
+  "5 Bonner, Maria E 15FSC-MD 1:57.99",
+  "6 Eckhoff, Kayla M 15757-VA 1:58.24",
+  "7 Arms, Madelyn J 15HOKI-VA 1:59.40",
+  "8 Dolan, Claude F 16HOKI-VA 1:59.47",
+  "9 Robertson, Caroline C 15757-VA 1:59.73",
+  "Heat 3 A - Final Starts at 06:50 PM",
+  "1 Knag, Kolby L 16MAC-NC 1:57.38",
+  "2 Rash, Alayna J 16FSC-MD 1:56.19",
+  "3 Sokolowsky, Moira K 17757-VA 1:53.25",
+  "4 Murphy, Vivie E 15BSC-SE 1:53.08",
+  "5 Wiersema, Jillian A 17HOKI-VA 1:49.85",
+  "6 Fitch, Ivy E 15HOKI-VA 1:50.72",
+  "7 Ericsson, Brooke A 17757-VA 1:53.09",
+  "8 Meyer, Amelie G 17ACAC-VA 1:54.73",
+  "9 Angelopoulou, Sophia M 15BSC-SE 1:56.53",
+  "1 Reilly, Maggie C 15HOKI-VA 2:03.41",
+  "2 Harper, Grace E 17PWSC-VA 2:03.59",
+  "Heat 1 B - Final Starts at 06:53 PM",
+  "1 Dolan, Karleigh A 13LAC-VA 31.43",
+  "2 Simons, Harper E 14FSC-MD 31.11",
+  "3 Fee, Leah R 13PWSC-VA 30.54",
+  "4 McKenna, Logan A 14FSC-MD 30.32",
+  "5 Jamme, M-L P 13ACAC-VA 30.28",
+  "6 Louden, Lyla H 13BSC-SE 30.30",
+  "7 McHose, Eleanor 13757-VA 30.47",
+  "8 Kolar, Olivia K 14757-VA 30.85",
+  "9 Vaughan, Leelynn M 13CCA-VA 31.36",
+  "Heat 2 A - Final Starts at 06:55 PM",
+  "1 Rivera, Catherine E 14FSC-MD 30.23",
+  "2 Mara, Madeline A 13FSC-MD 29.86",
+  "3 Toliver, Evelyn E 14PWSC-VA 29.47",
+  "4 Queen, Mallory A 13VABR-VA 28.63",
+  "5 Devine, Maddie G 14FSC-MD 27.99",
+  "6 Vanyo, Vivian 13ACAC-VA 28.03",
+  "7 Austin, Skyler L 14757-VA 29.34",
+  "8 Ballin, Alivia D 14757-VA 29.54",
+  "9 Gundrum, Hazel M 13FSC-MD 30.05",
+  "1 Keeney, Ryleigh P 13FSC-MD 31.52",
+  "2 Shaffer, Zoe E 14FSC-MD 31.55",
+  "Heat 1 C - Final Starts at 06:57 PM",
+  "1 Freeman, Kendyl N 18GNBC-MA 30.39",
+  "2 Haas, Natalie R 18757-VA 30.32",
+  "3 Petrikonis, Rome A 15LAC-VA 30.12",
+  "4 Pirrello, Leah A 16MAC-NC 29.90",
+  "5 Vile, Nadia L 16CCA-VA 29.61",
+  "6 Thomasson, Addison K 16MAC-NC 29.62",
+  "7 Camp, Sophia E 17CCA-VA 30.04",
+  "8 Morabito, Natalie R 15MAC-NC 30.25",
+  "9 Margiano, Victoria A 17757-VA 30.34",
+  "Heat 2 B - Final Starts at 06:59 PM",
+  "1 Smith, Addy K 15LAC-VA 29.60",
+  "2 Banks, Chloe M 16757-VA 29.46",
+  "3 Dolan, Claude F 16HOKI-VA 29.31",
+  "4 Knag, Kolby L 16MAC-NC 28.83",
+  "5 Lombardo, Michaele D 17SMAC-NC 28.64",
+  "6 Robertson, Caroline C 15757-VA 28.82",
+  "7 Sharma, Ruchika 15MAC-NC 28.87",
+  "8 Long, Kate E 16757-VA 29.46",
+  "9 Holtzclaw, Lilly J 17MAC-NC 29.49",
+  "Heat 3 A - Final Starts at 07:01 PM",
+  "1 Miller, Riley M 15VABR-VA 28.60",
+  "2 Schleicher, Kaylynn M 15757-VA 28.29",
+  "3 Angelopoulou, Sophia M 15BSC-SE 27.30",
+  "4 Rhee, Emmie G 15FSC-MD 26.72",
+  "5 Younica, Lilly A 15757-VA 26.32",
+  "6 Meyer, Amelie G 17ACAC-VA 26.61",
+  "7 Smith, Giana M 15757-VA 27.27",
+  "8 Rash, Alayna J 16FSC-MD 27.97",
+  "9 Hinman, Jules 17MAC-NC 28.55",
+  "1 Cyrus, Campbelle L 17MAC-NC 30.50",
+  "2 Bica, Lily V 16MAC-NC 30.51",
+  "Heat 1 11 Year Olds Finals Starts at 07:03 PM",
+  "1 Kennon, Kora E 11ACAC-VA 42.68",
+  "2 Swartzel, Reagan J 11757-VA 41.43",
+  "3 Herrington, Ella G 11HOKI-VA 40.70",
+  "4 Honaker, Shae E 11VABR-VA 39.78",
+  "5 Pickeral, Charlotte R 11FIRE-VA 38.74",
+  "6 Shelhorse Gogonea, Nadia L 11FSC-MD 39.58",
+  "7 Talley, Hadley E 11FSC-MD 39.86",
+  "8 Karolyi, Julia M 11CCA-VA 41.19",
+  "9 Nichols, Reid C 11LAC-VA 42.17",
+  "1 Clawson, Joncie R 11SMAC-VA 43.62",
+  "2 Waddell, Olivia A 11HOKI-VA 43.84",
+  "1 King, Katelyn V 12PWSC-VA 39.17 1 Voith, Amy C 18PWSC-VA 5:22.70",
+  "2 Peters, Ariya R 12PWSC-VA 38.15 2 Vaughan, Marlee J 15CCA-VA 5:29.33",
+  "3 Courtois, Chloe C 12FSC-MD 37.57",
+  "4 Thompson, Leah S 12FSC-MD 37.46",
+  "5 Smith, Lily Kate 12LASO-VA 37.09",
+  "6 Hallmark, Kamdyn A 12BSC-SE 37.15",
+  "7 Loveday, Alex S 12FSC-MD 37.50",
+  "8 Saha, Ahona A 12PWSC-VA 38.10",
+  "9 Morrison, Dabney 12FIRE-VA 38.90",
+  "Winn, Evelyn M 13 Ingegneri, Jaidyn A 13",
+  "1 Goodwin, Monica R 12ACAC-VA 39.37 4 YMST-VA A 5:05.44",
+  "2 Romero Morales, Sofia S 12HOKI-VA 40.06 Yates, Jade 15 Stone, Nicolette 15",
+  "Stone, Sarah Jane 17 Haynes, Lynzi 14",
+  "Heat 1 B - Final Starts at 07:07 PM Oswald, Avery A 15 Heale, Jolie B 13",
+  "2 Melton, Lily A 14SMAC-VA 5:52.72 Agusto-Cox, Kat A 15 Bashi, Fiona M 14",
+  "3 Leighton, Jazzy E 14HOKI-VA 5:35.98 Lombardi, Abby E 13 Winters, Olivia G 15",
+  "4 Kitta, Julia M 14PWSC-VA 5:21.86",
+  "Carpenter, Lainee S 13 Vaughan, Marlee J 15",
+  "5 Ishihara, Rina 13HOKI-VA 5:16.02",
+  "Pears, Josie O 14 Floyd, Caroline R 18",
+  "6 Milam, Josie G 13LAC-VA 5:21.09 8",
+  "7 Wright, Bella G 14LGSC-VA 5:28.82 9",
+  "8 Heale, Jolie B 13SMAC-VA 5:40.41 Heat 2 of 5 Finals Starts at 07:51 PM",
+  "9 Frederick, Samantha V 13PWSC-VA 6:35.70 1 FSC-MD F 4:44.48",
+  "Heat 2 A - Final Starts at 07:15 PM Narges, Abby A 14 Eggert, Genevieve M 16",
+  "1 Bashi, Fiona M 14FSC-MD 5:14.23 Regan, Haley E 16 Keeney, Ryleigh P 13",
+  "2 Jamme, M-L P 13ACAC-VA 5:10.53",
+  "3 Courtois, Summer C 13FSC-MD 4:58.87",
+  "Moore, Harper C 17 Mara, Madeline A 13",
+  "4 Keister, J.T. T 13HOKI-VA 4:55.60",
+  "Brobst, Caitlyn B 16 Shaffer, Zoe E 14",
+  "5 Long, Tessa K 14757-VA 4:51.99",
+  "6 Combs, Eleanor M 14BSC-SE 4:53.83",
+  "7 Diggans, June E 13ACAC-VA 4:57.07",
+  "Vaughan, Leelynn M 13 Karolyi, Amelia E 15",
+  "8 Stocker, Cora 13FLYR-SE 5:01.56 Burcham, Maddie G 13 Howitt, Kennedy B 17",
+  "9 Goodwin, Vanessa B 14ACAC-VA 5:11.68 6 SMAC-NC A 4:28.39",
+  "Ammons, Susan P 16 Gribben, Natalie E 15",
+  "Heat 1 B - Final Starts at 07:21 PM Smith, Addy K 15 Dolan, Karleigh A 13",
+  "1 Vile, Nadia L 16CCA-VA 5:21.26 Milam, Josie G 13 Nivens, Natalie M 16",
+  "2 Stisser, Evie D 15SMAC-VA 5:18.94 8 LGSC-VA A 4:33.83",
+  "3 Stone, Sarah Jane 17YMST-VA 5:15.45 Royster, Brielle V 14 Wright, Bella G 14",
+  "Keener, Caroline M 15 Bailey, Mackenzie S 14",
+  "4 Bonyadlou, Taraneh B 17757-VA 5:06.51",
+  "5 Karamikian, Gigi M 15MAC-NC 5:00.00",
+  "Andrews, Mila N 13 Smith, Alexandra J 18",
+  "6 Harper, Grace E 17PWSC-VA 5:00.62 Ishihara, Rina 13 Morton, Bella C 13",
+  "7 Smith, Addy K 15LAC-VA 5:10.76",
+  "8 Carter, Lizzie B 15CCA-VA 5:16.41",
+  "9 Heale, Emme Kate K 16SMAC-VA 5:20.18",
+  "Heat 2 A - Final Starts at 07:28 PM",
+  "1 White, Mary C 15FSC-MD 4:57.13",
+  "2 Maryanski, Ally F 15MAC-NC 4:50.41",
+  "3 Robinson, Amelia E 15MAC-NC 4:48.51",
+  "4 Alderman, Laney B 16HOKI-VA 4:32.68",
+  "5 Linkous, Caroline H 17HOKI-VA 4:26.36",
+  "6 Rhee, Emmie G 15FSC-MD 4:30.71",
+  "7 Bonner, Maria E 15FSC-MD 4:46.46",
+  "8 Tomlinson, Sophia G 15FSC-MD 4:48.58",
+  "9 Miller, Riley M 15VABR-VA 4:54.64",
+  "Davila, Naomi J 13 Fee, Leah R 13",
+  "Kitta, Julia M 14 Toliver, Evelyn E 14",
+  "McKenna, Logan A 14 Winters, Taylor L 17",
+  "Hanlon, Kelsey R 16 Carmody, Ellie M 15",
+  "Heale, Emme Kate K 16 Stisser, Evie D 15",
+  "Heale, Annie Chase C 18 Knicely, Ellie V 13",
+  "Arms, Madelyn J 15 White, Addie L 15",
+  "Chen, Viena 18 Leng, Evelyn 15",
+  "White, Mary C 15 FitzGerald, Elizabeth J 15",
+  "Bonner, Maria E 15 Simons, Harper E 14",
+  "Queen, Mallory A 13 Howes, Maddie K 17",
+  "Miller, Riley M 15 Clarke, Peyton J 13",
+  "Walters, Bailey M 16 Bruhl, Zoe C 17",
+  "Haas, Natalie R 18 Bonyadlou, Taraneh B 17",
+  "Reilly, Maggie C 15 Freer, Reese R 17",
+  "Angulo, Luciana 15 Eatherton, Lily C 17",
+  "McHose, Eleanor 13 Kolar, Olivia K 14",
+  "Fountain, Nora 13 Scianandre, Gina G 13",
+  "Vile, Nadia L 16 Carter, Lizzie B 15",
+  "Camp, Sophia E 17 Karolyi, Katherine S 15",
+  "Willis, Isa M 17 Mills, Emily G 16",
+  "Mumley, Reese P 16 Harper, Grace E 17",
+  "Ballin, Alivia D 14 Long, Tessa K 14",
+  "Austin, Skyler L 14 Hamilton, Keller R 14",
+  "Robertson, Caroline C 15 Margiano, Victoria A 17",
+  "Schleicher, Kaylynn M 15 Eckhoff, Kayla M 15",
+  "Freeman, Kendyl N 18 Klockars, Payton M 16",
+  "Edge, Olivia Q 16 Kotowski, Kaitlyn G 17",
+  "Petrikonis, Rome A 15 Loper, Lucy L 14",
+  "Fischer, Annabelle G 15 Mahland, Kaelyn M 17",
+  "Devine, Maddie G 14 Rivera, Catherine E 14",
+  "Gundrum, Hazel M 13 Courtois, Summer C 13",
+  "Long, Kate E 16 Henshaw, Emerson F 15",
+  "Banks, Chloe M 16 Ericsson, Brooke A 17",
+  "Rash, Alayna J 16 Cherry, Ava E 18",
+  "Rhee, Emmie G 15 Tomlinson, Sophia G 15",
+  "Wiersema, Jillian A 17 Alderman, Laney B 16",
+  "Fillo, Caitlin A 17 Fitch, Ivy E 15",
+  "Younica, Lilly A 15 Dameron, Finley K 15",
+  "Sokolowsky, Moira K 17 Smith, Giana M 15",
+  "Linkous, Caroline H 17 Clark, Jaelyn A 17",
+  "Pence, Kora G 17 Dolan, Claude F 16"
+ ],
+ "printed": "2026-12-04T13:11",
+ "uploaded": "2026-12-04T18:40:26+00:00",
+ "label": "Friday Finals: Girls Pool Shallow End",
+ "file": "post_prelims_11_and_over_girls_finals_friday-74b5e412.pdf"
+}

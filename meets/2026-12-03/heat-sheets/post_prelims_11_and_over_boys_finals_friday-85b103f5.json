@@ -1,0 +1,768 @@
+{
+ "host": "Christiansburg Aquatic Center - Site License",
+ "meet": "15th Annual Swim & Tri Speedo Winter Champs -",
+ "start": "12/3/2026",
+ "end": "12/6/2026",
+ "session": "Friday Finals: Boys Pool Deep End",
+ "events": [
+  {
+   "event": 12,
+   "name": "Boys 13-14 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 14,
+   "name": "Boys 15 & Over 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": []
+  },
+  {
+   "event": 16,
+   "name": "Boys 13-14 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 18,
+   "name": "Boys 15 & Over 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "...(#18 Boys 15 & Over 100 Yard Breaststroke)",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 20,
+   "name": "Boys 13-14 200 Yard Freestyle",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 22,
+   "name": "Boys 15 & Over 200 Yard Freestyle",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 24,
+   "name": "Boys 13-14 50 Yard Backstroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 26,
+   "name": "Boys 15 & Over 50 Yard Backstroke",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 28,
+   "name": "Boys 13-14 400 Yard IM 6 FIRE-VA C 4:24.80",
+   "relay": false,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "team": "CCA-VA",
+       "relay": "A",
+       "seed": "5:04.91",
+       "rank": 8
+      },
+      {
+       "team": "FIRE-VA",
+       "relay": "B",
+       "seed": "4:16.80",
+       "rank": 2
+      },
+      {
+       "team": "HOKI-VA",
+       "relay": "D",
+       "seed": "4:13.67",
+       "rank": 3
+      },
+      {
+       "team": "757-VA",
+       "relay": "D",
+       "seed": "4:07.60",
+       "rank": 4
+      },
+      {
+       "team": "PWSC-VA",
+       "relay": "B",
+       "seed": "4:05.45",
+       "rank": 6
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 30,
+   "name": "Boys 15 & Over 400 Yard IM 7 FIRE-VA A 4:08.80",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "GNBC-MA",
+       "relay": "A",
+       "seed": "4:02.87"
+      },
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "A",
+       "seed": "4:00.46"
+      },
+      {
+       "lane": 3,
+       "team": "BSC-SE",
+       "relay": "A",
+       "seed": "3:56.00"
+      },
+      {
+       "lane": 4,
+       "team": "FSC-MD",
+       "relay": "C",
+       "seed": "3:50.33"
+      },
+      {
+       "lane": 5,
+       "team": "MAC-NC",
+       "relay": "D",
+       "seed": "3:47.06"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "3:47.31"
+      },
+      {
+       "lane": 7,
+       "team": "HOKI-VA",
+       "relay": "B",
+       "seed": "3:53.09"
+      },
+      {
+       "lane": 8,
+       "team": "757-VA",
+       "relay": "B",
+       "seed": "3:57.95"
+      },
+      {
+       "lane": 9,
+       "team": "HOKI-VA",
+       "relay": "C",
+       "seed": "4:01.74"
+      }
+     ],
+     "start": "07:53 PM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "LAC-VA",
+       "relay": "A",
+       "seed": "3:46.54"
+      },
+      {
+       "lane": 2,
+       "team": "MAC-NC",
+       "relay": "C",
+       "seed": "3:45.86"
+      },
+      {
+       "lane": 3,
+       "team": "FSC-MD",
+       "relay": "B",
+       "seed": "3:43.19"
+      },
+      {
+       "lane": 4,
+       "team": "MAC-NC",
+       "relay": "A",
+       "seed": "3:40.14"
+      },
+      {
+       "lane": 5,
+       "team": "757-VA",
+       "relay": "A",
+       "seed": "3:28.57"
+      },
+      {
+       "lane": 6,
+       "team": "HOKI-VA",
+       "relay": "A",
+       "seed": "3:36.74"
+      },
+      {
+       "lane": 7,
+       "team": "PWSC-VA",
+       "relay": "A",
+       "seed": "3:42.05"
+      },
+      {
+       "lane": 8,
+       "team": "MAC-NC",
+       "relay": "B",
+       "seed": "3:43.21"
+      },
+      {
+       "lane": 9,
+       "team": "757-VA",
+       "relay": "C",
+       "seed": "3:46.18"
+      }
+     ],
+     "start": "07:59 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 32,
+   "name": "Boys 11-12 200 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 3,
+     "round": "Finals",
+     "entries": [],
+     "start": "05:55 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 36,
+   "name": "Boys 11-12 200 Yard Freestyle 1 Taliaferro, Noah L 13757-VA 1:12.40",
+   "relay": false,
+   "heats": [],
+   "alternates": []
+  },
+  {
+   "event": 40,
+   "name": "Boys 11-12 100 Yard Butterfly",
+   "relay": false,
+   "heats": [],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 44,
+   "name": "Boys 11-12 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 1,
+     "round": "Finals",
+     "entries": []
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": []
+    }
+   ]
+  },
+  {
+   "event": 54,
+   "name": "Boys 13 & Over 400 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "G",
+       "seed": "5:07.92"
+      },
+      {
+       "lane": 4,
+       "team": "FIRE-VA",
+       "relay": "D",
+       "seed": "4:28.80"
+      }
+     ],
+     "start": "07:41 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": []
+    }
+   ]
+  }
+ ],
+ "_unparsed": [
+  "1 Armentrout, Everett R 11BSC-SE 2:44.00",
+  "2 Melson, Sebastian S 11FSC-MD 2:43.47",
+  "3 Wu, Titus S 11FIRE-VA 2:30.62",
+  "4 Kohler, Stevie G 12757-VA 2:26.88",
+  "5 Williams, Walker M 12LAC-VA 2:20.25",
+  "6 Coleman, Brandt P 11FSC-MD 2:24.48",
+  "7 Berg, CJ J 12FLYR-SE 2:30.03",
+  "8 Zhao, Marc 12FSC-MD 2:35.16",
+  "9 Deneau, Wally 12BSC-SE 2:43.47",
+  "Heat 1 B - Final Starts at 06:00 PM",
+  "1 Moore, Andrew J 14PWSC-VA 1:01.30",
+  "2 Kidd, Thatcher B 14VABR-VA 1:00.21",
+  "3 Allen, Parker G 14VABR-VA 59.50",
+  "4 Thomason, Reed L 14BSC-SE 59.05",
+  "5 Broderick, Logan T 14757-VA 56.93",
+  "6 Halici, Zeki F 14FSC-MD 58.18",
+  "7 Childrey, Jacob A 13LAC-VA 59.30",
+  "8 Wolf, Cayden K 14MAC-NC 1:00.08",
+  "9 Morrison, Mac 13FIRE-VA 1:00.44",
+  "Heat 2 A - Final Starts at 06:02 PM",
+  "1 Queen, Oliver J 13VABR-VA 56.79",
+  "2 Prince, Jonathan M 14HOKI-VA 56.57",
+  "3 Hoffmann, Luke A 14MAC-NC 55.22",
+  "4 Bennett, Torin R 13PWSC-VA 54.27",
+  "5 O'Brien, Knox K 14757-VA 50.71",
+  "6 Grigg, Crosby M 14HOKI-VA 54.25",
+  "7 Dolan, Knox W 14HOKI-VA 54.85",
+  "8 Lawrence, Landon A 14757-VA 56.39",
+  "9 Burke, Skylar R 14BSC-SE 56.74",
+  "1 Kiefer, Max T 13PWSC-VA 1:01.45",
+  "2 Pierret, Marcus E 14PWSC-VA 1:01.93",
+  "Heat 1 C - Final Starts at 06:04 PM",
+  "1 Stickle, Tyler A 17FIRE-VA 57.13",
+  "2 Butler, Andy F 17MAC-NC 56.88",
+  "3 Anderson, Matthew W 15HOKI-VA 56.39",
+  "4 Williams, Owen P 15LAC-VA 56.10",
+  "5 Pindle, Christian A 16PWSC-VA 56.05",
+  "6 Weatherall, Will 15BSC-SE 56.06",
+  "7 Diaz Espinoza, Santiago E 17HOKI-VA 56.12",
+  "8 Brinkley, Tristan S 15HOKI-VA 56.41",
+  "9 McGurk, Luka C 15GNBC-MA 56.96",
+  "Heat 2 B - Final Starts at 06:06 PM",
+  "1 Fong, Evan 17FIRE-VA 56.04",
+  "2 Clair, Cooper 18MAC-NC 55.80",
+  "Heat 1 B - Final Starts at 06:18 PM",
+  "3 Werner, Coby C 16MAC-NC 55.01",
+  "1 King, Gavin C 13MAC-NC 1:10.83",
+  "4 Cook, Isaac T 15FIRE-VA 54.58",
+  "2 Thomason, Reed L 14BSC-SE 1:09.15",
+  "5 Bandyopadhyaya, Anuran 15MAC-NC 54.21",
+  "3 Childrey, Jacob A 13LAC-VA 1:08.67",
+  "6 Hagwood, Ethan K 15MAC-NC 54.51",
+  "4 DiBrango, Mason M 13LAC-VA 1:08.29",
+  "7 Woodruff, Graham R 17FIRE-VA 54.95",
+  "5 Ballentine, Troy A 14FSC-MD 1:07.26",
+  "8 Maheshwari, Shlok 15MAC-NC 55.27",
+  "6 Chilcote, Eli G 14HOKI-VA 1:07.43",
+  "9 Bouch, Thomas J 16ACAC-VA 55.93",
+  "7 Hoffmann, Luke A 14MAC-NC 1:08.33",
+  "Heat 3 A - Final Starts at 06:09 PM",
+  "8 Allen, Parker G 14VABR-VA 1:09.12",
+  "1 Milam, Jeb P 16LAC-VA 54.14",
+  "9 Berry, Theo 13BSC-SE 1:10.82",
+  "2 Ridgell, Joseph K 15MAC-NC 53.74",
+  "Heat 2 A - Final Starts at 06:21 PM",
+  "3 Broderick, Preston S 17757-VA 53.07",
+  "1 Bennett, Torin R 13PWSC-VA 1:07.25",
+  "4 Marston, Sam A 17FSC-MD 51.99",
+  "2 Cowles, Elijah C 14MAC-NC 1:06.36",
+  "5 Carpenter, Jackson G 16LAC-VA 51.74",
+  "3 Burke, Skylar R 14BSC-SE 1:03.93",
+  "6 Reed, Josh E 17757-VA 51.93",
+  "4 Moutafis, Achilleas 14FSC-MD 1:03.50",
+  "7 Sessions, Briar T 17HOKI-VA 52.92",
+  "5 Qi, Jiayi J 13757-VA 1:02.42",
+  "8 Sasser, Cole M 16MAC-NC 53.70",
+  "6 Barrell, Rhodes R 14757-VA 1:02.67",
+  "9 Ball, Tristan M 16PWSC-VA 54.03",
+  "7 Prince, Jonathan M 14HOKI-VA 1:03.80",
+  "8 Scott, Dylan C 13FSC-MD 1:04.46",
+  "1 Wood, Nickolas T 17MAC-NC 57.25",
+  "9 Woodson, Jeffrey C 14PWSC-VA 1:07.01",
+  "2 Wells, John B 15FIRE-VA 57.35",
+  "Heat 1 11 Year Olds Finals Starts at 06:11 PM",
+  "1 Skinner, Evans J 11BSC-SE 2:33.22",
+  "2 Heale, Oliver P 11ACAC-VA 2:32.87",
+  "Heat 1 C - Final Starts at 06:23 PM",
+  "3 Leger, Ben D 11FIRE-VA 2:27.04",
+  "1 Johnson, Elijah M 18BSC-SE 1:05.76",
+  "4 Butters, Easton D 11LGSC-VA 2:15.78",
+  "2 Weatherall, Will 15BSC-SE 1:05.52",
+  "5 Fischer, Luke R 11LAC-VA 2:14.70",
+  "3 King, Logan S 16MAC-NC 1:05.28",
+  "6 Coleman, Brandt P 11FSC-MD 2:15.60",
+  "4 Gleason, Tiernan Z 17MAC-NC 1:04.47",
+  "7 Melson, Sebastian S 11FSC-MD 2:19.61",
+  "5 Hines, Jack M 16MAC-NC 1:04.14",
+  "8 McIlwain, Tommy 11SMAC-VA 2:30.82",
+  "6 Kitta, Alexander J 17PWSC-VA 1:04.32",
+  "9 Henry, Ty W 11FIRE-VA 2:32.98",
+  "7 Bermudez, Brennan P 15757-VA 1:04.82",
+  "8 Harsanyi, Dominick 16FSC-MD 1:05.49",
+  "1 Jyawook, Kai T 11HOKI-VA 2:33.81",
+  "9 Villanueva, Sebastian N 18PWSC-VA 1:05.70",
+  "2 Sellers, Sawyer J 11FSC-MD 2:34.46",
+  "Heat 2 B - Final Starts at 06:25 PM",
+  "Heat 2 12 Year Olds Finals Starts at 06:15 PM",
+  "1 Miller, Ben P 17FSC-MD 1:04.10",
+  "1 Hamilton, Makai J 12757-VA 2:19.04",
+  "2 Viggiani, James J 16PWSC-VA 1:03.92",
+  "2 McSwain, Lawson M 12LAC-VA 2:14.85",
+  "3 Fong, Evan 17FIRE-VA 1:03.47",
+  "3 Berg, CJ J 12FLYR-SE 2:13.46",
+  "4 Degner, Grant M 15MAC-NC 1:02.76",
+  "4 Finan, Mitchell K 12ACAC-VA 2:07.05",
+  "5 Geoffroy, Caleb W 15MAC-NC 1:02.70",
+  "5 Carpenter, Drew M 12LAC-VA 1:56.48",
+  "6 Xia, Manu 15MAC-NC 1:02.76",
+  "6 Williams, Walker M 12LAC-VA 2:05.40",
+  "7 He, Quinn T 17SMAC-VA 1:02.98",
+  "7 White, Will J 12HOKI-VA 2:09.72",
+  "8 Milam, Jeb P 16LAC-VA 1:03.86",
+  "8 Clark, Lucas J 12HOKI-VA 2:13.78",
+  "9 Giza, Carter A 17FSC-MD 1:04.06",
+  "9 Kolar, Andrew M 12757-VA 2:16.36",
+  "Heat 3 A - Final Starts at 06:28 PM",
+  "1 Sawyer, Tucker L 17VABR-VA 1:02.48",
+  "1 Deneau, Wally 12BSC-SE 2:23.77",
+  "2 Murphy, Colin R 18PWSC-VA 1:02.33",
+  "2 Miller, Landon R 12CCA-VA 2:26.50",
+  "3 Park, Moses 16HOKI-VA 1:01.95",
+  "4 Carpenter, Jackson G 16LAC-VA 1:00.55",
+  "5 Kohlhofer, Samuel W 16HOKI-VA 57.90",
+  "6 Butler, Anson S 17757-VA 1:00.55",
+  "7 Harrison, Cole G 17757-VA 1:00.73",
+  "8 Werner, Coby C 16MAC-NC 1:02.32",
+  "9 Hagwood, Ethan K 15MAC-NC 1:02.41",
+  "1 Miller, Sammy D 16MAC-NC 1:05.83",
+  "2 Bandyopadhyaya, Anuran 15MAC-NC 1:06.04",
+  "Heat 1 11 Year Olds Finals Starts at 06:30 PM",
+  "1 Jyawook, Kai T 11HOKI-VA 1:26.46",
+  "2 Armentrout, Everett R 11BSC-SE 1:20.09",
+  "3 Sellers, Sawyer J 11FSC-MD 1:18.36",
+  "4 Heale, Oliver P 11ACAC-VA 1:14.94",
+  "5 Fischer, Luke R 11LAC-VA 1:11.78",
+  "6 Wu, Titus S 11FIRE-VA 1:11.98",
+  "7 Ballin, Christian T 11757-VA 1:16.78",
+  "8 Leger, Ben D 11FIRE-VA 1:18.68",
+  "9 Throckmorton, Briggs 11WW-VA 1:21.75",
+  "1 Gruss-Russell, Emerson A 11ACAC-VA 1:31.12",
+  "2 Henry, Ty W 11FIRE-VA 1:40.76",
+  "Heat 2 12 Year Olds Finals Starts at 06:33 PM",
+  "1 Hamilton, Makai J 12757-VA 1:16.43",
+  "2 Bailey, Quentin J 12FIRE-VA 1:14.16",
+  "3 Clark, Lucas J 12HOKI-VA 1:12.56",
+  "4 Finan, Mitchell K 12ACAC-VA 1:06.54",
+  "5 Carpenter, Drew M 12LAC-VA 59.73",
+  "6 Williams, Walker M 12LAC-VA 1:03.91",
+  "7 White, Will J 12HOKI-VA 1:12.54",
+  "8 McSwain, Lawson M 12LAC-VA 1:12.99",
+  "9 Deneau, Wally 12BSC-SE 1:14.86",
+  "1 Zhao, Marc 12FSC-MD 1:20.45",
+  "2 Phillips, George E 12PWSC-VA 1:20.58",
+  "Heat 1 B - Final Starts at 06:35 PM",
+  "1 Morrison, Mac 13FIRE-VA 2:02.38",
+  "2 Janusziewicz, Mason L 13FSC-MD 1:59.49",
+  "3 Pierret, Marcus E 14PWSC-VA 1:58.55",
+  "4 Ballentine, Troy A 14FSC-MD 1:58.41",
+  "5 Chilcote, Eli G 14HOKI-VA 1:57.01",
+  "6 Halici, Zeki F 14FSC-MD 1:57.64",
+  "7 Thomas, Brandon C 14FIRE-VA 1:58.46",
+  "8 Kiefer, Max T 13PWSC-VA 1:59.19",
+  "9 Thomason, Reed L 14BSC-SE 2:01.18",
+  "Heat 2 A - Final Starts at 06:39 PM",
+  "1 Childrey, Jacob A 13LAC-VA 1:56.47",
+  "2 Fischer, Wes R 13LAC-VA 1:55.73",
+  "3 Wolf, Cayden K 14MAC-NC 1:54.65",
+  "4 Voss, Oliver M 14757-VA 1:51.84",
+  "5 O'Brien, Knox K 14757-VA 1:48.17",
+  "6 Grigg, Crosby M 14HOKI-VA 1:49.21",
+  "7 Cowles, Elijah C 14MAC-NC 1:52.29",
+  "8 Fotinos, Asher J 14HOKI-VA 1:55.57",
+  "9 Moutafis, Achilleas 14FSC-MD 1:56.02",
+  "1 Weaber, Alex R 14SMAC-VA 2:03.19",
+  "2 Puzio, Jayden R 14FSC-MD 2:03.46",
+  "Heat 1 C - Final Starts at 06:42 PM",
+  "1 Schwartz, Ari N 15FSC-MD 1:53.49",
+  "2 King, Logan S 16MAC-NC 1:53.33",
+  "3 Hines, Jack M 16MAC-NC 1:53.15",
+  "4 Pindle, Christian A 16PWSC-VA 1:52.68",
+  "5 Ball, Tristan M 16PWSC-VA 1:51.96",
+  "6 Bouch, Thomas J 16ACAC-VA 1:52.28",
+  "7 Hodges, Mason C 16HOKI-VA 1:52.94",
+  "8 Milam, Jeb P 16LAC-VA 1:53.26",
+  "9 Devine, Jack C 17FSC-MD 1:53.42",
+  "Heat 2 B - Final Starts at 06:45 PM",
+  "1 McGurk, Luka C 15GNBC-MA 1:51.51",
+  "2 Sasser, Cole M 16MAC-NC 1:50.53",
+  "3 Baker, Cargan 16FLYR-SE 1:50.07",
+  "4 Diaz Espinoza, Santiago E 17HOKI-VA 1:49.60",
+  "5 Quinn, Owen M 16757-VA 1:49.36",
+  "6 Sessions, Briar T 17HOKI-VA 1:49.52",
+  "7 Barnett, Mason E 17MAC-NC 1:49.89",
+  "8 Werner, Coby C 16MAC-NC 1:50.50",
+  "9 Marston, Sam A 17FSC-MD 1:51.12",
+  "Heat 3 A - Final Starts at 06:48 PM",
+  "1 Anderson, Graham 17MAC-NC 1:49.33",
+  "2 Maheshwari, Shlok 15MAC-NC 1:49.18",
+  "3 Woodruff, Graham R 17FIRE-VA 1:48.53",
+  "4 Brenner, Cole J 17757-VA 1:45.97",
+  "5 Courtois, Shane S 16FSC-MD 1:42.81",
+  "6 Reed, Josh E 17757-VA 1:44.83",
+  "7 Johnson, Elijah M 18BSC-SE 1:47.18",
+  "8 Ridgell, Joseph K 15MAC-NC 1:48.72",
+  "9 Hogan, Bennett T 15HOKI-VA 1:49.24",
+  "1 Saul, Robby B 16757-VA 1:53.52",
+  "2 Ridge, Michael S 17HOKI-VA 1:53.96",
+  "Heat 1 B - Final Starts at 06:51 PM",
+  "1 Woodson, Jeffrey C 14PWSC-VA 29.85",
+  "2 Fotinos, Asher J 14HOKI-VA 29.39",
+  "3 Puzio, Jayden R 14FSC-MD 29.06",
+  "4 Moutafis, Achilleas 14FSC-MD 28.83",
+  "5 Simpson, Jagger A 14CFJV-MR 28.64",
+  "6 Halici, Zeki F 14FSC-MD 28.72",
+  "7 Woodruff, Austin C 14FIRE-VA 28.86",
+  "8 Renick, Camden D 14CCA-VA 29.25",
+  "9 Moore, Andrew J 14PWSC-VA 29.49",
+  "Heat 2 A - Final Starts at 06:53 PM",
+  "1 Ballentine, Troy A 14FSC-MD 28.63",
+  "2 Kiefer, Max T 13PWSC-VA 28.26",
+  "3 Lawrence, Landon A 14757-VA 27.19",
+  "4 Voss, Oliver M 14757-VA 27.05",
+  "5 Bennett, Torin R 13PWSC-VA 26.07",
+  "6 Queen, Oliver J 13VABR-VA 26.33",
+  "7 Scott, Dylan C 13FSC-MD 27.15",
+  "8 Broderick, Logan T 14757-VA 27.53",
+  "9 Fischer, Wes R 13LAC-VA 28.45",
+  "1 Pierret, Marcus E 14PWSC-VA 29.90",
+  "2 Weaber, Alex R 14SMAC-VA 29.93",
+  "Heat 1 C - Final Starts at 06:55 PM",
+  "1 Devine, Jack C 17FSC-MD 27.95",
+  "2 Brinkley, Tristan S 15HOKI-VA 27.85",
+  "3 Schwartz, Ari N 15FSC-MD 27.57",
+  "4 Winn, JT T 17FSC-MD 27.28",
+  "5 Stickle, Tyler A 17FIRE-VA 26.98",
+  "6 Ridgell, Joseph K 15MAC-NC 27.04",
+  "7 Bandyopadhyaya, Anuran 15MAC-NC 27.30",
+  "8 Ball, Tristan M 16PWSC-VA 27.75",
+  "9 Oldis, Chase M 17GNBC-MA 27.87",
+  "Heat 2 B - Final Starts at 06:57 PM",
+  "1 Dwoskin, Jeremy S 17FSC-MD 26.90",
+  "2 Johnson, Elijah M 18BSC-SE 26.82",
+  "3 Barnett, Mason E 17MAC-NC 26.66",
+  "4 Viggiani, James J 16PWSC-VA 26.19",
+  "5 Fong, Evan 17FIRE-VA 26.09",
+  "6 Bermudez, Brennan P 15757-VA 26.10",
+  "7 Murphy, Colin R 18PWSC-VA 26.38",
+  "8 Williams, Owen P 15LAC-VA 26.78",
+  "9 Hogan, Bennett T 15HOKI-VA 26.86",
+  "Heat 3 A - Final Starts at 06:59 PM",
+  "1 Marston, Sam A 17FSC-MD 26.05",
+  "2 Hagwood, Ethan K 15MAC-NC 25.68",
+  "3 Carpenter, Jackson G 16LAC-VA 25.23",
+  "4 Xia, Manu 15MAC-NC 24.70",
+  "5 Broderick, Preston S 17757-VA 24.18",
+  "6 Courtois, Shane S 16FSC-MD 24.61",
+  "7 Pindle, Christian A 16PWSC-VA 24.80",
+  "8 Baker, Cargan 16FLYR-SE 25.64",
+  "9 Anderson, Graham 17MAC-NC 25.92",
+  "1 Manning, Haven G 17FIRE-VA 28.08",
+  "2 Maheshwari, Shlok 15MAC-NC 28.12",
+  "Heat 1 11 Year Olds Finals Starts at 07:01 PM",
+  "1 Sellers, Sawyer J 11FSC-MD 41.20",
+  "2 Shannon, Ethan 11FLYR-SE 40.49",
+  "3 Wright, Connor I 11LGSC-VA 40.15",
+  "4 Melson, Sebastian S 11FSC-MD 39.58",
+  "5 Tracey, Syrus E 11FIRE-VA 37.89",
+  "6 Wu, Titus S 11FIRE-VA 37.97",
+  "7 McIlwain, Tommy 11SMAC-VA 39.75",
+  "8 Wright, James 11FLYR-SE 40.35",
+  "9 Butters, Easton D 11LGSC-VA 40.94",
+  "1 Throckmorton, Briggs 11WW-VA 41.72",
+  "2 Leger, Ben D 11FIRE-VA 41.79",
+  "1 Phillips, George E 12PWSC-VA 43.78",
+  "2 Clifton, Raylan M 12BSC-SE 41.98",
+  "3 Kolar, Andrew M 12757-VA 38.11",
+  "4 McSwain, Lawson M 12LAC-VA 35.11",
+  "5 Kohler, Stevie G 12757-VA 33.03",
+  "Bettis, Henry T 13 Demetriff, Thor A 13",
+  "6 Finan, Mitchell K 12ACAC-VA 33.70 Winn, Bennett J 15 Fan, Lincoln V 13",
+  "7 Clark, Lucas J 12HOKI-VA 37.70 3 HOKI-VA E 4:57.29",
+  "8 Bailey, Quentin J 12FIRE-VA 38.98 Drumheller, Carson E 13 Yoo, Suhyeon 13",
+  "9 Lucariello, Avery J 12PWSC-VA 43.70 Caldwell, Jack A 15 Waddell, Justin R 13",
+  "1 Butler, Paul C 12PWSC-VA 44.32 5 FSC-MD E 4:24.16",
+  "2 Mulcahy, Grayson T 12FSC-MD 44.45 Puzio, Jayden R 14 Mokashi, James V 14",
+  "Smith, Jackson T 13 Melson, Tristan J 14",
+  "Heat 1 B - Final Starts at 07:05 PM Hall, Addison J 13 Rhee, Colin J 13",
+  "1 Omelkovets, Misha 13 Herzfeld, Griffin B 14",
+  "2 Bourque, Silas J 14FIRE-VA 5:31.04",
+  "Vile, Evander C 13 Renick, Camden D 14",
+  "3 Clawson, Carter W 13SMAC-VA 5:26.46",
+  "Harris, Brody D 13 Bannon, Christian B 13",
+  "4 DiBrango, Mason M 13LAC-VA 5:09.47 9",
+  "5 Leger, Noah J 14FIRE-VA 5:05.82 Heat 2 of 4 Finals Starts at 07:47 PM",
+  "6 Du, Abraham B 13HOKI-VA 5:06.70 1 LAC-VA B 4:22.28",
+  "7 Yoo, Suhyeon 13HOKI-VA 5:20.67 Fischer, Wes R 13 DiBrango, Mason M 13",
+  "8 Waddell, Justin R 13HOKI-VA 5:27.83 Fischer, Seth 17 Cox, Clayton H 13",
+  "9 Cann, Vince V 13ACAC-VA 5:37.07",
+  "Heat 2 A - Final Starts at 07:12 PM",
+  "1 Thomas, Brandon C 14FIRE-VA 5:05.14 Haak, Isaac T 15 Chilcote, Eli G 14",
+  "Brinkley, Tristan S 15 Du, Abraham B 13",
+  "2 Berry, Theo 13BSC-SE 4:55.32",
+  "3 Wolf, Cayden K 14MAC-NC 4:37.79",
+  "Voss, Oliver M 14 Taliaferro, Noah L 13",
+  "4 Burke, Skylar R 14BSC-SE 4:28.39 Broderick, Logan T 14 Rich, Brody A 13",
+  "5 Cowles, Elijah C 14MAC-NC 4:28.00 5 FSC-MD D 4:04.28",
+  "6 Scott, Dylan C 13FSC-MD 4:28.02 Schwartz, Ari N 15 Miller, Ben P 17",
+  "7 Dolan, Knox W 14HOKI-VA 4:32.61 Sites, Brody J 15 Ballentine, Troy A 14",
+  "8 Chilcote, Eli G 14HOKI-VA 4:43.36",
+  "Bennett, Torin R 13 Woodson, Jeffrey C 14",
+  "9 Flores, Ezra 14ACAC-VA 5:01.00",
+  "Pierret, Marcus E 14 Kiefer, Max T 13",
+  "Heat 1 B - Final Starts at 07:18 PM 9 SMAC-VA A 4:18.01",
+  "1 Weaber, Alex R 14 He, Quinn T 17",
+  "Clawson, Carter W 13 Terekhov, Michael 13",
+  "2 Lingle, Laine E 18SMAC-NC 5:29.18",
+  "3 Wells, John B 15FIRE-VA 4:57.40",
+  "4 Thomas, Caleb P 17ACAC-VA 4:43.76",
+  "5 Haywood, Todd C 15MAC-NC 4:39.76",
+  "6 Clair, Cooper 18MAC-NC 4:43.27",
+  "7 Lockridge, Colby F 17GNBC-MA 4:50.62",
+  "8 Stambaugh, Luke E 16GNBC-MA 4:57.40",
+  "Heat 2 A - Final Starts at 07:25 PM",
+  "1 Wood, Nickolas T 17MAC-NC 4:35.54",
+  "2 Hintenach, Tyler J 15MAC-NC 4:32.00",
+  "3 Bouch, Thomas J 16ACAC-VA 4:31.18",
+  "4 Gleason, Tiernan Z 17MAC-NC 4:22.36",
+  "5 Cook, Isaac T 15FIRE-VA 4:18.14",
+  "6 Degner, Grant M 15MAC-NC 4:19.05",
+  "7 McCue, Silas M 15MAC-NC 4:27.44",
+  "8 King, Logan S 16MAC-NC 4:31.68",
+  "9 Geoffroy, Caleb W 15MAC-NC 4:35.45",
+  "Oldis, Chase M 17 Lockridge, Colby F 17",
+  "McGurk, Luka C 15 Baxter, Ryan J 17",
+  "Scott, Dylan C 13 Moutafis, Achilleas 14",
+  "Halici, Zeki F 14 Janusziewicz, Mason L 13",
+  "Winn, JT T 17 Giza, Carter A 17",
+  "Ademola, Joshua J 16 Dwoskin, Jeremy S 17",
+  "Queen, Oliver J 13 Sawyer, Tucker L 17",
+  "King, Lucas S 16 James, Garrison H 17",
+  "Anderson, Matthew W 15 Prince, Jonathan M 14",
+  "Grigg, Crosby M 14 Diaz Espinoza, Santiago E 17",
+  "Bermudez, Brennan P 15 Harrison, Cole G 17",
+  "Quinn, Owen M 16 Harrell, Caleb W 17",
+  "Fotinos, Asher J 14 Dolan, Knox W 14",
+  "Ridge, Michael S 17 Hodges, Mason C 16",
+  "Carpenter, Jackson G 16 Milam, Jeb P 16",
+  "Williams, Owen P 15 Childrey, Jacob A 13",
+  "Courtois, Shane S 16 Harsanyi, Dominick 16",
+  "Marston, Sam A 17 Devine, Jack C 17",
+  "Broderick, Preston S 17 Butler, Anson S 17",
+  "Reed, Josh E 17 Brenner, Cole J 17",
+  "Hogan, Bennett T 15 Park, Moses 16",
+  "Kohlhofer, Samuel W 16 Sessions, Briar T 17",
+  "Pindle, Christian A 16 Murphy, Colin R 18",
+  "Ball, Tristan M 16 Viggiani, James J 16",
+  "Lawrence, Landon A 14 Barrell, Rhodes R 14",
+  "O'Brien, Knox K 14 Qi, Jiayi J 13"
+ ],
+ "printed": "2026-12-04T13:10",
+ "uploaded": "2026-12-04T18:40:25+00:00",
+ "label": "Friday Finals: Boys Pool Deep End",
+ "file": "post_prelims_11_and_over_boys_finals_friday-85b103f5.pdf"
+}

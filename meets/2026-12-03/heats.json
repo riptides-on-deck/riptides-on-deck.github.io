@@ -651,8 +651,57 @@
    "sheet": "10U Friday Session- Shallow End"
   }
  },
- "finals": {},
- "updated": "2026-12-04T16:45:40+00:00",
+ "finals": {
+  "30": {
+   "of": 4,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "32": {
+   "of": 3,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "44": {
+   "of": 1,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "54": {
+   "of": 4,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "29": {
+   "of": 5,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "31": {
+   "of": 5,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "43": {
+   "of": 1,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "53": {
+   "of": 5,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  }
+ },
+ "updated": "2026-12-04T18:40:26+00:00",
  "sheets": [
   {
    "file": "photo-20261203-173941.json",
@@ -677,6 +726,18 @@
    "label": "10U Friday Session- Shallow End",
    "uploaded": "2026-12-04T16:45:40+00:00",
    "printed": "2026-12-04T11:37"
+  },
+  {
+   "file": "post_prelims_11_and_over_boys_finals_friday-85b103f5.pdf",
+   "label": "Friday Finals: Boys Pool Deep End",
+   "uploaded": "2026-12-04T18:40:25+00:00",
+   "printed": "2026-12-04T13:10"
+  },
+  {
+   "file": "post_prelims_11_and_over_girls_finals_friday-74b5e412.pdf",
+   "label": "Friday Finals: Girls Pool Shallow End",
+   "uploaded": "2026-12-04T18:40:26+00:00",
+   "printed": "2026-12-04T13:11"
   }
  ]
 }
