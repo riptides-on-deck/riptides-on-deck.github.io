@@ -1,0 +1,3325 @@
+{
+ "host": "Christiansburg Aquatic Center - Site License",
+ "meet": "15th Annual Swim & Tri Speedo Winter Champs -",
+ "start": "12/3/2026",
+ "end": "12/6/2026",
+ "session": "Friday Finals: Boys Pool Deep End",
+ "events": [
+  {
+   "event": 12,
+   "name": "Boys 13-14 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Moore, Andrew J",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "1:01.30"
+      },
+      {
+       "lane": 2,
+       "name": "Kidd, Thatcher B",
+       "age": 14,
+       "team": "VABR-VA",
+       "prelim": "1:00.21"
+      },
+      {
+       "lane": 3,
+       "name": "Allen, Parker G",
+       "age": 14,
+       "team": "VABR-VA",
+       "prelim": "59.50"
+      },
+      {
+       "lane": 4,
+       "name": "Thomason, Reed L",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "59.05"
+      },
+      {
+       "lane": 5,
+       "name": "Broderick, Logan T",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "56.93"
+      },
+      {
+       "lane": 6,
+       "name": "Halici, Zeki F",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "58.18"
+      },
+      {
+       "lane": 7,
+       "name": "Childrey, Jacob A",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "59.30"
+      },
+      {
+       "lane": 8,
+       "name": "Wolf, Cayden K",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "1:00.08"
+      },
+      {
+       "lane": 9,
+       "name": "Morrison, Mac",
+       "age": 13,
+       "team": "FIRE-VA",
+       "prelim": "1:00.44"
+      }
+     ],
+     "start": "06:02 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Queen, Oliver J",
+       "age": 13,
+       "team": "VABR-VA",
+       "prelim": "56.79"
+      },
+      {
+       "lane": 2,
+       "name": "Prince, Jonathan M",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "56.57"
+      },
+      {
+       "lane": 3,
+       "name": "Hoffmann, Luke A",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "55.22"
+      },
+      {
+       "lane": 4,
+       "name": "Bennett, Torin R",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "54.27"
+      },
+      {
+       "lane": 5,
+       "name": "O'Brien, Knox K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "50.71"
+      },
+      {
+       "lane": 6,
+       "name": "Grigg, Crosby M",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "54.25"
+      },
+      {
+       "lane": 7,
+       "name": "Dolan, Knox W",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "54.85"
+      },
+      {
+       "lane": 8,
+       "name": "Lawrence, Landon A",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "56.39"
+      },
+      {
+       "lane": 9,
+       "name": "Burke, Skylar R",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "56.74"
+      }
+     ],
+     "start": "06:04 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Kiefer, Max T",
+       "age": 13,
+       "team": "PWSC-VA",
+       "rank": 1,
+       "prelim": "1:01.45"
+      },
+      {
+       "name": "Pierret, Marcus E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "rank": 2,
+       "prelim": "1:01.93"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 14,
+   "name": "Boys 15 & Over 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Stickle, Tyler A",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "57.13"
+      },
+      {
+       "lane": 2,
+       "name": "Butler, Andy F",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "56.88"
+      },
+      {
+       "lane": 3,
+       "name": "Anderson, Matthew W",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "56.39"
+      },
+      {
+       "lane": 4,
+       "name": "Williams, Owen P",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "56.10"
+      },
+      {
+       "lane": 5,
+       "name": "Pindle, Christian A",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "56.05"
+      },
+      {
+       "lane": 6,
+       "name": "Weatherall, Will",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "56.06"
+      },
+      {
+       "lane": 7,
+       "name": "Diaz Espinoza, Santiago E",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "56.12"
+      },
+      {
+       "lane": 8,
+       "name": "Brinkley, Tristan S",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "56.41"
+      },
+      {
+       "lane": 9,
+       "name": "McGurk, Luka C",
+       "age": 15,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "56.96"
+      }
+     ],
+     "start": "06:06 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Fong, Evan",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "56.04"
+      },
+      {
+       "lane": 2,
+       "name": "Clair, Cooper",
+       "age": 18,
+       "team": "MAC-NC",
+       "prelim": "55.80"
+      },
+      {
+       "lane": 3,
+       "name": "Werner, Coby C",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "55.01"
+      },
+      {
+       "lane": 4,
+       "name": "Cook, Isaac T",
+       "age": 15,
+       "team": "FIRE-VA",
+       "prelim": "54.58"
+      },
+      {
+       "lane": 5,
+       "name": "Bandyopadhyaya, Anuran",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "54.21"
+      },
+      {
+       "lane": 6,
+       "name": "Hagwood, Ethan K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "54.51"
+      },
+      {
+       "lane": 7,
+       "name": "Woodruff, Graham R",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "54.95"
+      },
+      {
+       "lane": 8,
+       "name": "Maheshwari, Shlok",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "55.27"
+      },
+      {
+       "lane": 9,
+       "name": "Bouch, Thomas J",
+       "age": 16,
+       "team": "ACAC-VA",
+       "prelim": "55.93"
+      }
+     ],
+     "start": "06:09 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Milam, Jeb P",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "54.14"
+      },
+      {
+       "lane": 2,
+       "name": "Ridgell, Joseph K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "53.74"
+      },
+      {
+       "lane": 3,
+       "name": "Broderick, Preston S",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "53.07"
+      },
+      {
+       "lane": 4,
+       "name": "Marston, Sam A",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "51.99"
+      },
+      {
+       "lane": 5,
+       "name": "Carpenter, Jackson G",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "51.74"
+      },
+      {
+       "lane": 6,
+       "name": "Reed, Josh E",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "51.93"
+      },
+      {
+       "lane": 7,
+       "name": "Sessions, Briar T",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "52.92"
+      },
+      {
+       "lane": 8,
+       "name": "Sasser, Cole M",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "53.70"
+      },
+      {
+       "lane": 9,
+       "name": "Ball, Tristan M",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "54.03"
+      }
+     ],
+     "start": "06:11 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Wood, Nickolas T",
+       "age": 17,
+       "team": "MAC-NC",
+       "rank": 1,
+       "prelim": "57.25"
+      },
+      {
+       "name": "Wells, John B",
+       "age": 15,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "57.35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 16,
+   "name": "Boys 13-14 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "King, Gavin C",
+       "age": 13,
+       "team": "MAC-NC",
+       "prelim": "1:10.83"
+      },
+      {
+       "lane": 2,
+       "name": "Thomason, Reed L",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "1:09.15"
+      },
+      {
+       "lane": 3,
+       "name": "Childrey, Jacob A",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "1:08.67"
+      },
+      {
+       "lane": 4,
+       "name": "DiBrango, Mason M",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "1:08.29"
+      },
+      {
+       "lane": 5,
+       "name": "Ballentine, Troy A",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:07.26"
+      },
+      {
+       "lane": 6,
+       "name": "Chilcote, Eli G",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "1:07.43"
+      },
+      {
+       "lane": 7,
+       "name": "Hoffmann, Luke A",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "1:08.33"
+      },
+      {
+       "lane": 8,
+       "name": "Allen, Parker G",
+       "age": 14,
+       "team": "VABR-VA",
+       "prelim": "1:09.12"
+      },
+      {
+       "lane": 9,
+       "name": "Berry, Theo",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "prelim": "1:10.82"
+      }
+     ],
+     "start": "06:24 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bennett, Torin R",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "1:07.25"
+      },
+      {
+       "lane": 2,
+       "name": "Cowles, Elijah C",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "1:06.36"
+      },
+      {
+       "lane": 3,
+       "name": "Burke, Skylar R",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "1:03.93"
+      },
+      {
+       "lane": 4,
+       "name": "Moutafis, Achilleas",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:03.50"
+      },
+      {
+       "lane": 5,
+       "name": "Qi, Jiayi J",
+       "age": 13,
+       "team": "757-VA",
+       "prelim": "1:02.42"
+      },
+      {
+       "lane": 6,
+       "name": "Barrell, Rhodes R",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "1:02.67"
+      },
+      {
+       "lane": 7,
+       "name": "Prince, Jonathan M",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "1:03.80"
+      },
+      {
+       "lane": 8,
+       "name": "Scott, Dylan C",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:04.46"
+      },
+      {
+       "lane": 9,
+       "name": "Woodson, Jeffrey C",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "1:07.01"
+      }
+     ],
+     "start": "06:27 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Taliaferro, Noah L",
+       "age": 13,
+       "team": "757-VA",
+       "rank": 1,
+       "prelim": "1:12.40"
+      },
+      {
+       "name": "Du, Abraham B",
+       "age": 13,
+       "team": "HOKI-VA",
+       "rank": 2,
+       "prelim": "1:12.65"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 18,
+   "name": "Boys 15 & Over 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Johnson, Elijah M",
+       "age": 18,
+       "team": "Barracudas-SE",
+       "prelim": "1:05.76"
+      },
+      {
+       "lane": 2,
+       "name": "Weatherall, Will",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "1:05.52"
+      },
+      {
+       "lane": 3,
+       "name": "King, Logan S",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:05.28"
+      },
+      {
+       "lane": 4,
+       "name": "Gleason, Tiernan Z",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "1:04.47"
+      },
+      {
+       "lane": 5,
+       "name": "Hines, Jack M",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:04.14"
+      },
+      {
+       "lane": 6,
+       "name": "Kitta, Alexander J",
+       "age": 17,
+       "team": "PWSC-VA",
+       "prelim": "1:04.32"
+      },
+      {
+       "lane": 7,
+       "name": "Bermudez, Brennan P",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "1:04.82"
+      },
+      {
+       "lane": 8,
+       "name": "Harsanyi, Dominick",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "1:05.49"
+      },
+      {
+       "lane": 9,
+       "name": "Villanueva, Sebastian N",
+       "age": 18,
+       "team": "PWSC-VA",
+       "prelim": "1:05.70"
+      }
+     ],
+     "start": "06:29 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Miller, Ben P",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "1:04.10"
+      },
+      {
+       "lane": 2,
+       "name": "Viggiani, James J",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "1:03.92"
+      },
+      {
+       "lane": 3,
+       "name": "Fong, Evan",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "1:03.47"
+      },
+      {
+       "lane": 4,
+       "name": "Degner, Grant M",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:02.76"
+      },
+      {
+       "lane": 5,
+       "name": "Geoffroy, Caleb W",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:02.70"
+      },
+      {
+       "lane": 6,
+       "name": "Xia, Manu",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:02.76"
+      },
+      {
+       "lane": 7,
+       "name": "He, Quinn T",
+       "age": 17,
+       "team": "SMAC-VA",
+       "prelim": "1:02.98"
+      },
+      {
+       "lane": 8,
+       "name": "Milam, Jeb P",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "1:03.86"
+      },
+      {
+       "lane": 9,
+       "name": "Giza, Carter A",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "1:04.06"
+      }
+     ],
+     "start": "06:31 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Sawyer, Tucker L",
+       "age": 17,
+       "team": "VABR-VA",
+       "prelim": "1:02.48"
+      },
+      {
+       "lane": 2,
+       "name": "Murphy, Colin R",
+       "age": 18,
+       "team": "PWSC-VA",
+       "prelim": "1:02.33"
+      },
+      {
+       "lane": 3,
+       "name": "Park, Moses",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "1:01.95"
+      },
+      {
+       "lane": 4,
+       "name": "Carpenter, Jackson G",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "1:00.55"
+      },
+      {
+       "lane": 5,
+       "name": "Kohlhofer, Samuel W",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "57.90"
+      },
+      {
+       "lane": 6,
+       "name": "Butler, Anson S",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "1:00.55"
+      },
+      {
+       "lane": 7,
+       "name": "Harrison, Cole G",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "1:00.73"
+      },
+      {
+       "lane": 8,
+       "name": "Werner, Coby C",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:02.32"
+      },
+      {
+       "lane": 9,
+       "name": "Hagwood, Ethan K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:02.41"
+      }
+     ],
+     "start": "06:34 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Miller, Sammy D",
+       "age": 16,
+       "team": "MAC-NC",
+       "rank": 1,
+       "prelim": "1:05.83"
+      },
+      {
+       "name": "Bandyopadhyaya, Anuran",
+       "age": 15,
+       "team": "MAC-NC",
+       "rank": 2,
+       "prelim": "1:06.04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 20,
+   "name": "Boys 13-14 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Morrison, Mac",
+       "age": 13,
+       "team": "FIRE-VA",
+       "prelim": "2:02.38"
+      },
+      {
+       "lane": 2,
+       "name": "Janusziewicz, Mason L",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:59.49"
+      },
+      {
+       "lane": 3,
+       "name": "Pierret, Marcus E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "1:58.55"
+      },
+      {
+       "lane": 4,
+       "name": "Ballentine, Troy A",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:58.41"
+      },
+      {
+       "lane": 5,
+       "name": "Chilcote, Eli G",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "1:57.01"
+      },
+      {
+       "lane": 6,
+       "name": "Halici, Zeki F",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:57.64"
+      },
+      {
+       "lane": 7,
+       "name": "Thomas, Brandon C",
+       "age": 14,
+       "team": "FIRE-VA",
+       "prelim": "1:58.46"
+      },
+      {
+       "lane": 8,
+       "name": "Kiefer, Max T",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "1:59.19"
+      },
+      {
+       "lane": 9,
+       "name": "Thomason, Reed L",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "2:01.18"
+      }
+     ],
+     "start": "06:44 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Childrey, Jacob A",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "1:56.47"
+      },
+      {
+       "lane": 2,
+       "name": "Fischer, Wes R",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "1:55.73"
+      },
+      {
+       "lane": 3,
+       "name": "Wolf, Cayden K",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "1:54.65"
+      },
+      {
+       "lane": 4,
+       "name": "Voss, Oliver M",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "1:51.84"
+      },
+      {
+       "lane": 5,
+       "name": "O'Brien, Knox K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "1:48.17"
+      },
+      {
+       "lane": 6,
+       "name": "Grigg, Crosby M",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "1:49.21"
+      },
+      {
+       "lane": 7,
+       "name": "Cowles, Elijah C",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "1:52.29"
+      },
+      {
+       "lane": 8,
+       "name": "Fotinos, Asher J",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "1:55.57"
+      },
+      {
+       "lane": 9,
+       "name": "Moutafis, Achilleas",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:56.02"
+      }
+     ],
+     "start": "06:47 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Weaber, Alex R",
+       "age": 14,
+       "team": "SMAC-VA",
+       "rank": 1,
+       "prelim": "2:03.19"
+      },
+      {
+       "name": "Puzio, Jayden R",
+       "age": 14,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "2:03.46"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 22,
+   "name": "Boys 15 & Over 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Schwartz, Ari N",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "1:53.49"
+      },
+      {
+       "lane": 2,
+       "name": "King, Logan S",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:53.33"
+      },
+      {
+       "lane": 3,
+       "name": "Hines, Jack M",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:53.15"
+      },
+      {
+       "lane": 4,
+       "name": "Pindle, Christian A",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "1:52.68"
+      },
+      {
+       "lane": 5,
+       "name": "Ball, Tristan M",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "1:51.96"
+      },
+      {
+       "lane": 6,
+       "name": "Bouch, Thomas J",
+       "age": 16,
+       "team": "ACAC-VA",
+       "prelim": "1:52.28"
+      },
+      {
+       "lane": 7,
+       "name": "Hodges, Mason C",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "1:52.94"
+      },
+      {
+       "lane": 8,
+       "name": "Milam, Jeb P",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "1:53.26"
+      },
+      {
+       "lane": 9,
+       "name": "Devine, Jack C",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "1:53.42"
+      }
+     ],
+     "start": "06:51 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "McGurk, Luka C",
+       "age": 15,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "1:51.51"
+      },
+      {
+       "lane": 2,
+       "name": "Sasser, Cole M",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:50.53"
+      },
+      {
+       "lane": 3,
+       "name": "Baker, Cargan",
+       "age": 16,
+       "team": "Flyers-SE",
+       "prelim": "1:50.07"
+      },
+      {
+       "lane": 4,
+       "name": "Diaz Espinoza, Santiago E",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "1:49.60"
+      },
+      {
+       "lane": 5,
+       "name": "Quinn, Owen M",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "1:49.36"
+      },
+      {
+       "lane": 6,
+       "name": "Sessions, Briar T",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "1:49.52"
+      },
+      {
+       "lane": 7,
+       "name": "Barnett, Mason E",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "1:49.89"
+      },
+      {
+       "lane": 8,
+       "name": "Werner, Coby C",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:50.50"
+      },
+      {
+       "lane": 9,
+       "name": "Marston, Sam A",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "1:51.12"
+      }
+     ],
+     "start": "06:54 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Anderson, Graham",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "1:49.33"
+      },
+      {
+       "lane": 2,
+       "name": "Maheshwari, Shlok",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:49.18"
+      },
+      {
+       "lane": 3,
+       "name": "Woodruff, Graham R",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "1:48.53"
+      },
+      {
+       "lane": 4,
+       "name": "Brenner, Cole J",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "1:45.97"
+      },
+      {
+       "lane": 5,
+       "name": "Courtois, Shane S",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "1:42.81"
+      },
+      {
+       "lane": 6,
+       "name": "Reed, Josh E",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "1:44.83"
+      },
+      {
+       "lane": 7,
+       "name": "Johnson, Elijah M",
+       "age": 18,
+       "team": "Barracudas-SE",
+       "prelim": "1:47.18"
+      },
+      {
+       "lane": 8,
+       "name": "Ridgell, Joseph K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:48.72"
+      },
+      {
+       "lane": 9,
+       "name": "Hogan, Bennett T",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "1:49.24"
+      }
+     ],
+     "start": "06:57 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Saul, Robby B",
+       "age": 16,
+       "team": "757-VA",
+       "rank": 1,
+       "prelim": "1:53.52"
+      },
+      {
+       "name": "Ridge, Michael S",
+       "age": 17,
+       "team": "HOKI-VA",
+       "rank": 2,
+       "prelim": "1:53.96"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 24,
+   "name": "Boys 13-14 50 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Woodson, Jeffrey C",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "29.85"
+      },
+      {
+       "lane": 2,
+       "name": "Fotinos, Asher J",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "29.39"
+      },
+      {
+       "lane": 3,
+       "name": "Puzio, Jayden R",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "29.06"
+      },
+      {
+       "lane": 4,
+       "name": "Moutafis, Achilleas",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "28.83"
+      },
+      {
+       "lane": 5,
+       "name": "Simpson, Jagger A",
+       "age": 14,
+       "team": "CFJV-MR",
+       "prelim": "28.64"
+      },
+      {
+       "lane": 6,
+       "name": "Halici, Zeki F",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "28.72"
+      },
+      {
+       "lane": 7,
+       "name": "Woodruff, Austin C",
+       "age": 14,
+       "team": "FIRE-VA",
+       "prelim": "28.86"
+      },
+      {
+       "lane": 8,
+       "name": "Renick, Camden D",
+       "age": 14,
+       "team": "CCA-VA",
+       "prelim": "29.25"
+      },
+      {
+       "lane": 9,
+       "name": "Moore, Andrew J",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "29.49"
+      }
+     ],
+     "start": "07:00 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ballentine, Troy A",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "28.63"
+      },
+      {
+       "lane": 2,
+       "name": "Kiefer, Max T",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "28.26"
+      },
+      {
+       "lane": 3,
+       "name": "Lawrence, Landon A",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "27.19"
+      },
+      {
+       "lane": 4,
+       "name": "Voss, Oliver M",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "27.05"
+      },
+      {
+       "lane": 5,
+       "name": "Bennett, Torin R",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "26.07"
+      },
+      {
+       "lane": 6,
+       "name": "Queen, Oliver J",
+       "age": 13,
+       "team": "VABR-VA",
+       "prelim": "26.33"
+      },
+      {
+       "lane": 7,
+       "name": "Scott, Dylan C",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "27.15"
+      },
+      {
+       "lane": 8,
+       "name": "Broderick, Logan T",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "27.53"
+      },
+      {
+       "lane": 9,
+       "name": "Fischer, Wes R",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "28.45"
+      }
+     ],
+     "start": "07:02 PM",
+     "start_between": [
+      "07:00 PM",
+      "07:04 PM"
+     ]
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Pierret, Marcus E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "rank": 1,
+       "prelim": "29.90"
+      },
+      {
+       "name": "Weaber, Alex R",
+       "age": 14,
+       "team": "SMAC-VA",
+       "rank": 2,
+       "prelim": "29.93"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 26,
+   "name": "Boys 15 & Over 50 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Devine, Jack C",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "27.95"
+      },
+      {
+       "lane": 2,
+       "name": "Brinkley, Tristan S",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "27.85"
+      },
+      {
+       "lane": 3,
+       "name": "Schwartz, Ari N",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "27.57"
+      },
+      {
+       "lane": 4,
+       "name": "Winn, JT T",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "27.28"
+      },
+      {
+       "lane": 5,
+       "name": "Stickle, Tyler A",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "26.98"
+      },
+      {
+       "lane": 6,
+       "name": "Ridgell, Joseph K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "27.04"
+      },
+      {
+       "lane": 7,
+       "name": "Bandyopadhyaya, Anuran",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "27.30"
+      },
+      {
+       "lane": 8,
+       "name": "Ball, Tristan M",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "27.75"
+      },
+      {
+       "lane": 9,
+       "name": "Oldis, Chase M",
+       "age": 17,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "27.87"
+      }
+     ],
+     "start": "07:04 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dwoskin, Jeremy S",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "26.90"
+      },
+      {
+       "lane": 2,
+       "name": "Johnson, Elijah M",
+       "age": 18,
+       "team": "Barracudas-SE",
+       "prelim": "26.82"
+      },
+      {
+       "lane": 3,
+       "name": "Barnett, Mason E",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "26.66"
+      },
+      {
+       "lane": 4,
+       "name": "Viggiani, James J",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "26.19"
+      },
+      {
+       "lane": 5,
+       "name": "Fong, Evan",
+       "age": 17,
+       "team": "FIRE-VA",
+       "prelim": "26.09"
+      },
+      {
+       "lane": 6,
+       "name": "Bermudez, Brennan P",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "26.10"
+      },
+      {
+       "lane": 7,
+       "name": "Murphy, Colin R",
+       "age": 18,
+       "team": "PWSC-VA",
+       "prelim": "26.38"
+      },
+      {
+       "lane": 8,
+       "name": "Williams, Owen P",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "26.78"
+      },
+      {
+       "lane": 9,
+       "name": "Hogan, Bennett T",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "26.86"
+      }
+     ],
+     "start": "07:06 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Marston, Sam A",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "26.05"
+      },
+      {
+       "lane": 2,
+       "name": "Hagwood, Ethan K",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "25.68"
+      },
+      {
+       "lane": 3,
+       "name": "Carpenter, Jackson G",
+       "age": 16,
+       "team": "LAC-VA",
+       "prelim": "25.23"
+      },
+      {
+       "lane": 4,
+       "name": "Xia, Manu",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "24.70"
+      },
+      {
+       "lane": 5,
+       "name": "Broderick, Preston S",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "24.18"
+      },
+      {
+       "lane": 6,
+       "name": "Courtois, Shane S",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "24.61"
+      },
+      {
+       "lane": 7,
+       "name": "Pindle, Christian A",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "24.80"
+      },
+      {
+       "lane": 8,
+       "name": "Baker, Cargan",
+       "age": 16,
+       "team": "Flyers-SE",
+       "prelim": "25.64"
+      },
+      {
+       "lane": 9,
+       "name": "Anderson, Graham",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "25.92"
+      }
+     ],
+     "start": "07:08 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Manning, Haven G",
+       "age": 17,
+       "team": "FIRE-VA",
+       "rank": 1,
+       "prelim": "28.08"
+      },
+      {
+       "name": "Maheshwari, Shlok",
+       "age": 15,
+       "team": "MAC-NC",
+       "rank": 2,
+       "prelim": "28.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 28,
+   "name": "Boys 13-14 400 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Bourque, Silas J",
+       "age": 14,
+       "team": "FIRE-VA",
+       "prelim": "5:31.04"
+      },
+      {
+       "lane": 3,
+       "name": "Clawson, Carter W",
+       "age": 13,
+       "team": "SMAC-VA",
+       "prelim": "5:26.46"
+      },
+      {
+       "lane": 4,
+       "name": "DiBrango, Mason M",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "5:09.47"
+      },
+      {
+       "lane": 5,
+       "name": "Leger, Noah J",
+       "age": 14,
+       "team": "FIRE-VA",
+       "prelim": "5:05.82"
+      },
+      {
+       "lane": 6,
+       "name": "Du, Abraham B",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "5:06.70"
+      },
+      {
+       "lane": 7,
+       "name": "Yoo, Suhyeon",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "5:20.67"
+      },
+      {
+       "lane": 8,
+       "name": "Waddell, Justin R",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "5:27.83"
+      },
+      {
+       "lane": 9,
+       "name": "Cann, Vince V",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "5:37.07"
+      }
+     ],
+     "start": "07:16 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Thomas, Brandon C",
+       "age": 14,
+       "team": "FIRE-VA",
+       "prelim": "5:05.14"
+      },
+      {
+       "lane": 2,
+       "name": "Berry, Theo",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "prelim": "4:55.32"
+      },
+      {
+       "lane": 3,
+       "name": "Wolf, Cayden K",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "4:37.79"
+      },
+      {
+       "lane": 4,
+       "name": "Burke, Skylar R",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "4:28.39"
+      },
+      {
+       "lane": 5,
+       "name": "Cowles, Elijah C",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "4:28.00"
+      },
+      {
+       "lane": 6,
+       "name": "Scott, Dylan C",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "4:28.02"
+      },
+      {
+       "lane": 7,
+       "name": "Dolan, Knox W",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "4:32.61"
+      },
+      {
+       "lane": 8,
+       "name": "Chilcote, Eli G",
+       "age": 14,
+       "team": "HOKI-VA",
+       "prelim": "4:43.36"
+      },
+      {
+       "lane": 9,
+       "name": "Flores, Ezra",
+       "age": 14,
+       "team": "ACAC-VA",
+       "prelim": "5:01.00"
+      }
+     ],
+     "start": "07:23 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 30,
+   "name": "Boys 15 & Over 400 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Lingle, Laine E",
+       "age": 18,
+       "team": "SMAC-NC",
+       "prelim": "5:29.18"
+      },
+      {
+       "lane": 3,
+       "name": "Wells, John B",
+       "age": 15,
+       "team": "FIRE-VA",
+       "prelim": "4:57.40"
+      },
+      {
+       "lane": 4,
+       "name": "Thomas, Caleb P",
+       "age": 17,
+       "team": "ACAC-VA",
+       "prelim": "4:43.76"
+      },
+      {
+       "lane": 5,
+       "name": "Wood, Nickolas T",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "4:35.54"
+      },
+      {
+       "lane": 6,
+       "name": "Haywood, Todd C",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "4:39.76"
+      },
+      {
+       "lane": 7,
+       "name": "Lockridge, Colby F",
+       "age": 17,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "4:50.62"
+      },
+      {
+       "lane": 8,
+       "name": "Stambaugh, Luke E",
+       "age": 16,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "4:57.40"
+      }
+     ],
+     "start": "07:29 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Geoffroy, Caleb W",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "4:35.45"
+      },
+      {
+       "lane": 2,
+       "name": "King, Logan S",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "4:31.68"
+      },
+      {
+       "lane": 3,
+       "name": "Clair, Reid A",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "4:28.28"
+      },
+      {
+       "lane": 4,
+       "name": "Gleason, Tiernan Z",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "4:22.36"
+      },
+      {
+       "lane": 5,
+       "name": "Cook, Isaac T",
+       "age": 15,
+       "team": "FIRE-VA",
+       "prelim": "4:18.14"
+      },
+      {
+       "lane": 6,
+       "name": "Degner, Grant M",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "4:19.05"
+      },
+      {
+       "lane": 7,
+       "name": "McCue, Silas M",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "4:27.44"
+      },
+      {
+       "lane": 8,
+       "name": "Bouch, Thomas J",
+       "age": 16,
+       "team": "ACAC-VA",
+       "prelim": "4:31.18"
+      },
+      {
+       "lane": 9,
+       "name": "Hintenach, Tyler J",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "4:32.00"
+      }
+     ],
+     "start": "07:36 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 32,
+   "name": "Boys 11-12 200 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 3,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Armentrout, Everett R",
+       "age": 11,
+       "team": "Barracudas-SE",
+       "seed": "2:44.00"
+      },
+      {
+       "lane": 2,
+       "name": "Melson, Sebastian S",
+       "age": 11,
+       "team": "FSC-MD",
+       "seed": "2:43.47"
+      },
+      {
+       "lane": 3,
+       "name": "Wu, Titus S",
+       "age": 11,
+       "team": "FIRE-VA",
+       "seed": "2:30.62"
+      },
+      {
+       "lane": 4,
+       "name": "Kohler, Stevie G",
+       "age": 12,
+       "team": "757-VA",
+       "seed": "2:26.88"
+      },
+      {
+       "lane": 5,
+       "name": "Williams, Walker M",
+       "age": 12,
+       "team": "LAC-VA",
+       "seed": "2:20.25"
+      },
+      {
+       "lane": 6,
+       "name": "Coleman, Brandt P",
+       "age": 11,
+       "team": "FSC-MD",
+       "seed": "2:24.48"
+      },
+      {
+       "lane": 7,
+       "name": "Berg, CJ J",
+       "age": 12,
+       "team": "Flyers-SE",
+       "seed": "2:30.03"
+      },
+      {
+       "lane": 8,
+       "name": "Zhao, Marc",
+       "age": 12,
+       "team": "FSC-MD",
+       "seed": "2:35.16"
+      },
+      {
+       "lane": 9,
+       "name": "Deneau, Wally",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "seed": "2:43.47"
+      }
+     ],
+     "start": "05:55 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 34,
+   "name": "Boys 10 & Under 50 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "prelim": "37.41"
+      },
+      {
+       "lane": 2,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "36.78"
+      },
+      {
+       "lane": 3,
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "35.43"
+      },
+      {
+       "lane": 4,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "34.69"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "32.87"
+      },
+      {
+       "lane": 6,
+       "name": "Kessel, Reid S",
+       "age": 10,
+       "team": "757-VA",
+       "prelim": "33.06"
+      },
+      {
+       "lane": 7,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "prelim": "34.91"
+      },
+      {
+       "lane": 8,
+       "name": "Carpentier, Shepherd G",
+       "age": 10,
+       "team": "VABR-VA",
+       "prelim": "36.54"
+      },
+      {
+       "lane": 9,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "36.98"
+      }
+     ],
+     "start": "06:00 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "rank": 1,
+       "prelim": "38.46"
+      },
+      {
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "38.71"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 36,
+   "name": "Boys 11-12 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Skinner, Evans J",
+       "age": 11,
+       "team": "Barracudas-SE",
+       "prelim": "2:33.22"
+      },
+      {
+       "lane": 2,
+       "name": "Heale, Oliver P",
+       "age": 11,
+       "team": "ACAC-VA",
+       "prelim": "2:32.87"
+      },
+      {
+       "lane": 3,
+       "name": "Leger, Ben D",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "2:27.04"
+      },
+      {
+       "lane": 4,
+       "name": "Butters, Easton D",
+       "age": 11,
+       "team": "LGSC-VA",
+       "prelim": "2:15.78"
+      },
+      {
+       "lane": 5,
+       "name": "Fischer, Luke R",
+       "age": 11,
+       "team": "LAC-VA",
+       "prelim": "2:14.70"
+      },
+      {
+       "lane": 6,
+       "name": "Coleman, Brandt P",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "2:15.60"
+      },
+      {
+       "lane": 7,
+       "name": "Melson, Sebastian S",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "2:19.61"
+      },
+      {
+       "lane": 8,
+       "name": "McIlwain, Tommy",
+       "age": 11,
+       "team": "SMAC-VA",
+       "prelim": "2:30.82"
+      },
+      {
+       "lane": 9,
+       "name": "Henry, Ty W",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "2:32.98"
+      }
+     ],
+     "start": "06:13 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hamilton, Makai J",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "2:19.04"
+      },
+      {
+       "lane": 2,
+       "name": "McSwain, Lawson M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "2:14.85"
+      },
+      {
+       "lane": 3,
+       "name": "Berg, CJ J",
+       "age": 12,
+       "team": "Flyers-SE",
+       "prelim": "2:13.46"
+      },
+      {
+       "lane": 4,
+       "name": "Finan, Mitchell K",
+       "age": 12,
+       "team": "ACAC-VA",
+       "prelim": "2:07.05"
+      },
+      {
+       "lane": 5,
+       "name": "Carpenter, Drew M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "1:56.48"
+      },
+      {
+       "lane": 6,
+       "name": "Williams, Walker M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "2:05.40"
+      },
+      {
+       "lane": 7,
+       "name": "White, Will J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "2:09.72"
+      },
+      {
+       "lane": 8,
+       "name": "Clark, Lucas J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "2:13.78"
+      },
+      {
+       "lane": 9,
+       "name": "Kolar, Andrew M",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "2:16.36"
+      }
+     ],
+     "start": "06:16 PM",
+     "start_between": [
+      "06:13 PM",
+      "06:20 PM"
+     ]
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "Jyawook, Kai T",
+       "age": 11,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "2:33.81"
+      },
+      {
+       "name": "Sellers, Sawyer J",
+       "age": 11,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "2:34.46"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Deneau, Wally",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "rank": 1,
+       "prelim": "2:23.77"
+      },
+      {
+       "name": "Miller, Landon R",
+       "age": 12,
+       "team": "CCA-VA",
+       "rank": 2,
+       "prelim": "2:26.50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 38,
+   "name": "Boys 10 & Under 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "prelim": "2:33.37"
+      },
+      {
+       "lane": 2,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "2:27.79"
+      },
+      {
+       "lane": 3,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "2:24.74"
+      },
+      {
+       "lane": 4,
+       "name": "Sebera, Silas R",
+       "age": 10,
+       "team": "LGSC-VA",
+       "prelim": "2:21.11"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "2:14.60"
+      },
+      {
+       "lane": 6,
+       "name": "Kessel, Reid S",
+       "age": 10,
+       "team": "757-VA",
+       "prelim": "2:18.06"
+      },
+      {
+       "lane": 7,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "2:23.80"
+      },
+      {
+       "lane": 8,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "prelim": "2:26.00"
+      },
+      {
+       "lane": 9,
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "2:30.75"
+      }
+     ],
+     "start": "06:20 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "2:34.43"
+      },
+      {
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "rank": 2,
+       "prelim": "2:38.75"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 40,
+   "name": "Boys 11-12 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Jyawook, Kai T",
+       "age": 11,
+       "team": "HOKI-VA",
+       "prelim": "1:26.46"
+      },
+      {
+       "lane": 2,
+       "name": "Armentrout, Everett R",
+       "age": 11,
+       "team": "Barracudas-SE",
+       "prelim": "1:20.09"
+      },
+      {
+       "lane": 3,
+       "name": "Sellers, Sawyer J",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "1:18.36"
+      },
+      {
+       "lane": 4,
+       "name": "Heale, Oliver P",
+       "age": 11,
+       "team": "ACAC-VA",
+       "prelim": "1:14.94"
+      },
+      {
+       "lane": 5,
+       "name": "Fischer, Luke R",
+       "age": 11,
+       "team": "LAC-VA",
+       "prelim": "1:11.78"
+      },
+      {
+       "lane": 6,
+       "name": "Wu, Titus S",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "1:11.98"
+      },
+      {
+       "lane": 7,
+       "name": "Ballin, Christian T",
+       "age": 11,
+       "team": "757-VA",
+       "prelim": "1:16.78"
+      },
+      {
+       "lane": 8,
+       "name": "Leger, Ben D",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "1:18.68"
+      },
+      {
+       "lane": 9,
+       "name": "Throckmorton, Briggs",
+       "age": 11,
+       "team": "Waves-VA",
+       "prelim": "1:21.75"
+      }
+     ],
+     "start": "06:36 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hamilton, Makai J",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "1:16.43"
+      },
+      {
+       "lane": 2,
+       "name": "Bailey, Quentin J",
+       "age": 12,
+       "team": "FIRE-VA",
+       "prelim": "1:14.16"
+      },
+      {
+       "lane": 3,
+       "name": "Clark, Lucas J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "1:12.56"
+      },
+      {
+       "lane": 4,
+       "name": "Finan, Mitchell K",
+       "age": 12,
+       "team": "ACAC-VA",
+       "prelim": "1:06.54"
+      },
+      {
+       "lane": 5,
+       "name": "Carpenter, Drew M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "59.73"
+      },
+      {
+       "lane": 6,
+       "name": "Williams, Walker M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "1:03.91"
+      },
+      {
+       "lane": 7,
+       "name": "White, Will J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "1:12.54"
+      },
+      {
+       "lane": 8,
+       "name": "McSwain, Lawson M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "1:12.99"
+      },
+      {
+       "lane": 9,
+       "name": "Deneau, Wally",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "1:14.86"
+      }
+     ],
+     "start": "06:38 PM",
+     "start_between": [
+      "06:36 PM",
+      "06:41 PM"
+     ]
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "Gruss-Russell, Emerson A",
+       "age": 11,
+       "team": "ACAC-VA",
+       "rank": 1,
+       "prelim": "1:31.12"
+      },
+      {
+       "name": "Henry, Ty W",
+       "age": 11,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "1:40.76"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Zhao, Marc",
+       "age": 12,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "1:20.45"
+      },
+      {
+       "name": "Phillips, George E",
+       "age": 12,
+       "team": "PWSC-VA",
+       "rank": 2,
+       "prelim": "1:20.58"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 42,
+   "name": "Boys 10 & Under 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "1:36.12"
+      },
+      {
+       "lane": 2,
+       "name": "Moyer, Samuel C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "prelim": "1:31.27"
+      },
+      {
+       "lane": 3,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "1:25.71"
+      },
+      {
+       "lane": 4,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "prelim": "1:20.72"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "1:11.26"
+      },
+      {
+       "lane": 6,
+       "name": "Sebera, Silas R",
+       "age": 10,
+       "team": "LGSC-VA",
+       "prelim": "1:16.01"
+      },
+      {
+       "lane": 7,
+       "name": "Carpentier, Shepherd G",
+       "age": 10,
+       "team": "VABR-VA",
+       "prelim": "1:22.11"
+      },
+      {
+       "lane": 8,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "1:27.46"
+      },
+      {
+       "lane": 9,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "prelim": "1:31.73"
+      }
+     ],
+     "start": "06:41 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Bourque, Boaz B",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 1,
+       "prelim": "1:36.56"
+      },
+      {
+       "name": "Cox, Anderson T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "1:36.66"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 44,
+   "name": "Boys 11-12 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Sellers, Sawyer J",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "41.20"
+      },
+      {
+       "lane": 2,
+       "name": "Shannon, Ethan",
+       "age": 11,
+       "team": "Flyers-SE",
+       "prelim": "40.49"
+      },
+      {
+       "lane": 3,
+       "name": "Wright, Connor I",
+       "age": 11,
+       "team": "LGSC-VA",
+       "prelim": "40.15"
+      },
+      {
+       "lane": 4,
+       "name": "Melson, Sebastian S",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "39.58"
+      },
+      {
+       "lane": 5,
+       "name": "Tracey, Syrus E",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "37.89"
+      },
+      {
+       "lane": 6,
+       "name": "Wu, Titus S",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "37.97"
+      },
+      {
+       "lane": 7,
+       "name": "McIlwain, Tommy",
+       "age": 11,
+       "team": "SMAC-VA",
+       "prelim": "39.75"
+      },
+      {
+       "lane": 8,
+       "name": "Wright, James",
+       "age": 11,
+       "team": "Flyers-SE",
+       "prelim": "40.35"
+      },
+      {
+       "lane": 9,
+       "name": "Butters, Easton D",
+       "age": 11,
+       "team": "LGSC-VA",
+       "prelim": "40.94"
+      }
+     ],
+     "start": "07:10 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Phillips, George E",
+       "age": 12,
+       "team": "PWSC-VA",
+       "prelim": "43.78"
+      },
+      {
+       "lane": 2,
+       "name": "Clifton, Raylan M",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "41.98"
+      },
+      {
+       "lane": 3,
+       "name": "Kolar, Andrew M",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "38.11"
+      },
+      {
+       "lane": 4,
+       "name": "McSwain, Lawson M",
+       "age": 12,
+       "team": "LAC-VA",
+       "prelim": "35.11"
+      },
+      {
+       "lane": 5,
+       "name": "Kohler, Stevie G",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "33.03"
+      },
+      {
+       "lane": 6,
+       "name": "Finan, Mitchell K",
+       "age": 12,
+       "team": "ACAC-VA",
+       "prelim": "33.70"
+      },
+      {
+       "lane": 7,
+       "name": "Clark, Lucas J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "37.70"
+      },
+      {
+       "lane": 8,
+       "name": "Bailey, Quentin J",
+       "age": 12,
+       "team": "FIRE-VA",
+       "prelim": "38.98"
+      },
+      {
+       "lane": 9,
+       "name": "Lucariello, Avery J",
+       "age": 12,
+       "team": "PWSC-VA",
+       "prelim": "43.70"
+      }
+     ],
+     "start": "07:12 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "Throckmorton, Briggs",
+       "age": 11,
+       "team": "Waves-VA",
+       "rank": 1,
+       "prelim": "41.72"
+      },
+      {
+       "name": "Leger, Ben D",
+       "age": 11,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "41.79"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Butler, Paul C",
+       "age": 12,
+       "team": "PWSC-VA",
+       "rank": 1,
+       "prelim": "44.32"
+      },
+      {
+       "name": "Mulcahy, Grayson T",
+       "age": 12,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "44.45"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 46,
+   "name": "Boys 10 & Under 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": null,
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "prelim": "47.41"
+      },
+      {
+       "lane": 2,
+       "name": "Segear, Ben C",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "46.31"
+      },
+      {
+       "lane": 3,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "44.02"
+      },
+      {
+       "lane": 4,
+       "name": "Hebron, Christian D",
+       "age": 10,
+       "team": "PWSC-VA",
+       "prelim": "41.28"
+      },
+      {
+       "lane": 5,
+       "name": "Bevziuc, Michael K",
+       "age": 9,
+       "team": "PWSC-VA",
+       "prelim": "37.38"
+      },
+      {
+       "lane": 6,
+       "name": "Sebera, Silas R",
+       "age": 10,
+       "team": "LGSC-VA",
+       "prelim": "39.13"
+      },
+      {
+       "lane": 7,
+       "name": "Cox, Anderson T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "41.70"
+      },
+      {
+       "lane": 8,
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "44.29"
+      },
+      {
+       "lane": 9,
+       "name": "Haddon, Oliver T",
+       "age": 10,
+       "team": "VABR-VA",
+       "prelim": "46.32"
+      }
+     ],
+     "start": "07:14 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "FitzGerald, Alexander T",
+       "age": 9,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "47.59"
+      },
+      {
+       "name": "Moyer, Samuel C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "rank": 2,
+       "prelim": "48.05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 54,
+   "name": "Boys 13 & Over 400 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "G",
+       "seed": "5:07.92"
+      },
+      {
+       "lane": 3,
+       "team": "HOKI-VA",
+       "relay": "E",
+       "seed": "4:57.29"
+      },
+      {
+       "lane": 4,
+       "team": "FIRE-VA",
+       "relay": "D",
+       "seed": "4:28.80"
+      },
+      {
+       "lane": 5,
+       "team": "FSC-MD",
+       "relay": "E",
+       "seed": "4:24.16"
+      },
+      {
+       "lane": 6,
+       "team": "FIRE-VA",
+       "relay": "C",
+       "seed": "4:24.80"
+      },
+      {
+       "lane": 7,
+       "team": "FSC-MD",
+       "relay": "F",
+       "seed": "4:45.91"
+      },
+      {
+       "lane": 8,
+       "team": "CCA-VA",
+       "relay": "A",
+       "seed": "5:04.91"
+      }
+     ],
+     "start": "07:52 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "LAC-VA",
+       "relay": "B",
+       "seed": "4:22.28"
+      },
+      {
+       "lane": 2,
+       "team": "FIRE-VA",
+       "relay": "B",
+       "seed": "4:16.80"
+      },
+      {
+       "lane": 3,
+       "team": "HOKI-VA",
+       "relay": "D",
+       "seed": "4:13.67"
+      },
+      {
+       "lane": 4,
+       "team": "757-VA",
+       "relay": "D",
+       "seed": "4:07.60"
+      },
+      {
+       "lane": 5,
+       "team": "FSC-MD",
+       "relay": "D",
+       "seed": "4:04.28"
+      },
+      {
+       "lane": 6,
+       "team": "PWSC-VA",
+       "relay": "B",
+       "seed": "4:05.45"
+      },
+      {
+       "lane": 7,
+       "team": "FIRE-VA",
+       "relay": "A",
+       "seed": "4:08.80"
+      },
+      {
+       "lane": 8,
+       "team": "ACAC-VA",
+       "relay": "A",
+       "seed": "4:15.25"
+      },
+      {
+       "lane": 9,
+       "team": "SMAC-VA",
+       "relay": "A",
+       "seed": "4:18.01"
+      }
+     ],
+     "start": "07:58 PM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "Gnbc Dolphins-MA",
+       "relay": "A",
+       "seed": "4:02.87"
+      },
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "A",
+       "seed": "4:00.46"
+      },
+      {
+       "lane": 3,
+       "team": "Barracudas-SE",
+       "relay": "A",
+       "seed": "3:56.00"
+      },
+      {
+       "lane": 4,
+       "team": "FSC-MD",
+       "relay": "C",
+       "seed": "3:50.33"
+      },
+      {
+       "lane": 5,
+       "team": "MAC-NC",
+       "relay": "D",
+       "seed": "3:47.06"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "3:47.31"
+      },
+      {
+       "lane": 7,
+       "team": "HOKI-VA",
+       "relay": "B",
+       "seed": "3:53.09"
+      },
+      {
+       "lane": 8,
+       "team": "757-VA",
+       "relay": "B",
+       "seed": "3:57.95"
+      },
+      {
+       "lane": 9,
+       "team": "HOKI-VA",
+       "relay": "C",
+       "seed": "4:01.74"
+      }
+     ],
+     "start": "08:04 PM",
+     "start_between": [
+      "07:58 PM",
+      "08:10 PM"
+     ]
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "LAC-VA",
+       "relay": "A",
+       "seed": "3:46.54"
+      },
+      {
+       "lane": 2,
+       "team": "MAC-NC",
+       "relay": "C",
+       "seed": "3:45.86"
+      },
+      {
+       "lane": 3,
+       "team": "FSC-MD",
+       "relay": "B",
+       "seed": "3:43.19"
+      },
+      {
+       "lane": 4,
+       "team": "MAC-NC",
+       "relay": "A",
+       "seed": "3:40.14"
+      },
+      {
+       "lane": 5,
+       "team": "757-VA",
+       "relay": "A",
+       "seed": "3:28.57"
+      },
+      {
+       "lane": 6,
+       "team": "HOKI-VA",
+       "relay": "A",
+       "seed": "3:36.74"
+      },
+      {
+       "lane": 7,
+       "team": "PWSC-VA",
+       "relay": "A",
+       "seed": "3:42.05"
+      },
+      {
+       "lane": 8,
+       "team": "MAC-NC",
+       "relay": "B",
+       "seed": "3:43.21"
+      },
+      {
+       "lane": 9,
+       "team": "757-VA",
+       "relay": "C",
+       "seed": "3:46.18"
+      }
+     ],
+     "start": "08:10 PM"
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": [],
+ "printed": "2026-12-04T15:28",
+ "uploaded": "2026-12-04T20:49:16+00:00",
+ "label": "Friday Finals: Boys Pool Deep End",
+ "file": "friday-finals-boys.pdf"
+}
