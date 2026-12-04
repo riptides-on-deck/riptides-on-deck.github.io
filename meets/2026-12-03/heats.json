@@ -652,8 +652,108 @@
   }
  },
  "finals": {
+  "12": {
+   "of": null,
+   "entries": {
+    "VABR|kidd|thatcher|14": {
+     "heat": 1,
+     "lane": 2,
+     "start": "06:00 PM",
+     "final": "B",
+     "group": null
+    },
+    "VABR|allen|parker|14": {
+     "heat": 1,
+     "lane": 3,
+     "start": "06:00 PM",
+     "final": "B",
+     "group": null
+    },
+    "VABR|queen|oliver|13": {
+     "heat": 2,
+     "lane": 1,
+     "start": "06:02 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "14": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "16": {
+   "of": null,
+   "entries": {
+    "VABR|allen|parker|14": {
+     "heat": 1,
+     "lane": 8,
+     "start": "06:18 PM",
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "18": {
+   "of": null,
+   "entries": {
+    "VABR|sawyer|tucker|17": {
+     "heat": 3,
+     "lane": 1,
+     "start": "06:28 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "20": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "22": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "24": {
+   "of": null,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 2,
+     "lane": 6,
+     "start": "06:53 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "26": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "28": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
   "30": {
-   "of": 4,
+   "of": null,
    "entries": {},
    "alternates": {},
    "sheet": "Friday Finals: Boys Pool Deep End"
@@ -664,21 +764,126 @@
    "alternates": {},
    "sheet": "Friday Finals: Boys Pool Deep End"
   },
+  "36": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
+  "40": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Boys Pool Deep End"
+  },
   "44": {
-   "of": 1,
+   "of": 2,
    "entries": {},
    "alternates": {},
    "sheet": "Friday Finals: Boys Pool Deep End"
   },
   "54": {
    "of": 4,
-   "entries": {},
+   "entries": {
+    "VABR|A": {
+     "heat": 3,
+     "lane": 6,
+     "start": "07:53 PM",
+     "of": 4
+    }
+   },
    "alternates": {},
    "sheet": "Friday Finals: Boys Pool Deep End"
   },
-  "29": {
-   "of": 5,
+  "11": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 2,
+     "lane": 7,
+     "start": "06:02 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "13": {
+   "of": null,
    "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "15": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "17": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "19": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "21": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "23": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 2,
+     "lane": 4,
+     "start": "06:55 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "25": {
+   "of": null,
+   "entries": {
+    "VABR|miller|riley|15": {
+     "heat": 3,
+     "lane": 1,
+     "start": "07:01 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "27": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "29": {
+   "of": null,
+   "entries": {
+    "VABR|miller|riley|15": {
+     "heat": 2,
+     "lane": 9,
+     "start": "07:28 PM",
+     "final": "A",
+     "group": null
+    }
+   },
    "alternates": {},
    "sheet": "Friday Finals: Girls Pool Shallow End"
   },
@@ -688,15 +893,57 @@
    "alternates": {},
    "sheet": "Friday Finals: Girls Pool Shallow End"
   },
+  "35": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "06:11 PM",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {
+    "VABR|schnetzler|blake|12": 2
+   },
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
+  "39": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 4,
+     "start": "06:31 PM",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday Finals: Girls Pool Shallow End"
+  },
   "43": {
-   "of": 1,
-   "entries": {},
+   "of": 2,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 4,
+     "start": "07:03 PM",
+     "group": "11 Year Olds"
+    }
+   },
    "alternates": {},
    "sheet": "Friday Finals: Girls Pool Shallow End"
   },
   "53": {
    "of": 5,
-   "entries": {},
+   "entries": {
+    "VABR|A": {
+     "heat": 3,
+     "lane": 6,
+     "start": "07:57 PM",
+     "of": 5
+    }
+   },
    "alternates": {},
    "sheet": "Friday Finals: Girls Pool Shallow End"
   }
