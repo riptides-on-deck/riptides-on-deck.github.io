@@ -41,6 +41,8 @@ def merge(sheets, team):
                     if h.get("final"):
                         spot["final"] = h["final"]
                         spot["group"] = h.get("group")
+                    elif "final" in h and h.get("group"):  # single-age final ("11 Year Olds"): no A/B letter
+                        spot["group"] = h["group"]
                     slot["entries"][key] = spot
             for a in e.get("alternates", []):
                 for x in a["entries"]:

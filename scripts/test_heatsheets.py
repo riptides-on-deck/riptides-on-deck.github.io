@@ -24,6 +24,11 @@ EXPECT = {
     "classic-finals": ["Ev16 Allen, Parker H1 A-final L5 @05:40 PM", "Ev16 Carpentier, Augustus alternate #1"],
 }
 
+# Real host finals sheets (2026-12-04, Christiansburg): 3 columns drawn in pieces, "14VABR-VA" with no space,
+# "Heat 1 B - Final" with no group, single-age "Heat 1 11 Year Olds Finals", relay legs two to a line.
+REAL = {'meets/2026-12-03/heat-sheets/post_prelims_11_and_over_boys_finals_friday-85b103f5.pdf': ['Ev12 Kidd, Thatcher B H1 B-final L2 @06:00 PM', 'Ev12 Allen, Parker G H1 B-final L3 @06:00 PM', 'Ev12 Queen, Oliver J H2 A-final L1 @06:02 PM', 'Ev16 Allen, Parker G H1 B-final L8 @06:18 PM', 'Ev18 Sawyer, Tucker L H3 A-final L1 @06:28 PM', 'Ev24 Queen, Oliver J H2 A-final L6 @06:53 PM', 'Ev54 relay A H3/4 L6 @07:53 PM'],
+    'meets/2026-12-03/heat-sheets/post_prelims_11_and_over_girls_finals_friday-74b5e412.pdf': ['Ev11 Queen, Mallory A H2 A-final L7 @06:02 PM', 'Ev23 Queen, Mallory A H2 A-final L4 @06:55 PM', 'Ev25 Miller, Riley M H3 A-final L1 @07:01 PM', 'Ev29 Miller, Riley M H2 A-final L9 @07:28 PM', 'Ev35 Honaker, Shae E H1/None L5 @06:11 PM', 'Ev35 Schnetzler, Blake B alternate #2', 'Ev39 Honaker, Shae E H1/None L4 @06:31 PM', 'Ev43 Honaker, Shae E H1/None L4 @07:03 PM', 'Ev53 relay A H3/5 L6 @07:57 PM']}
+
 
 def team_lines(path, team="VABR"):
     d, out = parse(str(path)), []
@@ -47,5 +52,11 @@ for name, want in EXPECT.items():
         if got != want:
             bad += 1
             print(f"FAIL {name}{variant}.pdf\n  want {want}\n  got  {got}")
+root = Path(__file__).resolve().parent.parent
+for path, want in REAL.items():
+    got = team_lines(root / path)
+    if got != want:
+        bad += 1
+        print(f"FAIL {path}\n  want {want}\n  got  {got}")
 print("OK" if not bad else f"{bad} test sheet(s) FAILED")
 sys.exit(1 if bad else 0)

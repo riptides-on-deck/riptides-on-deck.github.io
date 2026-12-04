@@ -26,9 +26,12 @@ RE_EVENT = re.compile(r"^(?:Event\s+|#)(\d+)(?:\s*/\s*(\d+))?\s+(.+)$")
 RE_PAIR_HEAT = re.compile(r"^Heat\s+(\d+)\s+\(Heat\s+(\d+)\s+(Girls|Boys|Women|Men)\b[^)]*\)", re.I)
 RE_HEAT_OF = re.compile(r"^Heat\s+(\d+)\s+of\s+(\d+)\s+(Prelims|Finals|Timed Finals|Swim-off)\b", re.I)
 RE_HEAT_CONT = re.compile(r"^Heat\s+(\d+)\s+(?:(Prelims|Finals|Timed Finals)\s+)?\(#(\d+)\s+([^)]+)\)", re.I)
-RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(.+?)\s+([A-C])\s*-\s*Final\b(?!s)", re.I)
+RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(?:(.+?)\s+)?([A-C])\s*-\s*Final\b(?!s)", re.I)
+# single-age finals (11-12 scored by age): "Heat 1 11 Year Olds Finals Starts at 06:11 PM" (2026-12-04)
+RE_HEAT_AGE = re.compile(r"^Heat\s+(\d+)\s+(\d+\s+Year\s+Olds?|.+?\s+Year\s+Olds?)\s+Finals?\b", re.I)
+RE_LEGS = re.compile(r"^[A-Za-z][^\d]*,[^\d]*\s\d{1,2}(\s+[A-Za-z][^\d]*,[^\d]*\s\d{1,2})*$")  # relay leg names
 RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
-RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s+({TEAM})\s+({TIME})(?:\s+_+)?$")
+RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s*({TEAM})\s+({TIME})(?:\s+_+)?$")
 RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?$")
 RE_EMPTY = re.compile(r"^(\d{1,2})(?:\s+_+)?$")
 SKIP = re.compile(r"^(\d\)\s.+\d$|Lane\s|Name\s+Age\s+Team|.*\s-\s\d+/\d+/\d{4}( to \d+/\d+/\d{4})?$|HY-TEK|Meet Program|\d{1,2}:\d{2}\.\d{2}\s+\S+.*Standards$|[\d.:]+\s+.*Time Standards$)")
@@ -45,8 +48,14 @@ def body_top(page):
 def column_edges(page, top):
     """x positions splitting the page into columns: vertical rules first, else empty gutters, else halves."""
     w, tall = page.width, (page.height - top) * 0.3
-    xs = sorted({round((r["x0"] + r["x1"]) / 2) for r in page.rects + page.lines
-                 if abs(r["x1"] - r["x0"]) < 3 and r["bottom"] - r["top"] > tall and 0.1 * w < r["x0"] < 0.9 * w})
+    # a rule may be drawn in pieces (one per event block, finals sheets 2026-12-04): add up the pieces per x
+    length = {}
+    for r in page.rects + page.lines:
+        if abs(r["x1"] - r["x0"]) < 3 and r["bottom"] - r["top"] > 20 and 0.1 * w < r["x0"] < 0.9 * w:
+            x = round((r["x0"] + r["x1"]) / 2)
+            k = next((k for k in length if abs(k - x) <= 3), x)
+            length[k] = length.get(k, 0) + r["bottom"] - max(r["top"], top)
+    xs = sorted(x for x, n in length.items() if n > tall)
     rules = [x for i, x in enumerate(xs) if i == 0 or x - xs[i - 1] > 10]
     if rules:
         return rules
@@ -139,7 +148,11 @@ def parse(path):
             unparsed.append(line); heat = None
         elif m := RE_HEAT_FINAL.match(line):
             heat = {"heat": int(m.group(1)), "of": None, "round": "Finals",
-                    "group": m.group(2).strip(), "final": m.group(3).upper(), "entries": [], **starts(line)}
+                    "group": (m.group(2) or "").strip() or None, "final": m.group(3).upper(), "entries": [], **starts(line)}
+            ev["heats"].append(heat)
+        elif (m := RE_HEAT_AGE.match(line)) and ev is not None:
+            heat = {"heat": int(m.group(1)), "of": None, "round": "Finals", "group": m.group(2).strip(), "final": None,
+                    "entries": [], **starts(line)}
             ev["heats"].append(heat)
         elif RE_ALT.match(line) and ev is None:
             unparsed.append(line); heat = None
@@ -158,7 +171,7 @@ def parse(path):
                 continue
             heat["entries"].append({"lane": int(m.group(1)), "name": m.group(2), "age": int(m.group(3)),
                                     "team": m.group(4), "seed": m.group(5)})
-        elif RE_EMPTY.match(line) or SKIP.match(line):
+        elif RE_EMPTY.match(line) or SKIP.match(line) or RE_LEGS.match(line):
             continue
         else:
             unparsed.append(line)
@@ -174,7 +187,7 @@ def parse(path):
             for x in a["entries"]:
                 x["rank"] = x.pop("lane")
         for h in e["heats"] + e["alternates"]:  # finals sheets list prelim times, not seeds
-            if h.get("final") or (h.get("alternates")):
+            if "final" in h or (h.get("alternates")):
                 for x in h["entries"]:
                     x["prelim"] = x.pop("seed")
         for h in e["heats"]:
