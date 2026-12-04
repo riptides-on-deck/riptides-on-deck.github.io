@@ -29,6 +29,8 @@ RE_HEAT_CONT = re.compile(r"^Heat\s+(\d+)\s+(?:(Prelims|Finals|Timed Finals)\s+)
 RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(?:(.+?)\s+)?([A-C])\s*-\s*Final\b(?!s)", re.I)
 # single-age finals (11-12 scored by age): "Heat 1 11 Year Olds Finals Starts at 06:11 PM" (2026-12-04)
 RE_HEAT_AGE = re.compile(r"^Heat\s+(\d+)\s+(\d+\s+Year\s+Olds?|.+?\s+Year\s+Olds?)\s+Finals?\b", re.I)
+# one-heat finals (10&U, 2026-12-04 3:28 PM sheets): "Heat 1 Finals Starts at 06:00 PM"
+RE_HEAT_ONE = re.compile(r"^Heat\s+(\d+)\s+Finals?\b(?!\s*\(|\s*-)", re.I)
 RE_LEGS = re.compile(r"^[A-Za-z][^\d]*,[^\d]*\s\d{1,2}(\s+[A-Za-z][^\d]*,[^\d]*\s\d{1,2})*$")  # relay leg names
 RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
 RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s*({TEAM})\s+({TIME})(?:\s+_+)?$")
@@ -88,10 +90,33 @@ def header(pdf):
             "session": session}
 
 
+def _mins(t):
+    m = re.match(r"(\d{1,2}):(\d{2})\s*([AP]M)", t or "", re.I)
+    return (int(m.group(1)) % 12 + (12 if m.group(3).upper() == "PM" else 0)) * 60 + int(m.group(2)) if m else None
+
+
+def fill_starts(seq):
+    """A heat that begins at the top of a new column/page is printed WITHOUT its "Starts at" time
+    ("Heat 2 A - Final (#24 ...)", 2026-12-04). Its time lies between the printed heats on either side in
+    swim order, so use the midpoint, and mark it ("start_between") — the site labels every time "est."."""
+    for i, h in enumerate(seq):
+        if h.get("start") or h.get("unseeded"):
+            continue
+        prev = next((x for x in reversed(seq[:i]) if x.get("start") and not x.get("start_between")), None)
+        nxt = next((x for x in seq[i + 1:] if x.get("start") and not x.get("start_between")), None)
+        a, b = _mins(prev and prev["start"]), _mins(nxt and nxt["start"])
+        if a is None or b is None or not 0 <= b - a <= 30:
+            continue
+        mid = (a + b) // 2
+        h["start"] = f"{(mid // 60 - 1) % 12 + 1:02d}:{mid % 60:02d} {'PM' if mid >= 720 else 'AM'}"
+        h["start_between"] = [prev["start"], nxt["start"]]
+
+
 def parse(path):
     pdf = pdfplumber.open(path)
     out = header(pdf)
     events, ev, heat = {}, None, None
+    seq = []  # heats in the order their header lines appear = swim order, for filling missing start times
     pair = None  # {"girls": event, "boys": event} under a combined "Event 1 / 2 Girls / Boys" heading
     unparsed = []
     header_lines = 3  # skip page-header fragments at the top of each column
@@ -108,6 +133,8 @@ def parse(path):
     for line in column_lines(pdf):
         if not line:
             continue
+        if line.startswith("Heat") and (c := re.search(r"\(#(\d+)", line)) and int(c.group(1)) in events:
+            ev = events[int(c.group(1))]
         if m := RE_EVENT.match(line):
             heat, pair = None, None
             name = m.group(3).strip()
@@ -129,31 +156,35 @@ def parse(path):
             heat = next((h for h in ev["heats"] if h["heat"] == n), None)
             if heat is None:
                 heat = {"heat": n, "of": None, "round": "Finals", "sex_heat": int(m.group(2)), "entries": [], **starts(line)}
-                ev["heats"].append(heat)
+                ev["heats"].append(heat); seq.append(heat)
         elif m := RE_HEAT_CONT.match(line):
             ev = get_event(int(m.group(3)), m.group(4).strip())
             heat = next((h for h in ev["heats"] if h["heat"] == int(m.group(1))), None)
             if heat is None:
                 heat = {"heat": int(m.group(1)), "of": None, "round": (m.group(2) or "Finals").title(), "entries": [],
                         **starts(line)}
-                ev["heats"].append(heat)
+                ev["heats"].append(heat); seq.append(heat)
             elif starts(line) and not heat.get("start"):
                 heat.update(starts(line))
         elif (m := RE_HEAT_OF.match(line)) and ev is None:
             unparsed.append(line); heat = None
         elif m := RE_HEAT_OF.match(line):
             heat = {"heat": int(m.group(1)), "of": int(m.group(2)), "round": m.group(3).title(), "entries": [], **starts(line)}
-            ev["heats"].append(heat)
+            ev["heats"].append(heat); seq.append(heat)
         elif (m := RE_HEAT_FINAL.match(line)) and ev is None:
             unparsed.append(line); heat = None
         elif m := RE_HEAT_FINAL.match(line):
             heat = {"heat": int(m.group(1)), "of": None, "round": "Finals",
                     "group": (m.group(2) or "").strip() or None, "final": m.group(3).upper(), "entries": [], **starts(line)}
-            ev["heats"].append(heat)
+            ev["heats"].append(heat); seq.append(heat)
         elif (m := RE_HEAT_AGE.match(line)) and ev is not None:
             heat = {"heat": int(m.group(1)), "of": None, "round": "Finals", "group": m.group(2).strip(), "final": None,
                     "entries": [], **starts(line)}
-            ev["heats"].append(heat)
+            ev["heats"].append(heat); seq.append(heat)
+        elif (m := RE_HEAT_ONE.match(line)) and ev is not None:
+            heat = {"heat": int(m.group(1)), "of": None, "round": "Finals", "group": None, "final": None,
+                    "entries": [], **starts(line)}
+            ev["heats"].append(heat); seq.append(heat)
         elif RE_ALT.match(line) and ev is None:
             unparsed.append(line); heat = None
         elif m := RE_ALT.match(line):
@@ -164,7 +195,7 @@ def parse(path):
                 unparsed.append(line); continue
             if heat is None:  # ranked list, not yet seeded into heats (deck-seeded event)
                 heat = {"heat": None, "of": None, "round": "Unseeded", "unseeded": True, "entries": []}
-                ev["heats"].append(heat)
+                ev["heats"].append(heat); seq.append(heat)
             if not m:
                 heat["entries"].append({"lane": int(m2.group(1)), "team": m2.group(2), "relay": m2.group(3),
                                         "seed": m2.group(4)})
@@ -192,6 +223,7 @@ def parse(path):
                     x["prelim"] = x.pop("seed")
         for h in e["heats"]:
             if h.get("unseeded"): h["of"] = None
+    fill_starts(seq)
     out["events"] = sorted(events.values(), key=lambda e: e["event"])
     # page-header fragments (meet name cut at the column edge) are expected noise
     out["_unparsed"] = [u for u in unparsed if not any(u in s for s in (out["host"], out["meet"], out["session"]))]

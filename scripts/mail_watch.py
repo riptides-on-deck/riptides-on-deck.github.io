@@ -123,6 +123,24 @@ def sender_of(msg):
     return email.utils.parseaddr(str(msg.get("From", "")))[1].lower()
 
 
+def forwarded_by(msg):
+    """The account that AUTO-FORWARDED this mail into the inbox, or None (2026-12-04).
+
+    A Gmail forwarding rule keeps the original From (the host's address), so a sheet the coach's own account
+    forwarded looked like a stranger's. Gmail records the real sender in the envelope: the topmost
+    Authentication-Results, written by Gmail when it delivered to OUR inbox, says
+    spf=pass ... smtp.mailfrom="drcooper345+caf_=riptidesondeck=gmail.com@gmail.com". SPF must pass, so a
+    stranger can't claim a trusted envelope; headers added further down by the sender are never read."""
+    res = msg.get_all("Authentication-Results") or []
+    if not res or not str(res[0]).strip().startswith("mx.google.com"):
+        return None
+    m = re.search(r'spf=pass\b[^;]*?smtp\.mailfrom="?([^";\s]+)', str(res[0]))
+    if not m:
+        return None
+    local, _, domain = m.group(1).lower().rpartition("@")
+    return f"{local.split('+')[0]}@{domain}"
+
+
 def allowed(addr, allow):
     allow = [a.lower() for a in allow]
     return addr in allow or ("@" + addr.split("@")[-1]) in allow
@@ -292,7 +310,11 @@ def publish(cfg, team, items, sender, subject, notify, dry):
 def handle(cfg, team, msg, notify, hashes, dry):
     sender, subject = sender_of(msg), str(msg.get("Subject", "(no subject)"))
     pdfs = pdfs_of(msg)
-    if not allowed(sender, cfg["allow"]):
+    fwd = forwarded_by(msg)
+    if not allowed(sender, cfg["allow"]) and fwd and fwd != sender and allowed(fwd, cfg["allow"]):
+        log(f"uid from {sender}, auto-forwarded by trusted {fwd}: treated as {fwd}")
+        sender = f"{fwd} (forwarding {sender})"  # a trusted account's forwarding rule brought it in
+    elif not allowed(sender, cfg["allow"]):
         if pdfs:  # never parse a stranger's PDF; just say it arrived
             notify("Pool Deck: PDF from unknown sender",
                    f"{sender}: {', '.join(n for n, _ in pdfs)[:150]} — NOT published. To trust this sender, "

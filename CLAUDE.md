@@ -147,6 +147,9 @@ Reads the team inbox READ-ONLY on a timer and auto-publishes meet PDFs; the docs
   published; the coach gets a push instead. Mail without a PDF from an allowlisted sender -> push with a
   preview (warm-up emails), and so does the TEXT of a PDF email when it says more than "see attached";
   the coach then asks a Claude session to post it (see Team warm-ups).
+- **Auto-forwarded mail counts as the forwarder's** (2026-12-04): a Gmail forwarding rule keeps the host's From,
+  so `forwarded_by()` reads the envelope sender from Gmail's topmost Authentication-Results (spf=pass) and
+  trusts the mail if THAT account is allowlisted. The coach's drcooper345 account auto-forwards to the inbox.
 - It commits from its OWN clone (hard-reset to origin/main each time) — never edit there.
 - **Heat sheets are ordered by the host's HY-TEK print stamp** (`hytek.printed_at`), so a resent older
   sheet can't overwrite a newer one; same-named sheets get `-2`, `-3` instead of replacing each other.
