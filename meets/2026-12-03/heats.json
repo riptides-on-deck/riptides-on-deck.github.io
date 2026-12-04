@@ -69,16 +69,415 @@
    "alternates": {},
    "sheet": "Photo: Thu PM (photos)",
    "partial": true
+  },
+  "11": {
+   "of": 6,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 6,
+     "lane": 6,
+     "start": "08:50 AM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "12": {
+   "of": 7,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 5,
+     "lane": 6,
+     "of": 7
+    },
+    "VABR|kidd|thatcher|14": {
+     "heat": 6,
+     "lane": 7,
+     "start": "09:01 AM",
+     "of": 7
+    },
+    "VABR|allen|parker|14": {
+     "heat": 7,
+     "lane": 8,
+     "start": "09:02 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "14": {
+   "of": 7,
+   "entries": {
+    "VABR|gardner|ben|16": {
+     "heat": 2,
+     "lane": 3,
+     "start": "09:06 AM",
+     "of": 7
+    },
+    "VABR|james|garrison|17": {
+     "heat": 3,
+     "lane": 1,
+     "start": "09:07 AM",
+     "of": 7
+    },
+    "VABR|giraudeau|jonny|16": {
+     "heat": 3,
+     "lane": 2,
+     "start": "09:07 AM",
+     "of": 7
+    },
+    "VABR|king|lucas|16": {
+     "heat": 6,
+     "lane": 2,
+     "start": "09:12 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "15": {
+   "of": 7,
+   "entries": {
+    "VABR|clarke|peyton|13": {
+     "heat": 6,
+     "lane": 1,
+     "start": "09:26 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "16": {
+   "of": 6,
+   "entries": {
+    "VABR|allen|parker|14": {
+     "heat": 1,
+     "lane": 7,
+     "start": "09:30 AM",
+     "of": 6
+    },
+    "VABR|rau|nick|13": {
+     "heat": 3,
+     "lane": 3,
+     "start": "09:34 AM",
+     "of": 6
+    },
+    "VABR|carpentier|augustus|13": {
+     "heat": 3,
+     "lane": 5,
+     "start": "09:34 AM",
+     "of": 6
+    },
+    "VABR|cooper|nolan|13": {
+     "heat": 4,
+     "lane": 9,
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "18": {
+   "of": 6,
+   "entries": {
+    "VABR|sawyer|tucker|17": {
+     "heat": 4,
+     "lane": 5,
+     "start": "09:47 AM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "19": {
+   "of": 7,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "20": {
+   "of": 8,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "22": {
+   "of": 9,
+   "entries": {
+    "VABR|gardner|ben|16": {
+     "heat": 3,
+     "lane": 3,
+     "start": "10:44 AM",
+     "of": 9
+    },
+    "VABR|james|garrison|17": {
+     "heat": 3,
+     "lane": 4,
+     "start": "10:44 AM",
+     "of": 9
+    },
+    "VABR|king|lucas|16": {
+     "heat": 4,
+     "lane": 4,
+     "start": "10:47 AM",
+     "of": 9
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "23": {
+   "of": 8,
+   "entries": {
+    "VABR|clarke|peyton|13": {
+     "heat": 4,
+     "lane": 1,
+     "start": "11:06 AM",
+     "of": 8
+    },
+    "VABR|queen|mallory|13": {
+     "heat": 6,
+     "lane": 5,
+     "start": "11:09 AM",
+     "of": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "24": {
+   "of": 8,
+   "entries": {
+    "VABR|carpentier|augustus|13": {
+     "heat": 3,
+     "lane": 6,
+     "start": "11:15 AM",
+     "of": 8
+    },
+    "VABR|rau|nick|13": {
+     "heat": 5,
+     "lane": 7,
+     "start": "11:18 AM",
+     "of": 8
+    },
+    "VABR|queen|oliver|13": {
+     "heat": 6,
+     "lane": 5,
+     "start": "11:20 AM",
+     "of": 8
+    },
+    "VABR|cooper|nolan|13": {
+     "heat": 8,
+     "lane": 1,
+     "start": "11:22 AM",
+     "of": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "26": {
+   "of": 6,
+   "entries": {
+    "VABR|giraudeau|jonny|16": {
+     "heat": 3,
+     "lane": 4,
+     "start": "11:26 AM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Friday 13/14 and 15&O Boys Deep End"
+  },
+  "13": {
+   "of": 8,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "17": {
+   "of": 6,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "21": {
+   "of": 10,
+   "entries": {
+    "VABR|howes|maddie|17": {
+     "heat": 10,
+     "lane": 9,
+     "of": 10
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "25": {
+   "of": 8,
+   "entries": {
+    "VABR|miller|riley|15": {
+     "heat": 7,
+     "lane": 3,
+     "start": "10:57 AM",
+     "of": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "30": {
+   "of": 3,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "35": {
+   "of": 7,
+   "entries": {
+    "VABR|dogan|chloe|11": {
+     "heat": 1,
+     "lane": 3,
+     "start": "08:54 AM",
+     "of": 7
+    },
+    "VABR|haddon|ryhana|11": {
+     "heat": 2,
+     "lane": 7,
+     "start": "08:58 AM",
+     "of": 7
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 5,
+     "lane": 7,
+     "start": "09:09 AM",
+     "of": 7
+    },
+    "VABR|schnetzler|blake|12": {
+     "heat": 5,
+     "lane": 8,
+     "start": "09:09 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "36": {
+   "of": 5,
+   "entries": {
+    "VABR|galyen|clark|11": {
+     "heat": 1,
+     "lane": 8,
+     "start": "09:18 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "39": {
+   "of": 5,
+   "entries": {
+    "VABR|haddon|ryhana|11": {
+     "heat": 1,
+     "lane": 4,
+     "start": "09:46 AM",
+     "of": 5
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 5,
+     "lane": 3,
+     "start": "09:55 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "40": {
+   "of": 4,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "43": {
+   "of": 7,
+   "entries": {
+    "VABR|haddon|ryhana|11": {
+     "heat": 2,
+     "lane": 5,
+     "start": "10:35 AM",
+     "of": 7
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 6,
+     "lane": 9,
+     "start": "10:40 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "44": {
+   "of": 5,
+   "entries": {
+    "VABR|galyen|clark|11": {
+     "heat": 4,
+     "lane": 9,
+     "start": "10:46 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "51": {
+   "of": 2,
+   "entries": {
+    "VABR|A": {
+     "heat": 1,
+     "lane": 7,
+     "start": "11:17 AM",
+     "of": 2
+    }
+   },
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
+  },
+  "52": {
+   "of": 1,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Fridaty: 11/12 and 15&O Girls Shallow End"
   }
  },
  "finals": {},
- "updated": "2026-12-03T22:39:41+00:00",
+ "updated": "2026-12-04T14:25:35+00:00",
  "sheets": [
   {
    "file": "photo-20261203-173941.json",
    "label": "Photo: Thu PM (photos)",
    "uploaded": "2026-12-03T22:39:41+00:00",
    "printed": null
+  },
+  {
+   "file": "deep_end_friday-51d3488d.pdf",
+   "label": "Friday 13/14 and 15&O Boys Deep End",
+   "uploaded": "2026-12-04T14:25:34+00:00",
+   "printed": "2026-12-04T08:16"
+  },
+  {
+   "file": "shallow_end_friday-2772f860.pdf",
+   "label": "Fridaty: 11/12 and 15&O Girls Shallow End",
+   "uploaded": "2026-12-04T14:25:35+00:00",
+   "printed": "2026-12-04T08:16"
   }
  ]
 }
