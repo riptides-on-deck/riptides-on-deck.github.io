@@ -45,6 +45,8 @@ wins for every heat it prints. Photos only ADD swimmers: a swimmer missing from 
 The photos themselves stay OFF the public repo: copied to ~/riptides-photos/<slug>/ for the record.
 """
 import json, re, sys, shutil, datetime, hashlib
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+from update_heats import bucket_of
 from pathlib import Path
 
 PHOTO_STORE = Path.home() / "riptides-photos"
@@ -132,8 +134,9 @@ def check(meet_dir, draft):
     pdf_events = set()
     for p in (meet_dir / "heat-sheets").glob("*.json") if (meet_dir / "heat-sheets").exists() else []:
         sh = json.loads(p.read_text())
-        if sh.get("source") != "photo":
-            pdf_events |= {e["event"] for e in sh.get("events", [])}
+        if sh.get("source") != "photo":  # only the SAME round counts (a prelims PDF doesn't cover finals, 12-05)
+            pdf_events |= {e["event"] for e in sh.get("events", [])
+                           if (bucket_of(sh, e) == "finals") == (rnd == "finals")}
     for num in covered:
         ev = meet["events"][str(num)]
         shown = {g["_key"] for g in good if g["_ev"]["event"] == num}
