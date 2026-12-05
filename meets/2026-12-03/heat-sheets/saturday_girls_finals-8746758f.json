@@ -1,0 +1,3342 @@
+{
+ "host": "Christiansburg Aquatic Center - Site License",
+ "meet": "15th Annual Swim & Tri Speedo Winter Champs -",
+ "start": "12/3/2026",
+ "end": "12/6/2026",
+ "session": "Saturday Finals Girls Shallow End",
+ "events": [
+  {
+   "event": 55,
+   "name": "Girls 13-14 100 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rivera, Catherine E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:07.16"
+      },
+      {
+       "lane": 2,
+       "name": "Avis, Anne Tillison",
+       "age": 14,
+       "team": "CCA-VA",
+       "prelim": "1:06.01"
+      },
+      {
+       "lane": 3,
+       "name": "Dolan, Karleigh A",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "1:05.64"
+      },
+      {
+       "lane": 4,
+       "name": "Louden, Lyla H",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "prelim": "1:05.14"
+      },
+      {
+       "lane": 5,
+       "name": "Hooper, Josephine K",
+       "age": 14,
+       "team": "DC-VA",
+       "prelim": "1:04.65"
+      },
+      {
+       "lane": 6,
+       "name": "Mara, Madeline A",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:05.07"
+      },
+      {
+       "lane": 7,
+       "name": "Shaffer, Zoe E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:05.19"
+      },
+      {
+       "lane": 8,
+       "name": "Toliver, Evelyn E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "1:05.84"
+      },
+      {
+       "lane": 9,
+       "name": "Keeney, Ryleigh P",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:06.89"
+      }
+     ],
+     "start": "05:40 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Jamme, M-L P",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "1:04.61"
+      },
+      {
+       "lane": 2,
+       "name": "Gundrum, Hazel M",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:03.40"
+      },
+      {
+       "lane": 3,
+       "name": "Ballin, Alivia D",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "1:02.24"
+      },
+      {
+       "lane": 4,
+       "name": "Queen, Mallory A",
+       "age": 13,
+       "team": "VABR-VA",
+       "prelim": "1:00.11"
+      },
+      {
+       "lane": 5,
+       "name": "Devine, Maddie G",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "57.37"
+      },
+      {
+       "lane": 6,
+       "name": "Vanyo, Vivian",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "59.95"
+      },
+      {
+       "lane": 7,
+       "name": "Courtois, Summer C",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "1:00.97"
+      },
+      {
+       "lane": 8,
+       "name": "Austin, Skyler L",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "1:03.13"
+      },
+      {
+       "lane": 9,
+       "name": "McKenna, Logan A",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "1:04.29"
+      }
+     ],
+     "start": "05:43 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Carver, Lily K",
+       "age": 14,
+       "team": "SMAC-NC",
+       "rank": 1,
+       "prelim": "1:07.97"
+      },
+      {
+       "name": "Bijjam, Akshara K",
+       "age": 13,
+       "team": "HOKI-VA",
+       "rank": 2,
+       "prelim": "1:08.16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 57,
+   "name": "Girls 15 & Over 100 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Scales, Devyn N",
+       "age": 15,
+       "team": "VABR-VA",
+       "prelim": "1:04.46"
+      },
+      {
+       "lane": 2,
+       "name": "Smith, Addy K",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "1:04.11"
+      },
+      {
+       "lane": 3,
+       "name": "Kolano, Alana X",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "1:03.99"
+      },
+      {
+       "lane": 4,
+       "name": "Moscufo, Ella J",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:03.88"
+      },
+      {
+       "lane": 5,
+       "name": "King, Kathleen M",
+       "age": 16,
+       "team": "FIRE-VA",
+       "prelim": "1:03.75"
+      },
+      {
+       "lane": 6,
+       "name": "Arms, Madelyn J",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "1:03.82"
+      },
+      {
+       "lane": 7,
+       "name": "Robinson, Amelia E",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:03.99"
+      },
+      {
+       "lane": 8,
+       "name": "Thomasson, Addison K",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:04.05"
+      },
+      {
+       "lane": 9,
+       "name": "Pirrello, Leah A",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "1:04.36"
+      }
+     ],
+     "start": "05:46 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "FitzGerald, Elizabeth J",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "1:03.35"
+      },
+      {
+       "lane": 2,
+       "name": "Petrikonis, Rome A",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "1:02.75"
+      },
+      {
+       "lane": 3,
+       "name": "Maryanski, Ally F",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:02.40"
+      },
+      {
+       "lane": 4,
+       "name": "Banks, Chloe M",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "1:02.27"
+      },
+      {
+       "lane": 5,
+       "name": "Sharma, Ruchika",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "1:01.96"
+      },
+      {
+       "lane": 6,
+       "name": "Vile, Nadia L",
+       "age": 16,
+       "team": "CCA-VA",
+       "prelim": "1:02.13"
+      },
+      {
+       "lane": 7,
+       "name": "Schleicher, Kaylynn M",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "1:02.34"
+      },
+      {
+       "lane": 8,
+       "name": "Freeman, Kendyl N",
+       "age": 18,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "1:02.45"
+      },
+      {
+       "lane": 9,
+       "name": "Dolan, Claude F",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "1:02.81"
+      }
+     ],
+     "start": "05:49 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bonner, Maria E",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "1:01.70"
+      },
+      {
+       "lane": 2,
+       "name": "Long, Kate E",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "1:00.75"
+      },
+      {
+       "lane": 3,
+       "name": "Rhee, Emmie G",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "59.98"
+      },
+      {
+       "lane": 4,
+       "name": "Angelopoulou, Sophia M",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "58.15"
+      },
+      {
+       "lane": 5,
+       "name": "Wiersema, Jillian A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "56.57"
+      },
+      {
+       "lane": 6,
+       "name": "Meyer, Amelie G",
+       "age": 17,
+       "team": "ACAC-VA",
+       "prelim": "56.78"
+      },
+      {
+       "lane": 7,
+       "name": "Smith, Giana M",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "59.20"
+      },
+      {
+       "lane": 8,
+       "name": "Rash, Alayna J",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "1:00.10"
+      },
+      {
+       "lane": 9,
+       "name": "Hinman, Jules",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "1:01.05"
+      }
+     ],
+     "start": "05:52 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Wykoff, Lilly G",
+       "age": 15,
+       "team": "MAC-NC",
+       "rank": 1,
+       "prelim": "1:04.56"
+      },
+      {
+       "name": "Holtzclaw, Lilly J",
+       "age": 17,
+       "team": "MAC-NC",
+       "rank": 2,
+       "prelim": "1:04.61"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 59,
+   "name": "Girls 13-14 200 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Feser, Amelia M",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "2:36.58"
+      },
+      {
+       "lane": 2,
+       "name": "Li, Linhan",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "prelim": "2:31.46"
+      },
+      {
+       "lane": 3,
+       "name": "Bashi, Fiona M",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "2:30.38"
+      },
+      {
+       "lane": 4,
+       "name": "Knicely, Ellie V",
+       "age": 13,
+       "team": "SMAC-VA",
+       "prelim": "2:28.89"
+      },
+      {
+       "lane": 5,
+       "name": "Fee, Leah R",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "2:27.84"
+      },
+      {
+       "lane": 6,
+       "name": "Bailey, Mackenzie S",
+       "age": 14,
+       "team": "LGSC-VA",
+       "prelim": "2:28.22"
+      },
+      {
+       "lane": 7,
+       "name": "Goodwin, Vanessa B",
+       "age": 14,
+       "team": "ACAC-VA",
+       "prelim": "2:29.01"
+      },
+      {
+       "lane": 8,
+       "name": "Loper, Lucy L",
+       "age": 14,
+       "team": "LAC-VA",
+       "prelim": "2:31.26"
+      },
+      {
+       "lane": 9,
+       "name": "Bennett, Maya L",
+       "age": 14,
+       "team": "DC-VA",
+       "prelim": "2:33.62"
+      }
+     ],
+     "start": "05:59 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rivera, Catherine E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "2:24.57"
+      },
+      {
+       "lane": 2,
+       "name": "McHose, Eleanor",
+       "age": 13,
+       "team": "757-VA",
+       "prelim": "2:22.81"
+      },
+      {
+       "lane": 3,
+       "name": "Diggans, June E",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "2:20.67"
+      },
+      {
+       "lane": 4,
+       "name": "Gundrum, Hazel M",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "2:18.60"
+      },
+      {
+       "lane": 5,
+       "name": "Long, Tessa K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "2:15.53"
+      },
+      {
+       "lane": 6,
+       "name": "Keister, J.T. T",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "2:18.51"
+      },
+      {
+       "lane": 7,
+       "name": "Combs, Eleanor M",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "2:19.50"
+      },
+      {
+       "lane": 8,
+       "name": "Stocker, Cora",
+       "age": 13,
+       "team": "Flyers-SE",
+       "prelim": "2:22.38"
+      },
+      {
+       "lane": 9,
+       "name": "Simons, Harper E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "2:23.76"
+      }
+     ],
+     "start": "06:03 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Keeney, Ryleigh P",
+       "age": 13,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "2:36.83"
+      },
+      {
+       "name": "Leighton, Jazzy E",
+       "age": 14,
+       "team": "HOKI-VA",
+       "rank": 2,
+       "prelim": "2:37.66"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 61,
+   "name": "Girls 15 & Over 200 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Edge, Olivia Q",
+       "age": 16,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "2:23.10"
+      },
+      {
+       "lane": 2,
+       "name": "O'Dell, Sarah G",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "2:22.61"
+      },
+      {
+       "lane": 3,
+       "name": "Angulo, Luciana",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "2:21.95"
+      },
+      {
+       "lane": 4,
+       "name": "Harper, Grace E",
+       "age": 17,
+       "team": "PWSC-VA",
+       "prelim": "2:21.81"
+      },
+      {
+       "lane": 5,
+       "name": "Clark, Jaelyn A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "2:20.09"
+      },
+      {
+       "lane": 6,
+       "name": "Lewis, Maddy H",
+       "age": 15,
+       "team": "ACAC-VA",
+       "prelim": "2:20.28"
+      },
+      {
+       "lane": 7,
+       "name": "Lingafelt, Kara P",
+       "age": 17,
+       "team": "PWSC-VA",
+       "prelim": "2:21.86"
+      },
+      {
+       "lane": 8,
+       "name": "Parker, Caroline E",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "2:22.51"
+      },
+      {
+       "lane": 9,
+       "name": "Walters, Bailey M",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "2:22.66"
+      }
+     ],
+     "start": "06:07 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mahland, Kaelyn M",
+       "age": 17,
+       "team": "LAC-VA",
+       "prelim": "2:20.09"
+      },
+      {
+       "lane": 2,
+       "name": "Dunn, Madison M",
+       "age": 16,
+       "team": "DC-VA",
+       "prelim": "2:19.75"
+      },
+      {
+       "lane": 3,
+       "name": "Combs, Lylah L",
+       "age": 18,
+       "team": "Barracudas-SE",
+       "prelim": "2:19.21"
+      },
+      {
+       "lane": 4,
+       "name": "Banks, Chloe M",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "2:17.50"
+      },
+      {
+       "lane": 5,
+       "name": "Hinman, Jules",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "2:16.05"
+      },
+      {
+       "lane": 6,
+       "name": "White, Addie L",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "2:16.14"
+      },
+      {
+       "lane": 7,
+       "name": "Maryanski, Ally F",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "2:17.96"
+      },
+      {
+       "lane": 8,
+       "name": "Heale, Annie Chase C",
+       "age": 18,
+       "team": "SMAC-VA",
+       "prelim": "2:19.56"
+      },
+      {
+       "lane": 9,
+       "name": "Henshaw, Emerson F",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "2:19.76"
+      }
+     ],
+     "start": "06:11 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cyrus, Campbelle L",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "2:15.89"
+      },
+      {
+       "lane": 2,
+       "name": "Perkins, Devon E",
+       "age": 15,
+       "team": "VABR-VA",
+       "prelim": "2:15.22"
+      },
+      {
+       "lane": 3,
+       "name": "Cherry, Ava E",
+       "age": 18,
+       "team": "FSC-MD",
+       "prelim": "2:13.03"
+      },
+      {
+       "lane": 4,
+       "name": "Fillo, Caitlin A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "2:09.54"
+      },
+      {
+       "lane": 5,
+       "name": "Linkous, Caroline H",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "2:07.50"
+      },
+      {
+       "lane": 6,
+       "name": "Rhee, Emmie G",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "2:08.54"
+      },
+      {
+       "lane": 7,
+       "name": "Rash, Alayna J",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "2:11.11"
+      },
+      {
+       "lane": 8,
+       "name": "Robinson, Amelia E",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "2:14.56"
+      },
+      {
+       "lane": 9,
+       "name": "Tomlinson, Sophia G",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "2:15.49"
+      }
+     ],
+     "start": "06:15 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Carmody, Ellie M",
+       "age": 15,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "2:23.24"
+      },
+      {
+       "name": "Karamikian, Gigi M",
+       "age": 15,
+       "team": "MAC-NC",
+       "rank": 2,
+       "prelim": "2:24.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 63,
+   "name": "Girls 13-14 50 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Scianandre, Gina G",
+       "age": 13,
+       "team": "757-VA",
+       "prelim": "27.02"
+      },
+      {
+       "lane": 2,
+       "name": "Stocker, Cora",
+       "age": 13,
+       "team": "Flyers-SE",
+       "prelim": "26.85"
+      },
+      {
+       "lane": 3,
+       "name": "Simons, Harper E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "26.39"
+      },
+      {
+       "lane": 4,
+       "name": "Kolar, Olivia K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "26.27"
+      },
+      {
+       "lane": 5,
+       "name": "Queen, Mallory A",
+       "age": 13,
+       "team": "VABR-VA",
+       "prelim": "26.06"
+      },
+      {
+       "lane": 6,
+       "name": "Keister, J.T. T",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "26.13"
+      },
+      {
+       "lane": 7,
+       "name": "Toliver, Evelyn E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "26.27"
+      },
+      {
+       "lane": 8,
+       "name": "Ballin, Alivia D",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "26.74"
+      },
+      {
+       "lane": 9,
+       "name": "Avis, Anne Tillison",
+       "age": 14,
+       "team": "CCA-VA",
+       "prelim": "26.94"
+      }
+     ],
+     "start": "06:24 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Huneycutt, Alaina E",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "25.99"
+      },
+      {
+       "lane": 2,
+       "name": "Hooper, Josephine K",
+       "age": 14,
+       "team": "DC-VA",
+       "prelim": "25.86"
+      },
+      {
+       "lane": 3,
+       "name": "Austin, Skyler L",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "25.51"
+      },
+      {
+       "lane": 4,
+       "name": "Devine, Maddie G",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "25.02"
+      },
+      {
+       "lane": 5,
+       "name": "Vanyo, Vivian",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "24.69"
+      },
+      {
+       "lane": 6,
+       "name": "Hamilton, Keller R",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "24.70"
+      },
+      {
+       "lane": 7,
+       "name": "Courtois, Summer C",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "25.25"
+      },
+      {
+       "lane": 8,
+       "name": "Mara, Madeline A",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "25.81"
+      },
+      {
+       "lane": 9,
+       "name": "Gundrum, Hazel M",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "25.87"
+      }
+     ],
+     "start": "06:26 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Li, Linhan",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "rank": 1,
+       "prelim": "27.10"
+      },
+      {
+       "name": "Jamme, M-L P",
+       "age": 13,
+       "team": "ACAC-VA",
+       "rank": 2,
+       "prelim": "27.13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 65,
+   "name": "Girls 15 & Over 50 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Freeman, Kendyl N",
+       "age": 18,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "25.94"
+      },
+      {
+       "lane": 2,
+       "name": "Dunn, Madison M",
+       "age": 16,
+       "team": "DC-VA",
+       "prelim": "25.85"
+      },
+      {
+       "lane": 3,
+       "name": "Mahland, Kaelyn M",
+       "age": 17,
+       "team": "LAC-VA",
+       "prelim": "25.77"
+      },
+      {
+       "lane": 4,
+       "name": "Long, Kate E",
+       "age": 16,
+       "team": "757-VA",
+       "prelim": "25.70"
+      },
+      {
+       "lane": 5,
+       "name": "Schleicher, Kaylynn M",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "25.61"
+      },
+      {
+       "lane": 6,
+       "name": "Arms, Madelyn J",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "25.63"
+      },
+      {
+       "lane": 7,
+       "name": "Holt, Hailey E",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "25.76"
+      },
+      {
+       "lane": 8,
+       "name": "Lombardo, Michaele D",
+       "age": 17,
+       "team": "SMAC-NC",
+       "prelim": "25.83"
+      },
+      {
+       "lane": 9,
+       "name": "Chen, Viena",
+       "age": 18,
+       "team": "HOKI-VA",
+       "prelim": "25.93"
+      }
+     ],
+     "start": "06:28 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Robertson, Caroline C",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "25.59"
+      },
+      {
+       "lane": 2,
+       "name": "Cyrus, Campbelle L",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "25.46"
+      },
+      {
+       "lane": 3,
+       "name": "FitzGerald, Elizabeth J",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "25.37"
+      },
+      {
+       "lane": 4,
+       "name": "Camp, Sophia E",
+       "age": 17,
+       "team": "CCA-VA",
+       "prelim": "25.35"
+      },
+      {
+       "lane": 5,
+       "name": "Rhee, Emmie G",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "25.06"
+      },
+      {
+       "lane": 6,
+       "name": "Knag, Kolby L",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "25.10"
+      },
+      {
+       "lane": 7,
+       "name": "Perkins, Devon E",
+       "age": 15,
+       "team": "VABR-VA",
+       "prelim": "25.36"
+      },
+      {
+       "lane": 8,
+       "name": "Parker, Caroline E",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "25.40"
+      },
+      {
+       "lane": 9,
+       "name": "Combs, Lylah L",
+       "age": 18,
+       "team": "Barracudas-SE",
+       "prelim": "25.58"
+      }
+     ],
+     "start": "06:30 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Howes, Maddie K",
+       "age": 17,
+       "team": "VABR-VA",
+       "prelim": "25.04"
+      },
+      {
+       "lane": 2,
+       "name": "Dolan, Claude F",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "24.96"
+      },
+      {
+       "lane": 3,
+       "name": "Smith, Giana M",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "24.46"
+      },
+      {
+       "lane": 4,
+       "name": "Dameron, Finley K",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "24.24"
+      },
+      {
+       "lane": 5,
+       "name": "Younica, Lilly A",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "23.80"
+      },
+      {
+       "lane": 6,
+       "name": "Murphy, Vivie E",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "24.12"
+      },
+      {
+       "lane": 7,
+       "name": "Fillo, Caitlin A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "24.42"
+      },
+      {
+       "lane": 8,
+       "name": "Meyer, Amelie G",
+       "age": 17,
+       "team": "ACAC-VA",
+       "prelim": "24.77"
+      },
+      {
+       "lane": 9,
+       "name": "Rash, Alayna J",
+       "age": 16,
+       "team": "FSC-MD",
+       "prelim": "24.97"
+      }
+     ],
+     "start": "06:32 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Gribben, Natalie E",
+       "age": 15,
+       "team": "SMAC-NC",
+       "rank": 1,
+       "prelim": "25.95"
+      },
+      {
+       "name": "Tomlinson, Sophia G",
+       "age": 15,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "25.97"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 67,
+   "name": "Girls 13-14 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Fine, Joanna P",
+       "age": 13,
+       "team": "Barracudas-SE",
+       "prelim": "36.22"
+      },
+      {
+       "lane": 2,
+       "name": "Carpenter, Lainee S",
+       "age": 13,
+       "team": "CCA-VA",
+       "prelim": "34.97"
+      },
+      {
+       "lane": 3,
+       "name": "Fee, Leah R",
+       "age": 13,
+       "team": "PWSC-VA",
+       "prelim": "34.60"
+      },
+      {
+       "lane": 4,
+       "name": "Scianandre, Gina G",
+       "age": 13,
+       "team": "757-VA",
+       "prelim": "34.11"
+      },
+      {
+       "lane": 5,
+       "name": "Mara, Madeline A",
+       "age": 13,
+       "team": "FSC-MD",
+       "prelim": "34.06"
+      },
+      {
+       "lane": 6,
+       "name": "Diggans, June E",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "34.08"
+      },
+      {
+       "lane": 7,
+       "name": "Dolan, Karleigh A",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "34.54"
+      },
+      {
+       "lane": 8,
+       "name": "Burcham, Maddie G",
+       "age": 13,
+       "team": "CCA-VA",
+       "prelim": "34.82"
+      },
+      {
+       "lane": 9,
+       "name": "Vaughan, Leelynn M",
+       "age": 13,
+       "team": "CCA-VA",
+       "prelim": "35.18"
+      }
+     ],
+     "start": "06:42 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Toliver, Evelyn E",
+       "age": 14,
+       "team": "PWSC-VA",
+       "prelim": "33.68"
+      },
+      {
+       "lane": 2,
+       "name": "Huneycutt, Alaina E",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "33.43"
+      },
+      {
+       "lane": 3,
+       "name": "Loper, Lucy L",
+       "age": 14,
+       "team": "LAC-VA",
+       "prelim": "32.66"
+      },
+      {
+       "lane": 4,
+       "name": "Kolar, Olivia K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "32.34"
+      },
+      {
+       "lane": 5,
+       "name": "Long, Tessa K",
+       "age": 14,
+       "team": "757-VA",
+       "prelim": "31.03"
+      },
+      {
+       "lane": 6,
+       "name": "Keister, J.T. T",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "31.72"
+      },
+      {
+       "lane": 7,
+       "name": "Rivera, Catherine E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "32.52"
+      },
+      {
+       "lane": 8,
+       "name": "Bailey, Mackenzie S",
+       "age": 14,
+       "team": "LGSC-VA",
+       "prelim": "33.16"
+      },
+      {
+       "lane": 9,
+       "name": "Wright, Bella G",
+       "age": 14,
+       "team": "LGSC-VA",
+       "prelim": "33.58"
+      }
+     ],
+     "start": "06:44 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Ingegneri, Jaidyn A",
+       "age": 13,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "36.44"
+      },
+      {
+       "name": "Bashi, Fiona M",
+       "age": 14,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "36.48"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 69,
+   "name": "Girls 15 & Over 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "C",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bonyadlou, Taraneh B",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "34.61"
+      },
+      {
+       "lane": 2,
+       "name": "FitzGerald, Elizabeth J",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "33.63"
+      },
+      {
+       "lane": 3,
+       "name": "Robinson, Amelia E",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "33.58"
+      },
+      {
+       "lane": 4,
+       "name": "Winters, Taylor L",
+       "age": 17,
+       "team": "FSC-MD",
+       "prelim": "33.28"
+      },
+      {
+       "lane": 5,
+       "name": "Edge, Olivia Q",
+       "age": 16,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "33.12"
+      },
+      {
+       "lane": 6,
+       "name": "Lewis, Maddy H",
+       "age": 15,
+       "team": "ACAC-VA",
+       "prelim": "33.27"
+      },
+      {
+       "lane": 7,
+       "name": "Stisser, Evie D",
+       "age": 15,
+       "team": "SMAC-VA",
+       "prelim": "33.32"
+      },
+      {
+       "lane": 8,
+       "name": "Karamikian, Gigi M",
+       "age": 15,
+       "team": "MAC-NC",
+       "prelim": "33.59"
+      },
+      {
+       "lane": 9,
+       "name": "Sutanto, Ellie",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "34.42"
+      }
+     ],
+     "start": "06:46 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Karolyi, Amelia E",
+       "age": 15,
+       "team": "CCA-VA",
+       "prelim": "33.06"
+      },
+      {
+       "lane": 2,
+       "name": "Knag, Kolby L",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "32.99"
+      },
+      {
+       "lane": 3,
+       "name": "Gribben, Natalie E",
+       "age": 15,
+       "team": "SMAC-NC",
+       "prelim": "32.93"
+      },
+      {
+       "lane": 4,
+       "name": "Fischer, Annabelle G",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "32.72"
+      },
+      {
+       "lane": 5,
+       "name": "Dunn, Madison M",
+       "age": 16,
+       "team": "DC-VA",
+       "prelim": "32.33"
+      },
+      {
+       "lane": 6,
+       "name": "Carter, Cachel L",
+       "age": 17,
+       "team": "MAC-NC",
+       "prelim": "32.54"
+      },
+      {
+       "lane": 7,
+       "name": "Margiano, Victoria A",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "32.88"
+      },
+      {
+       "lane": 8,
+       "name": "Klockars, Payton M",
+       "age": 16,
+       "team": "Gnbc Dolphins-MA",
+       "prelim": "32.98"
+      },
+      {
+       "lane": 9,
+       "name": "Henshaw, Emerson F",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "33.00"
+      }
+     ],
+     "start": "06:48 PM"
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mahland, Kaelyn M",
+       "age": 17,
+       "team": "LAC-VA",
+       "prelim": "32.01"
+      },
+      {
+       "lane": 2,
+       "name": "Fillo, Caitlin A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "31.61"
+      },
+      {
+       "lane": 3,
+       "name": "Howes, Maddie K",
+       "age": 17,
+       "team": "VABR-VA",
+       "prelim": "31.01"
+      },
+      {
+       "lane": 4,
+       "name": "Dameron, Finley K",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "29.72"
+      },
+      {
+       "lane": 5,
+       "name": "Alderman, Laney B",
+       "age": 16,
+       "team": "HOKI-VA",
+       "prelim": "29.02"
+      },
+      {
+       "lane": 6,
+       "name": "Fitch, Ivy E",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "29.16"
+      },
+      {
+       "lane": 7,
+       "name": "Cherry, Ava E",
+       "age": 18,
+       "team": "FSC-MD",
+       "prelim": "30.43"
+      },
+      {
+       "lane": 8,
+       "name": "Tomlinson, Sophia G",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "31.44"
+      },
+      {
+       "lane": 9,
+       "name": "Mills, Emily G",
+       "age": 16,
+       "team": "PWSC-VA",
+       "prelim": "31.96"
+      }
+     ],
+     "start": "06:50 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Vaughan, Marlee J",
+       "age": 15,
+       "team": "CCA-VA",
+       "rank": 1,
+       "prelim": "35.31"
+      },
+      {
+       "name": "Eggert, Genevieve M",
+       "age": 16,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "35.33"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 71,
+   "name": "Girls 13-14 500 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cobb, Charlie",
+       "age": 14,
+       "team": "Flyers-SE",
+       "prelim": "6:06.78"
+      },
+      {
+       "lane": 2,
+       "name": "Bailey, Mackenzie S",
+       "age": 14,
+       "team": "LGSC-VA",
+       "prelim": "5:58.98"
+      },
+      {
+       "lane": 3,
+       "name": "Huneycutt, Alaina E",
+       "age": 14,
+       "team": "MAC-NC",
+       "prelim": "5:53.63"
+      },
+      {
+       "lane": 4,
+       "name": "Jamme, M-L P",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "5:52.24"
+      },
+      {
+       "lane": 5,
+       "name": "Greenlaw, Camille A",
+       "age": 13,
+       "team": "FIRE-VA",
+       "prelim": "5:48.69"
+      },
+      {
+       "lane": 6,
+       "name": "Goodwin, Vanessa B",
+       "age": 14,
+       "team": "ACAC-VA",
+       "prelim": "5:50.94"
+      },
+      {
+       "lane": 7,
+       "name": "Milam, Josie G",
+       "age": 13,
+       "team": "LAC-VA",
+       "prelim": "5:53.44"
+      },
+      {
+       "lane": 8,
+       "name": "Ishihara, Rina",
+       "age": 13,
+       "team": "HOKI-VA",
+       "prelim": "5:58.22"
+      },
+      {
+       "lane": 9,
+       "name": "Heale, Jolie B",
+       "age": 13,
+       "team": "SMAC-VA",
+       "prelim": "6:06.74"
+      }
+     ],
+     "start": "06:59 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Knicely, Ellie V",
+       "age": 13,
+       "team": "SMAC-VA",
+       "prelim": "5:45.39"
+      },
+      {
+       "lane": 2,
+       "name": "Diggans, June E",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "5:37.96"
+      },
+      {
+       "lane": 3,
+       "name": "Shaffer, Zoe E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "5:37.23"
+      },
+      {
+       "lane": 4,
+       "name": "Stocker, Cora",
+       "age": 13,
+       "team": "Flyers-SE",
+       "prelim": "5:27.16"
+      },
+      {
+       "lane": 5,
+       "name": "Vanyo, Vivian",
+       "age": 13,
+       "team": "ACAC-VA",
+       "prelim": "5:18.85"
+      },
+      {
+       "lane": 6,
+       "name": "Simons, Harper E",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "5:26.84"
+      },
+      {
+       "lane": 7,
+       "name": "Combs, Eleanor M",
+       "age": 14,
+       "team": "Barracudas-SE",
+       "prelim": "5:28.90"
+      },
+      {
+       "lane": 8,
+       "name": "McHose, Eleanor",
+       "age": 13,
+       "team": "757-VA",
+       "prelim": "5:37.42"
+      },
+      {
+       "lane": 9,
+       "name": "McKenna, Logan A",
+       "age": 14,
+       "team": "FSC-MD",
+       "prelim": "5:40.56"
+      }
+     ],
+     "start": "07:06 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Clark, Maya F",
+       "age": 13,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "6:08.81"
+      },
+      {
+       "name": "Burcham, Maddie G",
+       "age": 13,
+       "team": "CCA-VA",
+       "rank": 2,
+       "prelim": "6:09.69"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 73,
+   "name": "Girls 15 & Over 500 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "B",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Carter, Lizzie B",
+       "age": 15,
+       "team": "CCA-VA",
+       "prelim": "5:48.32"
+      },
+      {
+       "lane": 2,
+       "name": "Pirrello, Leah A",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "5:41.81"
+      },
+      {
+       "lane": 3,
+       "name": "Haas, Natalie R",
+       "age": 18,
+       "team": "757-VA",
+       "prelim": "5:40.17"
+      },
+      {
+       "lane": 4,
+       "name": "Harper, Grace E",
+       "age": 17,
+       "team": "PWSC-VA",
+       "prelim": "5:32.92"
+      },
+      {
+       "lane": 5,
+       "name": "Reilly, Maggie C",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "5:27.67"
+      },
+      {
+       "lane": 6,
+       "name": "Carmody, Ellie M",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "5:28.35"
+      },
+      {
+       "lane": 7,
+       "name": "Petrikonis, Rome A",
+       "age": 15,
+       "team": "LAC-VA",
+       "prelim": "5:36.16"
+      },
+      {
+       "lane": 8,
+       "name": "Moscufo, Ella J",
+       "age": 16,
+       "team": "MAC-NC",
+       "prelim": "5:40.68"
+      },
+      {
+       "lane": 9,
+       "name": "Deneau, Ellie",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "5:44.08"
+      }
+     ],
+     "start": "07:13 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Robertson, Caroline C",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "5:27.12"
+      },
+      {
+       "lane": 2,
+       "name": "Clark, Jaelyn A",
+       "age": 17,
+       "team": "HOKI-VA",
+       "prelim": "5:23.66"
+      },
+      {
+       "lane": 3,
+       "name": "Bonner, Maria E",
+       "age": 15,
+       "team": "FSC-MD",
+       "prelim": "5:16.64"
+      },
+      {
+       "lane": 4,
+       "name": "Ericsson, Brooke A",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "5:06.11"
+      },
+      {
+       "lane": 5,
+       "name": "Murphy, Vivie E",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "5:04.30"
+      },
+      {
+       "lane": 6,
+       "name": "Sokolowsky, Moira K",
+       "age": 17,
+       "team": "757-VA",
+       "prelim": "5:05.16"
+      },
+      {
+       "lane": 7,
+       "name": "Angelopoulou, Sophia M",
+       "age": 15,
+       "team": "Barracudas-SE",
+       "prelim": "5:08.07"
+      },
+      {
+       "lane": 8,
+       "name": "White, Addie L",
+       "age": 15,
+       "team": "HOKI-VA",
+       "prelim": "5:20.67"
+      },
+      {
+       "lane": 9,
+       "name": "Eckhoff, Kayla M",
+       "age": 15,
+       "team": "757-VA",
+       "prelim": "5:26.51"
+      }
+     ],
+     "start": "07:21 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Wykoff, Lilly G",
+       "age": 15,
+       "team": "MAC-NC",
+       "rank": 1,
+       "prelim": "5:50.27"
+      },
+      {
+       "name": "Smith, Addy K",
+       "age": 15,
+       "team": "LAC-VA",
+       "rank": 2,
+       "prelim": "5:52.37"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 75,
+   "name": "Girls 11-12 200 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dingle, Khaleesi N",
+       "age": 11,
+       "team": "PWSC-VA",
+       "seed": "3:30.88"
+      },
+      {
+       "lane": 2,
+       "name": "Peters, Ariya R",
+       "age": 12,
+       "team": "PWSC-VA",
+       "seed": "3:16.82"
+      },
+      {
+       "lane": 3,
+       "name": "Corona, Emily A",
+       "age": 11,
+       "team": "LASO-VA",
+       "seed": "2:59.28"
+      },
+      {
+       "lane": 4,
+       "name": "Morrison, Dabney",
+       "age": 12,
+       "team": "FIRE-VA",
+       "seed": "2:48.69"
+      },
+      {
+       "lane": 5,
+       "name": "Grigg, Wynslow R",
+       "age": 12,
+       "team": "HOKI-VA",
+       "seed": "2:29.69"
+      },
+      {
+       "lane": 6,
+       "name": "Long, Gabby",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "seed": "2:30.16"
+      },
+      {
+       "lane": 7,
+       "name": "Clawson, Joncie R",
+       "age": 11,
+       "team": "SMAC-VA",
+       "seed": "2:57.96"
+      },
+      {
+       "lane": 8,
+       "name": "Waddell, Olivia A",
+       "age": 11,
+       "team": "HOKI-VA",
+       "seed": "3:10.00"
+      },
+      {
+       "lane": 9,
+       "name": "Goodson, Megan E",
+       "age": 12,
+       "team": "SMAC-VA",
+       "seed": "3:20.75"
+      }
+     ],
+     "start": "05:54 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 77,
+   "name": "Girls 10 & Under 50 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ford, Domenica E",
+       "age": 10,
+       "team": "VABR-VA",
+       "prelim": "32.12"
+      },
+      {
+       "lane": 2,
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "31.64"
+      },
+      {
+       "lane": 3,
+       "name": "Hill, Sawyer",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "prelim": "30.55"
+      },
+      {
+       "lane": 4,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "prelim": "29.81"
+      },
+      {
+       "lane": 5,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "28.23"
+      },
+      {
+       "lane": 6,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "28.91"
+      },
+      {
+       "lane": 7,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "30.09"
+      },
+      {
+       "lane": 8,
+       "name": "Stauder, Emerson M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "31.11"
+      },
+      {
+       "lane": 9,
+       "name": "Wolfe, Reagan",
+       "age": 10,
+       "team": "Flyers-SE",
+       "prelim": "31.85"
+      }
+     ],
+     "start": "06:18 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Teng, Anna Y",
+       "age": 9,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "32.25"
+      },
+      {
+       "name": "Davis, Kayla E",
+       "age": 10,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "32.25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 79,
+   "name": "Girls 11-12 50 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Scott, Grace G",
+       "age": 11,
+       "team": "PWSC-VA",
+       "prelim": "30.26"
+      },
+      {
+       "lane": 2,
+       "name": "Clawson, Joncie R",
+       "age": 11,
+       "team": "SMAC-VA",
+       "prelim": "29.94"
+      },
+      {
+       "lane": 3,
+       "name": "Talley, Hadley E",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "29.29"
+      },
+      {
+       "lane": 4,
+       "name": "Pickeral, Charlotte R",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "28.69"
+      },
+      {
+       "lane": 5,
+       "name": "Honaker, Shae E",
+       "age": 11,
+       "team": "VABR-VA",
+       "prelim": "28.26"
+      },
+      {
+       "lane": 6,
+       "name": "Nichols, Reid C",
+       "age": 11,
+       "team": "LAC-VA",
+       "prelim": "28.55"
+      },
+      {
+       "lane": 7,
+       "name": "Shelhorse Gogonea, Nadia L",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "28.96"
+      },
+      {
+       "lane": 8,
+       "name": "Swartzel, Reagan J",
+       "age": 11,
+       "team": "757-VA",
+       "prelim": "29.45"
+      },
+      {
+       "lane": 9,
+       "name": "Sykes, Paige M",
+       "age": 11,
+       "team": "CCA-VA",
+       "prelim": "30.10"
+      }
+     ],
+     "start": "06:20 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Merced, Alana J",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "28.77"
+      },
+      {
+       "lane": 2,
+       "name": "Ming, Abigail J",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "28.34"
+      },
+      {
+       "lane": 3,
+       "name": "Long, Kate",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "27.94"
+      },
+      {
+       "lane": 4,
+       "name": "Courtois, Chloe C",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "27.71"
+      },
+      {
+       "lane": 5,
+       "name": "Jones, Kathryn M",
+       "age": 12,
+       "team": "CCA-VA",
+       "prelim": "25.96"
+      },
+      {
+       "lane": 6,
+       "name": "Harrell, Aubie B",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "27.70"
+      },
+      {
+       "lane": 7,
+       "name": "Long, Gabby",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "27.74"
+      },
+      {
+       "lane": 8,
+       "name": "Scott, Parker H",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "28.11"
+      },
+      {
+       "lane": 9,
+       "name": "Johnson, Alexis G",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "28.61"
+      }
+     ],
+     "start": "06:22 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "McKinney, Addison G",
+       "age": 11,
+       "team": "SMAC-NC",
+       "rank": 1,
+       "prelim": "30.88"
+      },
+      {
+       "name": "DiBrango, Ava L",
+       "age": 11,
+       "team": "LAC-VA",
+       "rank": 2,
+       "prelim": "31.08"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Peters, Ariya R",
+       "age": 12,
+       "team": "PWSC-VA",
+       "rank": 1,
+       "prelim": "28.81"
+      },
+      {
+       "name": "Setzer, Emma L",
+       "age": 12,
+       "team": "PWSC-VA",
+       "rank": 2,
+       "prelim": "28.88"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 81,
+   "name": "Girls 10 & Under 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Saechao, Hadley M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "1:32.58"
+      },
+      {
+       "lane": 2,
+       "name": "Ouzts, Charlotte C",
+       "age": 10,
+       "team": "757-VA",
+       "prelim": "1:30.73"
+      },
+      {
+       "lane": 3,
+       "name": "Gill, McKenna J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "1:30.40"
+      },
+      {
+       "lane": 4,
+       "name": "Deacon, Maddie",
+       "age": 10,
+       "team": "FIRE-VA",
+       "prelim": "1:26.55"
+      },
+      {
+       "lane": 5,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "1:15.26"
+      },
+      {
+       "lane": 6,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "prelim": "1:24.42"
+      },
+      {
+       "lane": 7,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "1:26.91"
+      },
+      {
+       "lane": 8,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "1:30.63"
+      },
+      {
+       "lane": 9,
+       "name": "Harris, Charlotte R",
+       "age": 10,
+       "team": "SMAC-VA",
+       "prelim": "1:32.15"
+      }
+     ],
+     "start": "06:33 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 1,
+       "prelim": "1:32.82"
+      },
+      {
+       "name": "Stauder, Emerson M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "1:33.57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 83,
+   "name": "Girls 11-12 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Karolyi, Julia M",
+       "age": 11,
+       "team": "CCA-VA",
+       "prelim": "1:33.00"
+      },
+      {
+       "lane": 2,
+       "name": "Kennon, Kora E",
+       "age": 11,
+       "team": "ACAC-VA",
+       "prelim": "1:32.36"
+      },
+      {
+       "lane": 3,
+       "name": "Herrington, Ella G",
+       "age": 11,
+       "team": "HOKI-VA",
+       "prelim": "1:29.71"
+      },
+      {
+       "lane": 4,
+       "name": "Talley, Hadley E",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "1:28.55"
+      },
+      {
+       "lane": 5,
+       "name": "Pickeral, Charlotte R",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "1:25.91"
+      },
+      {
+       "lane": 6,
+       "name": "Monce, Selene V",
+       "age": 11,
+       "team": "Barracudas-SE",
+       "prelim": "1:27.25"
+      },
+      {
+       "lane": 7,
+       "name": "Dingle, Khaleesi N",
+       "age": 11,
+       "team": "PWSC-VA",
+       "prelim": "1:29.66"
+      },
+      {
+       "lane": 8,
+       "name": "McKinney, Addison G",
+       "age": 11,
+       "team": "SMAC-NC",
+       "prelim": "1:31.02"
+      },
+      {
+       "lane": 9,
+       "name": "Newman, Ainslee G",
+       "age": 11,
+       "team": "SMAC-VA",
+       "prelim": "1:32.94"
+      }
+     ],
+     "start": "06:36 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Johnson, Alexis G",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "1:24.40"
+      },
+      {
+       "lane": 2,
+       "name": "Morrison, Dabney",
+       "age": 12,
+       "team": "FIRE-VA",
+       "prelim": "1:22.70"
+      },
+      {
+       "lane": 3,
+       "name": "Kessel, Evie E",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "1:21.16"
+      },
+      {
+       "lane": 4,
+       "name": "Thompson, Leah S",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "1:20.32"
+      },
+      {
+       "lane": 5,
+       "name": "Grigg, Wynslow R",
+       "age": 12,
+       "team": "HOKI-VA",
+       "prelim": "1:12.03"
+      },
+      {
+       "lane": 6,
+       "name": "Smith, Lily Kate",
+       "age": 12,
+       "team": "LASO-VA",
+       "prelim": "1:19.24"
+      },
+      {
+       "lane": 7,
+       "name": "Moffitt, Nora C",
+       "age": 12,
+       "team": "757-VA",
+       "prelim": "1:20.67"
+      },
+      {
+       "lane": 8,
+       "name": "Loveday, Alex S",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "1:21.59"
+      },
+      {
+       "lane": 9,
+       "name": "Courtois, Chloe C",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "1:24.39"
+      }
+     ],
+     "start": "06:39 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "Morse, Abbie V",
+       "age": 11,
+       "team": "FSC-MD",
+       "rank": 1,
+       "prelim": "1:33.16"
+      },
+      {
+       "name": "Bettis, Nora J",
+       "age": 11,
+       "team": "FSC-MD",
+       "rank": 2,
+       "prelim": "1:34.13"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Romero Morales, Sofia S",
+       "age": 12,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "1:24.54"
+      },
+      {
+       "name": "Saha, Ahona A",
+       "age": 12,
+       "team": "PWSC-VA",
+       "rank": 2,
+       "prelim": "1:24.85"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 85,
+   "name": "Girls 10 & Under 50 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": null,
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Davis, Kayla E",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "36.80"
+      },
+      {
+       "lane": 2,
+       "name": "Knight, Lucy A",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "36.66"
+      },
+      {
+       "lane": 3,
+       "name": "Toney, Landry K",
+       "age": 9,
+       "team": "Barracudas-SE",
+       "prelim": "35.13"
+      },
+      {
+       "lane": 4,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "prelim": "33.65"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "prelim": "31.35"
+      },
+      {
+       "lane": 6,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "prelim": "32.30"
+      },
+      {
+       "lane": 7,
+       "name": "Norkunas, Zoe M",
+       "age": 9,
+       "team": "757-VA",
+       "prelim": "34.03"
+      },
+      {
+       "lane": 8,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "prelim": "35.36"
+      },
+      {
+       "lane": 9,
+       "name": "Teng, Anna Y",
+       "age": 9,
+       "team": "HOKI-VA",
+       "prelim": "36.75"
+      }
+     ],
+     "start": "06:52 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "",
+     "entries": [
+      {
+       "name": "Powell, Callie M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "rank": 1,
+       "prelim": "36.93"
+      },
+      {
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "rank": 2,
+       "prelim": "36.95"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 87,
+   "name": "Girls 11-12 50 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "group": "11 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "DiBrango, Ava L",
+       "age": 11,
+       "team": "LAC-VA",
+       "prelim": "36.92"
+      },
+      {
+       "lane": 2,
+       "name": "Clawson, Joncie R",
+       "age": 11,
+       "team": "SMAC-VA",
+       "prelim": "36.43"
+      },
+      {
+       "lane": 3,
+       "name": "Pickeral, Charlotte R",
+       "age": 11,
+       "team": "FIRE-VA",
+       "prelim": "35.42"
+      },
+      {
+       "lane": 4,
+       "name": "Swartzel, Reagan J",
+       "age": 11,
+       "team": "757-VA",
+       "prelim": "34.85"
+      },
+      {
+       "lane": 5,
+       "name": "Shelhorse Gogonea, Nadia L",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "32.83"
+      },
+      {
+       "lane": 6,
+       "name": "Nichols, Reid C",
+       "age": 11,
+       "team": "LAC-VA",
+       "prelim": "33.94"
+      },
+      {
+       "lane": 7,
+       "name": "Monce, Selene V",
+       "age": 11,
+       "team": "Barracudas-SE",
+       "prelim": "34.93"
+      },
+      {
+       "lane": 8,
+       "name": "Honaker, Shae E",
+       "age": 11,
+       "team": "VABR-VA",
+       "prelim": "36.04"
+      },
+      {
+       "lane": 9,
+       "name": "Talley, Hadley E",
+       "age": 11,
+       "team": "FSC-MD",
+       "prelim": "36.88"
+      }
+     ],
+     "start": "06:54 PM"
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "group": "12 Year Olds",
+     "final": "A",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ming, Abigail J",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "33.64"
+      },
+      {
+       "lane": 2,
+       "name": "Thompson, Leah S",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "33.03"
+      },
+      {
+       "lane": 3,
+       "name": "Long, Kate",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "32.03"
+      },
+      {
+       "lane": 4,
+       "name": "Long, Gabby",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "prelim": "31.54"
+      },
+      {
+       "lane": 5,
+       "name": "Jones, Kathryn M",
+       "age": 12,
+       "team": "CCA-VA",
+       "prelim": "30.90"
+      },
+      {
+       "lane": 6,
+       "name": "Scott, Parker H",
+       "age": 12,
+       "team": "FSC-MD",
+       "prelim": "31.27"
+      },
+      {
+       "lane": 7,
+       "name": "Smith, Lily Kate",
+       "age": 12,
+       "team": "LASO-VA",
+       "prelim": "31.92"
+      },
+      {
+       "lane": 8,
+       "name": "King, Katelyn V",
+       "age": 12,
+       "team": "PWSC-VA",
+       "prelim": "32.23"
+      },
+      {
+       "lane": 9,
+       "name": "Peters, Ariya R",
+       "age": 12,
+       "team": "PWSC-VA",
+       "prelim": "33.31"
+      }
+     ],
+     "start": "06:56 PM"
+    }
+   ],
+   "alternates": [
+    {
+     "alternates": true,
+     "group": "11 Year Olds",
+     "entries": [
+      {
+       "name": "McKinney, Addison G",
+       "age": 11,
+       "team": "SMAC-NC",
+       "rank": 1,
+       "prelim": "37.02"
+      },
+      {
+       "name": "Karolyi, Julia M",
+       "age": 11,
+       "team": "CCA-VA",
+       "rank": 2,
+       "prelim": "37.65"
+      }
+     ]
+    },
+    {
+     "alternates": true,
+     "group": "12 Year Olds",
+     "entries": [
+      {
+       "name": "Losh, Laney M",
+       "age": 12,
+       "team": "Barracudas-SE",
+       "rank": 1,
+       "prelim": "33.76"
+      },
+      {
+       "name": "Kessel, Evie E",
+       "age": 12,
+       "team": "757-VA",
+       "rank": 2,
+       "prelim": "33.82"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "event": 93,
+   "name": "Girls 13 & Over 400 Yard Freestyle Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YMST-VA",
+       "relay": "A",
+       "seed": "5:10.35"
+      },
+      {
+       "lane": 3,
+       "team": "FSC-MD",
+       "relay": "G",
+       "seed": "4:23.01"
+      },
+      {
+       "lane": 4,
+       "team": "SMAC-VA",
+       "relay": "B",
+       "seed": "4:18.33"
+      },
+      {
+       "lane": 5,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "4:17.64"
+      },
+      {
+       "lane": 6,
+       "team": "CCA-VA",
+       "relay": "D",
+       "seed": "4:18.22"
+      },
+      {
+       "lane": 7,
+       "team": "FIRE-VA",
+       "relay": "A",
+       "seed": "4:19.90"
+      },
+      {
+       "lane": 8,
+       "team": "FSC-MD",
+       "relay": "H",
+       "seed": "4:35.07"
+      },
+      {
+       "lane": 9,
+       "team": "CCA-VA",
+       "relay": "E",
+       "seed": "5:03.80"
+      }
+     ],
+     "start": "07:37 PM"
+    },
+    {
+     "heat": 2,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "FSC-MD",
+       "relay": "F",
+       "seed": "4:14.56"
+      },
+      {
+       "lane": 2,
+       "team": "HOKI-VA",
+       "relay": "E",
+       "seed": "4:09.65"
+      },
+      {
+       "lane": 3,
+       "team": "Barracudas-SE",
+       "relay": "B",
+       "seed": "4:04.00"
+      },
+      {
+       "lane": 4,
+       "team": "FSC-MD",
+       "relay": "E",
+       "seed": "4:02.79"
+      },
+      {
+       "lane": 5,
+       "team": "VABR-VA",
+       "relay": "B",
+       "seed": "4:01.19"
+      },
+      {
+       "lane": 6,
+       "team": "CCA-VA",
+       "relay": "B",
+       "seed": "4:02.52"
+      },
+      {
+       "lane": 7,
+       "team": "LGSC-VA",
+       "relay": "A",
+       "seed": "4:02.86"
+      },
+      {
+       "lane": 8,
+       "team": "CCA-VA",
+       "relay": "C",
+       "seed": "4:08.97"
+      },
+      {
+       "lane": 9,
+       "team": "LAC-VA",
+       "relay": "B",
+       "seed": "4:12.55"
+      }
+     ],
+     "start": "07:44 PM"
+    },
+    {
+     "heat": 3,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "SMAC-NC",
+       "relay": "A",
+       "seed": "3:59.65"
+      },
+      {
+       "lane": 2,
+       "team": "PWSC-VA",
+       "relay": "B",
+       "seed": "3:56.47"
+      },
+      {
+       "lane": 3,
+       "team": "DC-VA",
+       "relay": "A",
+       "seed": "3:54.62"
+      },
+      {
+       "lane": 4,
+       "team": "757-VA",
+       "relay": "D",
+       "seed": "3:54.14"
+      },
+      {
+       "lane": 5,
+       "team": "LAC-VA",
+       "relay": "A",
+       "seed": "3:51.63"
+      },
+      {
+       "lane": 6,
+       "team": "Gnbc Dolphins-MA",
+       "relay": "A",
+       "seed": "3:53.69"
+      },
+      {
+       "lane": 7,
+       "team": "SMAC-VA",
+       "relay": "A",
+       "seed": "3:54.38"
+      },
+      {
+       "lane": 8,
+       "team": "FSC-MD",
+       "relay": "D",
+       "seed": "3:55.80"
+      },
+      {
+       "lane": 9,
+       "team": "HOKI-VA",
+       "relay": "D",
+       "seed": "3:57.47"
+      }
+     ],
+     "start": "07:50 PM"
+    },
+    {
+     "heat": 4,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "MAC-NC",
+       "relay": "D",
+       "seed": "3:49.28"
+      },
+      {
+       "lane": 2,
+       "team": "PWSC-VA",
+       "relay": "A",
+       "seed": "3:47.60"
+      },
+      {
+       "lane": 3,
+       "team": "MAC-NC",
+       "relay": "C",
+       "seed": "3:46.41"
+      },
+      {
+       "lane": 4,
+       "team": "757-VA",
+       "relay": "C",
+       "seed": "3:46.00"
+      },
+      {
+       "lane": 5,
+       "team": "MAC-NC",
+       "relay": "B",
+       "seed": "3:44.39"
+      },
+      {
+       "lane": 6,
+       "team": "CCA-VA",
+       "relay": "A",
+       "seed": "3:44.77"
+      },
+      {
+       "lane": 7,
+       "team": "HOKI-VA",
+       "relay": "C",
+       "seed": "3:46.41"
+      },
+      {
+       "lane": 8,
+       "team": "FSC-MD",
+       "relay": "C",
+       "seed": "3:47.14"
+      },
+      {
+       "lane": 9,
+       "team": "757-VA",
+       "relay": "E",
+       "seed": "3:48.50"
+      }
+     ],
+     "start": "07:55 PM",
+     "start_between": [
+      "07:50 PM",
+      "08:00 PM"
+     ]
+    },
+    {
+     "heat": 5,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "ACAC-VA",
+       "relay": "A",
+       "seed": "3:43.67"
+      },
+      {
+       "lane": 2,
+       "team": "FSC-MD",
+       "relay": "A",
+       "seed": "3:40.86"
+      },
+      {
+       "lane": 3,
+       "team": "757-VA",
+       "relay": "B",
+       "seed": "3:39.13"
+      },
+      {
+       "lane": 4,
+       "team": "MAC-NC",
+       "relay": "A",
+       "seed": "3:37.58"
+      },
+      {
+       "lane": 5,
+       "team": "HOKI-VA",
+       "relay": "A",
+       "seed": "3:30.40"
+      },
+      {
+       "lane": 6,
+       "team": "757-VA",
+       "relay": "A",
+       "seed": "3:30.69"
+      },
+      {
+       "lane": 7,
+       "team": "HOKI-VA",
+       "relay": "B",
+       "seed": "3:38.93"
+      },
+      {
+       "lane": 8,
+       "team": "Barracudas-SE",
+       "relay": "A",
+       "seed": "3:40.00"
+      },
+      {
+       "lane": 9,
+       "team": "FSC-MD",
+       "relay": "B",
+       "seed": "3:42.39"
+      }
+     ],
+     "start": "08:00 PM"
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": [],
+ "printed": "2026-12-05T17:52",
+ "uploaded": "2026-12-05T22:55:39+00:00",
+ "label": "Saturday Finals Girls Shallow End",
+ "file": "saturday_girls_finals-8746758f.pdf"
+}
