@@ -1502,6 +1502,51 @@
   }
  },
  "finals": {
+  "77": {
+   "of": null,
+   "entries": {
+    "VABR|ford|domenica|10": {
+     "heat": 1,
+     "lane": 1,
+     "start": "6:18 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat 10U finals (deck photos)",
+   "partial": true
+  },
+  "78": {
+   "of": null,
+   "entries": {
+    "VABR|carpentier|shepherd|10": {
+     "heat": 1,
+     "lane": 2,
+     "start": "6:17 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat 10U finals (deck photos)",
+   "partial": true
+  },
+  "86": {
+   "of": null,
+   "entries": {
+    "VABR|carpentier|shepherd|10": {
+     "heat": 1,
+     "lane": 9,
+     "start": "6:50 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat 10U finals (deck photos)",
+   "partial": true
+  },
   "12": {
    "of": null,
    "entries": {
@@ -2241,7 +2286,7 @@
    "sheet": "Saturday Finals Boys Pool Deep End"
   }
  },
- "updated": "2026-12-05T19:35:21+00:00",
+ "updated": "2026-12-05T22:38:44+00:00",
  "sheets": [
   {
    "file": "photo-20261203-173941.json",
@@ -2253,6 +2298,12 @@
    "file": "photo-20261204-205821.json",
    "label": "Photo: Sat AM prelims (host scans)",
    "uploaded": "2026-12-05T01:58:21+00:00",
+   "printed": null
+  },
+  {
+   "file": "photo-20261205-173844.json",
+   "label": "Photo: Sat 10U finals (deck photos)",
+   "uploaded": "2026-12-05T22:38:44+00:00",
    "printed": null
   },
   {
