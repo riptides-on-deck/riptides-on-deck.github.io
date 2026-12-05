@@ -393,7 +393,7 @@
       ? `· Updated ${esc(new Date(H.updated).toLocaleString(undefined, { weekday: "short", hour: "numeric", minute: "2-digit" }))}`
       : `· Estimated times`;
     $("#sheets-info").innerHTML = sheets.length
-      ? `<b>Heat sheets in:</b> ${sheets.map(s => esc(s.label)).join(" · ")}`
+      ? `<b>Heat sheets in:</b> ${[...new Set(sheets.map(s => s.label))].map(esc).join(" · ")}`
       : `Heats and lanes appear when the host posts heat sheets.`;
   }
   function render() {
