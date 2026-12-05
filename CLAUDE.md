@@ -122,6 +122,14 @@ The invite only gives pool-open times. The Riptides' own slot comes later, from 
 - A change replaces the entry; "cancel that" deletes it (the invite time comes back). app.js re-polls
   the file every 2 minutes, so open pages update without a reload.
 
+## Relay lineup changes (`meets/<slug>/relay-changes.json`, added 2026-12-05)
+The coach's relay lineups replace the psych sheet's: `{"relays": {"<event>": {"<letter>": ["First Last", ...]}},
+"source": "coach"}` — names spelled EXACTLY as on the psych sheet (ask/confirm when the coach's spelling differs), in
+the coach's order. app.js swaps the legs, moves the relay onto the new swimmers' plans and off the old ones, and labels
+it "Relay lineup from the coach"; re-polled every 2 minutes. A name it can't match leaves that relay unchanged
+(console warning) — so check the rendered page. **Tell the coach who is swapped out and wait for OK before pushing.**
+Pipeline never touches the file.
+
 ## Heat sheet photos from the deck (`scripts/photo_heats.py`, added 2026-12-02)
 The coach sends phone photos of heat sheets in THIS chat. A photo has no text layer, so Claude reads it.
 **Host PDF first:** if the host has posted the heat sheet PDF (event page), use that instead.

@@ -1,0 +1,13 @@
+{
+  "relays": {
+    "93": {
+      "A": ["Mallory Queen", "Kate Hoopes", "Devyn Scales", "Peyton Clarke"],
+      "B": ["Jayne Clark", "Devon Perkins", "Harper Klein", "Maddie Howes"]
+    },
+    "94": {
+      "A": ["Parker Allen", "Augustus Carpentier", "Nolan Cooper", "Remington Huffman"],
+      "B": ["Ben Gardner", "Jonny Giraudeau", "Riley Handy", "Tucker Sawyer"]
+    }
+  },
+  "source": "coach"
+}

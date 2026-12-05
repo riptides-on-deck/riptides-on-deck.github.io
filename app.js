@@ -6,6 +6,9 @@
                               pipeline never regenerates it. Replaces the invite's pool-open time where present.
                               Optional "days": {"<day>": {"shirt": "..."}} shows the day's shirt in every session
                               header that day; a session's "note" shows in its header too.)
+                           -> meets/<slug>/relay-changes.json (optional; the coach's relay lineups, which replace
+                              the psych sheet's: {"relays": {"<event>": {"<letter>": ["First Last", ...]}}}, names
+                              spelled as on the psych sheet. Claude writes it on request; never regenerated.)
    Rule: heats and lanes are shown ONLY when they come from a real heat sheet.
          Times of day are always labeled as estimates. */
 (() => {
@@ -16,7 +19,7 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch { } }
   };
 
-  let M = null, H = null, TW = null;  // meet data, heat-sheet data, team warm-up assignments
+  let M = null, H = null, TW = null, RC = null, PSYCH = null;  // meet data, heat-sheet data, team warm-up assignments
   const state = { mode: "swimmer", swimmer: "", day: null, teamTab: "schedule" };
 
   // ---------- formatting ----------
@@ -34,6 +37,26 @@
   const ev = n => M.events[String(n)];
   const needsCheckin = e => !M.checkin_events_match || new RegExp(M.checkin_events_match, "i").test(e.name);
   const RELAY_NOTE = "Relay lineup is from psych sheet; relay entries may change";
+  const COACH_NOTE = "Relay lineup from the coach";
+  // Coach's relay lineups (relay-changes.json) replace the psych sheet's legs, and each swimmer's relay list
+  // follows. Always rebuilt from the untouched psych data, so a changed or removed file is applied cleanly.
+  function applyRelayChanges() {
+    if (!PSYCH) PSYCH = JSON.parse(JSON.stringify({ relays: M.relays, swimmers: M.swimmers.map(s => s.relays) }));
+    M.relays = JSON.parse(JSON.stringify(PSYCH.relays));
+    M.swimmers.forEach((s, i) => { s.relays = JSON.parse(JSON.stringify(PSYCH.swimmers[i])); });
+    const byName = new Map(M.swimmers.map(s => [s.name.toLowerCase(), s]));
+    for (const [evn, letters] of Object.entries((RC && RC.relays) || {})) {
+      for (const [letter, names] of Object.entries(letters)) {
+        const rel = M.relays.find(r => r.event === +evn && r.relay === letter);
+        const sws = names.map(n => byName.get(n.toLowerCase()));
+        if (!rel || sws.some(x => !x)) { console.warn("relay-changes: can't apply", evn, letter, names); continue; }
+        for (const s of M.swimmers) s.relays = s.relays.filter(r => !(r.event === +evn && r.relay === letter));
+        for (const s of sws) s.relays.push({ event: +evn, relay: letter });
+        rel.legs = sws.map(s => ({ name: s.name, age: s.age, id: s.id }));
+        rel.coach = true;
+      }
+    }
+  }
   const checkinFor = it => (it.kind === "swim" && needsCheckin(it.e)) ? (M.meet.checkin[String(it.row.day)] || "") : "";
 
   // ---------- heat-sheet lookups (real data only) ----------
@@ -183,7 +206,7 @@
       const legs = it.rel.legs.map(l => esc(l.name)).join(", ");
       return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
         <div class="d">${esc(M.meet.team)} “${esc(it.rel.relay)}” relay · seed <b>${esc(it.rel.seed)}</b> (${ord(it.rel.rank)} of ${it.rel.of})</div>
-        <div class="d">${legs}</div><div class="relay-note">${RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div></div></div>`;
+        <div class="d">${legs}</div><div class="relay-note">${it.rel.coach ? COACH_NOTE : RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div></div></div>`;
     }
     if (it.kind === "final") {
       const fi = it, c = fi.cut;
@@ -293,7 +316,7 @@
           return `<div class="team-ev"><div class="h"><b>Ev ${num} · ${esc(shortEv(e.name))}</b><span>~${fmt(row.start)} est.</span></div><ul>${
             l.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
               const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
-              if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
+              if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${i.rel.coach ? COACH_NOTE : RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
               if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
               return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
             }).join("")}</ul></div>`;
@@ -428,6 +451,8 @@
     M = await getJSON(`meets/${slug}/meet.json`);
     try { H = await getJSON(`meets/${slug}/heats.json`); } catch { H = null; }
     try { TW = await getJSON(`meets/${slug}/team-warmups.json`); } catch { TW = null; }
+    try { RC = await getJSON(`meets/${slug}/relay-changes.json`); } catch { RC = null; }
+    applyRelayChanges();
     const m = M.meet;
     document.title = `VABR Riptides · Pool Deck · ${m.title}`;
     $("#meet-title").textContent = m.title;
@@ -448,6 +473,8 @@
     const poll = async () => {
       try { const n = await getJSON(`meets/${slug}/heats.json`); if (JSON.stringify(n) !== JSON.stringify(H)) { H = n; render(); } } catch { }
       try { const n = await getJSON(`meets/${slug}/team-warmups.json`); if (JSON.stringify(n) !== JSON.stringify(TW)) { TW = n; renderNotes(); render(); } } catch { }
+      let n = null; try { n = await getJSON(`meets/${slug}/relay-changes.json`); } catch { }
+      if (JSON.stringify(n) !== JSON.stringify(RC)) { RC = n; applyRelayChanges(); render(); }
     };
     setInterval(() => { if (!document.hidden) poll(); }, 120000);      // no network while the page is hidden
     setInterval(() => { if (!document.hidden) render(); }, 60000);     // Next up / "Today" follow the clock (no network)
