@@ -18,6 +18,8 @@ heat sheets must contain the team's swimmers, and the exact file must not alread
 host's print stamp, so a resent OLDER sheet can't overwrite a newer one (update_heats.py).
 
 Also (QA M9): any FAILED site run, or one that logged an ERROR, gets one push.
+Every push also leaves a card in Home Assistant's notification bell (one per message, with the link) that stays
+until cleared. Tapping the push opens the HA app; press-and-hold shows a button to the link (coach, 2026-12-05).
 
 Settings: ~/.config/riptides/watcher.json (see WATCHER_EXAMPLE below); password in a separate file,
 mode 600, never in this public repo. State: ~/.local/state/riptides-watcher/state.json.
@@ -88,7 +90,14 @@ class Notifier:
         log("NOTIFY", title, "|", message.replace("\n", " / "), "|", url or "")
         if self.dry:
             return
-        cmd = self.cmd + [title, message, "riptides_watcher", "--push-only"] + (["--url", url] if url else [])
+        # Push AND a card in HA's notification bell (coach, 2026-12-05: tapping the push opens the link and the
+        # text is gone). Each message gets its own card id so a new one never replaces an unread one; the card
+        # carries the link too. Cards stay until the coach clears them.
+        card_id = "riptides_" + datetime.datetime.now().strftime("%Y%m%d%H%M%S%f")
+        card = f"{datetime.datetime.now():%a %-I:%M %p} — {message}" + (f"\n\n[Open]({url})" if url else "")
+        # Tapping the push opens the HA app ("/"), where the bell shows the card; press-and-hold gives a button to
+        # the link itself (coach, 2026-12-05).
+        cmd = self.cmd + [title, card, card_id, "--url", "/"] + (["--button", "Open site" if "pooldeck" in url else "Open Claude", url] if url else [])
         try:  # a notification failure must never stop the watcher
             subprocess.run(cmd, timeout=90, env={**os.environ, "HA_NOTIFY_RETRIES": "3", "HA_NOTIFY_WAIT": "10"})
         except Exception as e:
