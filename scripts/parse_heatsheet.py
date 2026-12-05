@@ -31,7 +31,7 @@ RE_HEAT_FINAL = re.compile(r"^Heat\s+(\d+)\s+(?:(.+?)\s+)?([A-C])\s*-\s*Final\b(
 RE_HEAT_AGE = re.compile(r"^Heat\s+(\d+)\s+(\d+\s+Year\s+Olds?|.+?\s+Year\s+Olds?)\s+Finals?\b", re.I)
 # one-heat finals (10&U, 2026-12-04 3:28 PM sheets): "Heat 1 Finals Starts at 06:00 PM"
 RE_HEAT_ONE = re.compile(r"^Heat\s+(\d+)\s+Finals?\b(?!\s*\(|\s*-)", re.I)
-RE_LEGS = re.compile(r"^[A-Za-z][^\d]*,[^\d]*\s\d{1,2}(\s+[A-Za-z][^\d]*,[^\d]*\s\d{1,2})*$")  # relay leg names
+RE_LEGS = re.compile(r"^[A-Za-z][^\d]*,[^\d]*\s\d{1,2}(\s*[A-Za-z][^\d]*,[^\d]*\s\d{1,2})*$")  # relay leg names
 RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
 RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s*({TEAM})\s+({TIME})(?:\s+_+)?$")
 RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?$")
