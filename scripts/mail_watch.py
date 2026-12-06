@@ -9,7 +9,8 @@ For each NEW message in the inbox (read-only: nothing is marked read, moved or d
                                         mail without a PDF is ignored (newsletters, Google, spam)
   * allowlisted, meet PDF            -> committed to incoming/ in the bot's OWN clone, pushed, the
                                         GitHub Actions run is awaited, then one push with the result
-  * allowlisted, results / unknown   -> not published; push saying so
+  * allowlisted, results / unknown   -> not published; push saying so (a copier SCAN -- pages, no text -- says
+                                        "scanned picture, no text -- ask Claude to read it"; see photo_heats.py)
   * allowlisted, no PDF              -> push with sender, subject and the first lines (warm-up emails);
                                         tapping it opens the Claude app, where the coach says "post that"
 Gates before a PDF publishes: allowlisted sender, recognised by CONTENT (hytek.classify), psych and
@@ -208,6 +209,10 @@ def examine(repo, team, path):
     kind, start, end, name = hytek.classify(path)
     info = {"kind": kind, "start": start and start.isoformat(), "end": end and end.isoformat(),
             "name": name, "team_entries": None, "printed": hytek.printed_at(path)}
+    if kind == "unknown":  # a copier scan has pages but no text layer (Saturday/Sunday prelims, 12-05)
+        import pdfplumber
+        with pdfplumber.open(path) as pdf:
+            info["scan"] = bool(pdf.pages) and not any((pg.extract_text() or "").strip() for pg in pdf.pages)
     if kind == "heatsheet":
         info["team_entries"] = len(parse_heatsheet.team_view(parse_heatsheet.parse(path), team))
     elif kind == "psych":
@@ -355,7 +360,8 @@ def handle(cfg, team, msg, notify, hashes, dry):
                 held.append(f"{name}: unreadable PDF ({type(e).__name__})")
                 continue
             if info["kind"] in ("results", "unknown"):
-                held.append(f"{name}: {'results — not shown on the site yet' if info['kind'] == 'results' else 'not a meet document'}")
+                held.append(f"{name}: " + ("results — not shown on the site yet" if info["kind"] == "results" else
+                            "scanned picture, no text — ask Claude to read it" if info.get("scan") else "not a meet document"))
             elif info["kind"] in ("psych", "heatsheet") and not info["team_entries"]:
                 held.append(f"{name}: {info['kind']} with no {team} swimmers — not published")
             else:
