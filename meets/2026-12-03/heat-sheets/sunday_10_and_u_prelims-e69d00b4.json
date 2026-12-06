@@ -1,0 +1,4066 @@
+{
+ "host": "Christiansburg Aquatic Center - Site License",
+ "meet": "15th Annual Swim & Tri Speedo Winter Champs -",
+ "start": "12/3/2026",
+ "end": "12/6/2026",
+ "session": "Sun 10Under Session- Shallow End",
+ "events": [
+  {
+   "event": 121,
+   "name": "Girls 10 & Under 100 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Hobbins, Annabelle G",
+       "age": 7,
+       "team": "VABR-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Neel, Buckett B",
+       "age": 7,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Dameron, Molly E",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "White, Abigail N",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Wright, Charlotte",
+       "age": 8,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Gleason, Briar R",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 8,
+       "name": "Rainsford, Kyra M",
+       "age": 7,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 9,
+       "name": "Safrit, Hatleigh",
+       "age": 5,
+       "team": "CCA-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "01:20 PM"
+    },
+    {
+     "heat": 2,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Goodwin, Margaux R",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 2,
+       "name": "Johnson, Natalie",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Shuck, Pippa M",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "2:59.00"
+      },
+      {
+       "lane": 4,
+       "name": "Hadj Abderrahman, Maya A",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:30.57"
+      },
+      {
+       "lane": 5,
+       "name": "Thomas, Camryn R",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "2:19.64"
+      },
+      {
+       "lane": 6,
+       "name": "Hill, Rory E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:23.86"
+      },
+      {
+       "lane": 7,
+       "name": "Hawks, Ryleigh J",
+       "age": 8,
+       "team": "UN-VA",
+       "seed": "2:32.99"
+      },
+      {
+       "lane": 8,
+       "name": "Taflinger, Audrey E",
+       "age": 10,
+       "team": "LGSC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 9,
+       "name": "Bilbrey, Jaylyn I",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "01:23 PM"
+    },
+    {
+     "heat": 3,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Goodspeed, Grace",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "2:13.71"
+      },
+      {
+       "lane": 2,
+       "name": "Crutchley, Ella G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "2:10.27"
+      },
+      {
+       "lane": 3,
+       "name": "Jones, Bella H",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:09.00"
+      },
+      {
+       "lane": 4,
+       "name": "Rainsford, Ava A",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "2:06.90"
+      },
+      {
+       "lane": 5,
+       "name": "Hayes, Raelynn or Rae J",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:04.98"
+      },
+      {
+       "lane": 6,
+       "name": "Burkhardt, Avery L",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:05.72"
+      },
+      {
+       "lane": 7,
+       "name": "King, Kiersten G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "2:06.92"
+      },
+      {
+       "lane": 8,
+       "name": "Cagle, Kooper L",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "2:09.48"
+      },
+      {
+       "lane": 9,
+       "name": "Loera, Claire A",
+       "age": 7,
+       "team": "PWSC-VA",
+       "seed": "2:10.95"
+      }
+     ],
+     "start": "01:27 PM"
+    },
+    {
+     "heat": 4,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Overbeck, Charlotte H",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:59.04"
+      },
+      {
+       "lane": 2,
+       "name": "Knotts, Addy C",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:57.74"
+      },
+      {
+       "lane": 3,
+       "name": "Smith, Aaliyah B",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:55.99"
+      },
+      {
+       "lane": 4,
+       "name": "Lohman, Evelyn N",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:55.32"
+      },
+      {
+       "lane": 5,
+       "name": "Fantazier, Carly",
+       "age": 9,
+       "team": "LASO-VA",
+       "seed": "1:51.79"
+      },
+      {
+       "lane": 6,
+       "name": "Rasnick, Elliott",
+       "age": 7,
+       "team": "Barracudas-SE",
+       "seed": "1:54.59"
+      },
+      {
+       "lane": 7,
+       "name": "Weeks, Fin I",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:55.64"
+      },
+      {
+       "lane": 8,
+       "name": "Romero, Camila C",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:56.75"
+      },
+      {
+       "lane": 9,
+       "name": "Pitts-Wiley, Akuokor A",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:58.48"
+      }
+     ],
+     "start": "01:30 PM"
+    },
+    {
+     "heat": 5,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "LeButt, Evie R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:50.98"
+      },
+      {
+       "lane": 2,
+       "name": "Gravely, Harper L",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:50.31"
+      },
+      {
+       "lane": 3,
+       "name": "Edmonds, Ady R",
+       "age": 9,
+       "team": "Waves-VA",
+       "seed": "1:48.06"
+      },
+      {
+       "lane": 4,
+       "name": "Dargan, Hope J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:47.48"
+      },
+      {
+       "lane": 5,
+       "name": "Dietrich, Reid I",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:44.29"
+      },
+      {
+       "lane": 6,
+       "name": "Herman, Margaret O",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:44.69"
+      },
+      {
+       "lane": 7,
+       "name": "Carroll, Cadence",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:47.94"
+      },
+      {
+       "lane": 8,
+       "name": "Pitts-Wiley, Akwele L",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:49.93"
+      },
+      {
+       "lane": 9,
+       "name": "Kennon, Shiloh Fae N",
+       "age": 7,
+       "team": "ACAC-VA",
+       "seed": "1:50.63"
+      }
+     ],
+     "start": "01:32 PM"
+    },
+    {
+     "heat": 6,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ford, Kasey M",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "1:42.98"
+      },
+      {
+       "lane": 2,
+       "name": "Quinlan, Kahlan L",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:40.91"
+      },
+      {
+       "lane": 3,
+       "name": "Rumore, Charlotte S",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:40.19"
+      },
+      {
+       "lane": 4,
+       "name": "Melcher, Collins E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:39.39"
+      },
+      {
+       "lane": 5,
+       "name": "Loveday, Lizzy P",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "1:37.35"
+      },
+      {
+       "lane": 6,
+       "name": "Heale, Hadlie",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:38.78"
+      },
+      {
+       "lane": 7,
+       "name": "Parker, Sloane K",
+       "age": 8,
+       "team": "Barracudas-SE",
+       "seed": "1:39.77"
+      },
+      {
+       "lane": 8,
+       "name": "Wood, Ruby",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:40.37"
+      },
+      {
+       "lane": 9,
+       "name": "Evans, Eloise A",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:42.75"
+      }
+     ],
+     "start": "01:35 PM"
+    },
+    {
+     "heat": 7,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Strauss, Olivia G",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:37.09"
+      },
+      {
+       "lane": 2,
+       "name": "Morris, Payton M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:35.89"
+      },
+      {
+       "lane": 3,
+       "name": "Parker, Stella Kate K",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:34.33"
+      },
+      {
+       "lane": 4,
+       "name": "Barba, Jenica L",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:33.65"
+      },
+      {
+       "lane": 5,
+       "name": "Rolando, Hanley G",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:31.59"
+      },
+      {
+       "lane": 6,
+       "name": "Grempler, Madeline J",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:33.02"
+      },
+      {
+       "lane": 7,
+       "name": "Ishihara, Sena",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:34.23"
+      },
+      {
+       "lane": 8,
+       "name": "Bowman, Aubrey",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:34.55"
+      },
+      {
+       "lane": 9,
+       "name": "Cuomo, Faith C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:36.48"
+      }
+     ],
+     "start": "01:37 PM"
+    },
+    {
+     "heat": 8,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hobbins, Alaina L",
+       "age": 9,
+       "team": "VABR-VA",
+       "seed": "1:31.12"
+      },
+      {
+       "lane": 2,
+       "name": "Hill, Sawyer",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:29.87"
+      },
+      {
+       "lane": 3,
+       "name": "Wolfe, Reagan",
+       "age": 10,
+       "team": "Flyers-SE",
+       "seed": "1:26.88"
+      },
+      {
+       "lane": 4,
+       "name": "Davis, Kayla E",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:22.72"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:16.49"
+      },
+      {
+       "lane": 6,
+       "name": "Knight, Lucy A",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:22.16"
+      },
+      {
+       "lane": 7,
+       "name": "Powell, Callie M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:24.92"
+      },
+      {
+       "lane": 8,
+       "name": "Deacon, Maddie",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:28.31"
+      },
+      {
+       "lane": 9,
+       "name": "Toney, Landry K",
+       "age": 9,
+       "team": "Barracudas-SE",
+       "seed": "1:30.55"
+      }
+     ],
+     "start": "01:40 PM"
+    },
+    {
+     "heat": 9,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Moozhikkattu, Layla G",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:31.10"
+      },
+      {
+       "lane": 2,
+       "name": "Chen, Olivia",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:29.51"
+      },
+      {
+       "lane": 3,
+       "name": "Hernandez, Allison Y",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:26.02"
+      },
+      {
+       "lane": 4,
+       "name": "Goodwin, Noelle M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:22.70"
+      },
+      {
+       "lane": 5,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:16.38"
+      },
+      {
+       "lane": 6,
+       "name": "Stauder, Emerson M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:22.12"
+      },
+      {
+       "lane": 7,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:24.50"
+      },
+      {
+       "lane": 8,
+       "name": "Thompson, Alaina G",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:27.05"
+      },
+      {
+       "lane": 9,
+       "name": "Gill, McKenna J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:30.52"
+      }
+     ],
+     "start": "01:42 PM"
+    },
+    {
+     "heat": 10,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Kohlhofer, Isabel M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:30.75"
+      },
+      {
+       "lane": 2,
+       "name": "Davila, Vivian R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:29.50"
+      },
+      {
+       "lane": 3,
+       "name": "Lawrence, Abby E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:25.40"
+      },
+      {
+       "lane": 4,
+       "name": "Teng, Anna Y",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:22.21"
+      },
+      {
+       "lane": 5,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:15.60"
+      },
+      {
+       "lane": 6,
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:19.91"
+      },
+      {
+       "lane": 7,
+       "name": "Ford, Domenica E",
+       "age": 10,
+       "team": "VABR-VA",
+       "seed": "1:22.84"
+      },
+      {
+       "lane": 8,
+       "name": "Surpris, Sofiayn E",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:26.93"
+      },
+      {
+       "lane": 9,
+       "name": "Norkunas, Zoe M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:30.19"
+      }
+     ],
+     "start": "01:44 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 122,
+   "name": "Boys 10 & Under 100 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 4,
+       "name": "Gleason, Cyprus Q",
+       "age": 5,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Fischer, Brennan K",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Elder, Cortland C",
+       "age": 7,
+       "team": "CCA-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "01:47 PM"
+    },
+    {
+     "heat": 2,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Shin, Chaehun",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Harris, JT T",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Kim, Sean M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Elder, Quincy J",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Metz, Kile P",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Rumore, Max J",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 8,
+       "name": "Childrey, Caleb A",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "01:49 PM"
+    },
+    {
+     "heat": 3,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Clifton, Damien W",
+       "age": 8,
+       "team": "Barracudas-SE",
+       "seed": "2:58.00"
+      },
+      {
+       "lane": 2,
+       "name": "Gleason, Maverick T",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "2:16.61"
+      },
+      {
+       "lane": 3,
+       "name": "Hebron, Ethan M",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "2:10.98"
+      },
+      {
+       "lane": 4,
+       "name": "Surpris, Ethan I",
+       "age": 7,
+       "team": "FSC-MD",
+       "seed": "2:05.77"
+      },
+      {
+       "lane": 5,
+       "name": "Bevziuc, Daniel N",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "2:04.53"
+      },
+      {
+       "lane": 6,
+       "name": "Negley, Jacob W",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:04.65"
+      },
+      {
+       "lane": 7,
+       "name": "Fjallstrom-Hosack, Connall S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "2:06.83"
+      },
+      {
+       "lane": 8,
+       "name": "Tracey, AJ J",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:15.93"
+      },
+      {
+       "lane": 9,
+       "name": "Deacon, Jack",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "2:23.04"
+      }
+     ],
+     "start": "01:52 PM"
+    },
+    {
+     "heat": 4,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Lewis, Shane",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "2:04.31"
+      },
+      {
+       "lane": 2,
+       "name": "Nunley, Brandon",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:58.71"
+      },
+      {
+       "lane": 3,
+       "name": "Dancer, Phil M",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "1:57.92"
+      },
+      {
+       "lane": 4,
+       "name": "Safrit, Braxton B",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "1:54.48"
+      },
+      {
+       "lane": 5,
+       "name": "Fordyce, Lane L",
+       "age": 10,
+       "team": "ACAC-VA",
+       "seed": "1:54.27"
+      },
+      {
+       "lane": 6,
+       "name": "Dwyer, James L",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:54.29"
+      },
+      {
+       "lane": 7,
+       "name": "Turner, Cole",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:54.75"
+      },
+      {
+       "lane": 8,
+       "name": "Johnson, Michael",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "1:58.28"
+      },
+      {
+       "lane": 9,
+       "name": "Peng, Elliott Q",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:59.49"
+      }
+     ],
+     "start": "01:55 PM"
+    },
+    {
+     "heat": 5,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dwyer, Will C",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "1:52.89"
+      },
+      {
+       "lane": 2,
+       "name": "Kurek, Thomas J",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:49.22"
+      },
+      {
+       "lane": 3,
+       "name": "Sacre, Levi S",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:47.38"
+      },
+      {
+       "lane": 4,
+       "name": "Thornton, Luke P",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:45.78"
+      },
+      {
+       "lane": 5,
+       "name": "Jewitt, Nolan M",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:45.26"
+      },
+      {
+       "lane": 6,
+       "name": "FitzGerald, Alexander T",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:45.76"
+      },
+      {
+       "lane": 7,
+       "name": "Badgett, Ian F",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:46.35"
+      },
+      {
+       "lane": 8,
+       "name": "Kurek, Nik R",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:48.58"
+      },
+      {
+       "lane": 9,
+       "name": "Mobley, Ren A",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:51.98"
+      }
+     ],
+     "start": "01:58 PM"
+    },
+    {
+     "heat": 6,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Liu, Louie",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:44.77"
+      },
+      {
+       "lane": 2,
+       "name": "Burkhardt, George",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:43.80"
+      },
+      {
+       "lane": 3,
+       "name": "Sherman, Brendan D",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:42.09"
+      },
+      {
+       "lane": 4,
+       "name": "Matthiessen, Charlie",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:41.93"
+      },
+      {
+       "lane": 5,
+       "name": "Smith, Axel S",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "1:40.99"
+      },
+      {
+       "lane": 6,
+       "name": "Martin, Kole",
+       "age": 10,
+       "team": "YMST-VA",
+       "seed": "1:41.26"
+      },
+      {
+       "lane": 7,
+       "name": "Wu, Daniel",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:42.03"
+      },
+      {
+       "lane": 8,
+       "name": "Dargan, Levi",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:42.52"
+      },
+      {
+       "lane": 9,
+       "name": "Jensen, Ethan M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:44.31"
+      }
+     ],
+     "start": "02:01 PM"
+    },
+    {
+     "heat": 7,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Song, Oliver C",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:38.94"
+      },
+      {
+       "lane": 2,
+       "name": "Cox, Anderson T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:35.02"
+      },
+      {
+       "lane": 3,
+       "name": "Sellers, Dawson S",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:27.90"
+      },
+      {
+       "lane": 4,
+       "name": "Carpentier, Shepherd G",
+       "age": 10,
+       "team": "VABR-VA",
+       "seed": "1:22.19"
+      },
+      {
+       "lane": 5,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:15.75"
+      },
+      {
+       "lane": 6,
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:18.07"
+      },
+      {
+       "lane": 7,
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:25.20"
+      },
+      {
+       "lane": 8,
+       "name": "Calloway, Jaxon",
+       "age": 10,
+       "team": "YMST-VA",
+       "seed": "1:32.63"
+      },
+      {
+       "lane": 9,
+       "name": "Melson, Julian A",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:37.06"
+      }
+     ],
+     "start": "02:03 PM"
+    },
+    {
+     "heat": 8,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wright, Samuel",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:38.35"
+      },
+      {
+       "lane": 2,
+       "name": "Loera, Nolan J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:34.09"
+      },
+      {
+       "lane": 3,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:27.26"
+      },
+      {
+       "lane": 4,
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:20.33"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:15.22"
+      },
+      {
+       "lane": 6,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:17.91"
+      },
+      {
+       "lane": 7,
+       "name": "Diaz, Sebastian E",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:24.49"
+      },
+      {
+       "lane": 8,
+       "name": "Daley, Lukey D",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:32.29"
+      },
+      {
+       "lane": 9,
+       "name": "Mackey, Devin S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:36.08"
+      }
+     ],
+     "start": "02:06 PM"
+    },
+    {
+     "heat": 9,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Fischer, Clayton J",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:37.79"
+      },
+      {
+       "lane": 2,
+       "name": "Bevziuc, Michael K",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:32.74"
+      },
+      {
+       "lane": 3,
+       "name": "Segear, Ben C",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:26.62"
+      },
+      {
+       "lane": 4,
+       "name": "Guillen, Lucas M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:18.11"
+      },
+      {
+       "lane": 5,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:13.42"
+      },
+      {
+       "lane": 6,
+       "name": "Corridori, Keenan M",
+       "age": 10,
+       "team": "Gnbc Dolphins-MA",
+       "seed": "1:16.30"
+      },
+      {
+       "lane": 7,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:23.56"
+      },
+      {
+       "lane": 8,
+       "name": "Neel, Jace C",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:28.07"
+      },
+      {
+       "lane": 9,
+       "name": "Hebron, Christian D",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:35.39"
+      }
+     ],
+     "start": "02:08 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 125,
+   "name": "Girls 10 & Under 100 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Safrit, Hatleigh",
+       "age": 5,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Rainsford, Kyra M",
+       "age": 7,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "White, Abigail N",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Gleason, Briar R",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Flores, Ellie R",
+       "age": 6,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "02:10 PM"
+    },
+    {
+     "heat": 2,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Johnson, Natalie",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 2,
+       "name": "Jones, Bella H",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:30.98"
+      },
+      {
+       "lane": 3,
+       "name": "Hawks, Ryleigh J",
+       "age": 8,
+       "team": "UN-VA",
+       "seed": "2:12.31"
+      },
+      {
+       "lane": 4,
+       "name": "Clawson, Merritte H",
+       "age": 8,
+       "team": "SMAC-VA",
+       "seed": "2:10.78"
+      },
+      {
+       "lane": 5,
+       "name": "Hadj Abderrahman, Sofia Z",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:58.56"
+      },
+      {
+       "lane": 6,
+       "name": "Evans, Eloise A",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:59.83"
+      },
+      {
+       "lane": 7,
+       "name": "Shuck, Pippa M",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "2:11.93"
+      },
+      {
+       "lane": 8,
+       "name": "Hadj Abderrahman, Maya A",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:27.78"
+      },
+      {
+       "lane": 9,
+       "name": "Hayes, Raelynn or Rae J",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:31.14"
+      }
+     ],
+     "start": "02:13 PM",
+     "start_between": [
+      "02:10 PM",
+      "02:16 PM"
+     ]
+    },
+    {
+     "heat": 3,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hill, Rory E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:58.53"
+      },
+      {
+       "lane": 2,
+       "name": "Neel, Buckett B",
+       "age": 7,
+       "team": "LAC-VA",
+       "seed": "1:56.35"
+      },
+      {
+       "lane": 3,
+       "name": "Burkhardt, Avery L",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:52.01"
+      },
+      {
+       "lane": 4,
+       "name": "King, Kiersten G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "1:49.70"
+      },
+      {
+       "lane": 5,
+       "name": "Lohman, Evelyn N",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:48.42"
+      },
+      {
+       "lane": 6,
+       "name": "Thomas, Camryn R",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "1:49.03"
+      },
+      {
+       "lane": 7,
+       "name": "Romero, Camila C",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:50.43"
+      },
+      {
+       "lane": 8,
+       "name": "Wright, Isla",
+       "age": 6,
+       "team": "ACAC-VA",
+       "seed": "1:55.18"
+      },
+      {
+       "lane": 9,
+       "name": "Goodwin, Margaux R",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:56.56"
+      }
+     ],
+     "start": "02:16 PM"
+    },
+    {
+     "heat": 4,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Crutchley, Ella G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "1:47.68"
+      },
+      {
+       "lane": 2,
+       "name": "Taflinger, Audrey E",
+       "age": 10,
+       "team": "LGSC-VA",
+       "seed": "1:46.93"
+      },
+      {
+       "lane": 3,
+       "name": "Eldridge, Lilly Ann",
+       "age": 10,
+       "team": "Flyers-SE",
+       "seed": "1:46.61"
+      },
+      {
+       "lane": 4,
+       "name": "Weeks, Fin I",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:45.50"
+      },
+      {
+       "lane": 5,
+       "name": "Fantazier, Carly",
+       "age": 9,
+       "team": "LASO-VA",
+       "seed": "1:42.59"
+      },
+      {
+       "lane": 6,
+       "name": "Scianandre, Brooke E",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:43.26"
+      },
+      {
+       "lane": 7,
+       "name": "Loera, Claire A",
+       "age": 7,
+       "team": "PWSC-VA",
+       "seed": "1:46.10"
+      },
+      {
+       "lane": 8,
+       "name": "Goodspeed, Grace",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:46.68"
+      },
+      {
+       "lane": 9,
+       "name": "Cagle, Kooper L",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "1:47.05"
+      }
+     ],
+     "start": "02:18 PM"
+    },
+    {
+     "heat": 5,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Knotts, Addy C",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:42.34"
+      },
+      {
+       "lane": 2,
+       "name": "Quinlan, Kahlan L",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:41.07"
+      },
+      {
+       "lane": 3,
+       "name": "Rasnick, Elliott",
+       "age": 7,
+       "team": "Barracudas-SE",
+       "seed": "1:38.20"
+      },
+      {
+       "lane": 4,
+       "name": "Pitts-Wiley, Akuokor A",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:37.35"
+      },
+      {
+       "lane": 5,
+       "name": "Gravely, Harper L",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:35.62"
+      },
+      {
+       "lane": 6,
+       "name": "Dargan, Hope J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:36.75"
+      },
+      {
+       "lane": 7,
+       "name": "LeButt, Evie R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:37.55"
+      },
+      {
+       "lane": 8,
+       "name": "Smith, Aaliyah B",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:38.56"
+      },
+      {
+       "lane": 9,
+       "name": "Ford, Kasey M",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "1:41.90"
+      }
+     ],
+     "start": "02:20 PM"
+    },
+    {
+     "heat": 6,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rainsford, Ava A",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:35.03"
+      },
+      {
+       "lane": 2,
+       "name": "Wikramanayake, Emelie",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:33.96"
+      },
+      {
+       "lane": 3,
+       "name": "Dietrich, Reid I",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:32.45"
+      },
+      {
+       "lane": 4,
+       "name": "Herman, Margaret O",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:30.76"
+      },
+      {
+       "lane": 5,
+       "name": "Melcher, Collins E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:29.33"
+      },
+      {
+       "lane": 6,
+       "name": "Moozhikkattu, Layla G",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:29.43"
+      },
+      {
+       "lane": 7,
+       "name": "Loveday, Lizzy P",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "1:31.19"
+      },
+      {
+       "lane": 8,
+       "name": "Carroll, Cadence",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:33.08"
+      },
+      {
+       "lane": 9,
+       "name": "Kennon, Shiloh Fae N",
+       "age": 7,
+       "team": "ACAC-VA",
+       "seed": "1:34.86"
+      }
+     ],
+     "start": "02:23 PM"
+    },
+    {
+     "heat": 7,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wood, Ruby",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:28.77"
+      },
+      {
+       "lane": 2,
+       "name": "Bowman, Aubrey",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:27.49"
+      },
+      {
+       "lane": 3,
+       "name": "Kohlhofer, Isabel M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:26.61"
+      },
+      {
+       "lane": 4,
+       "name": "Ishihara, Sena",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:26.06"
+      },
+      {
+       "lane": 5,
+       "name": "Barba, Jenica L",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:25.76"
+      },
+      {
+       "lane": 6,
+       "name": "Hobbins, Alaina L",
+       "age": 9,
+       "team": "VABR-VA",
+       "seed": "1:26.05"
+      },
+      {
+       "lane": 7,
+       "name": "Throckmorton, Ember",
+       "age": 8,
+       "team": "Waves-VA",
+       "seed": "1:26.49"
+      },
+      {
+       "lane": 8,
+       "name": "Overbeck, Charlotte H",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:27.11"
+      },
+      {
+       "lane": 9,
+       "name": "Cuomo, Faith C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:27.84"
+      }
+     ],
+     "start": "02:25 PM"
+    },
+    {
+     "heat": 8,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Pitts-Wiley, Akwele L",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:24.97"
+      },
+      {
+       "lane": 2,
+       "name": "Rumore, Charlotte S",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:24.59"
+      },
+      {
+       "lane": 3,
+       "name": "Rolando, Hanley G",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:23.40"
+      },
+      {
+       "lane": 4,
+       "name": "Grempler, Madeline J",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:21.75"
+      },
+      {
+       "lane": 5,
+       "name": "Morris, Payton M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:20.15"
+      },
+      {
+       "lane": 6,
+       "name": "Parker, Sloane K",
+       "age": 8,
+       "team": "Barracudas-SE",
+       "seed": "1:21.51"
+      },
+      {
+       "lane": 7,
+       "name": "Davila, Vivian R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:22.37"
+      },
+      {
+       "lane": 8,
+       "name": "Edmonds, Ady R",
+       "age": 9,
+       "team": "Waves-VA",
+       "seed": "1:24.57"
+      },
+      {
+       "lane": 9,
+       "name": "Heale, Hadlie",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:24.70"
+      }
+     ],
+     "start": "02:27 PM"
+    },
+    {
+     "heat": 9,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Surpris, Sofiayn E",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:19.30"
+      },
+      {
+       "lane": 2,
+       "name": "Gill, McKenna J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:17.48"
+      },
+      {
+       "lane": 3,
+       "name": "Davis, Kayla E",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:13.96"
+      },
+      {
+       "lane": 4,
+       "name": "Ford, Domenica E",
+       "age": 10,
+       "team": "VABR-VA",
+       "seed": "1:12.57"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:08.83"
+      },
+      {
+       "lane": 6,
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:11.32"
+      },
+      {
+       "lane": 7,
+       "name": "Knight, Lucy A",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:13.40"
+      },
+      {
+       "lane": 8,
+       "name": "Goodwin, Noelle M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:14.79"
+      },
+      {
+       "lane": 9,
+       "name": "Thompson, Alaina G",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:19.04"
+      }
+     ],
+     "start": "02:29 PM"
+    },
+    {
+     "heat": 10,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Toney, Landry K",
+       "age": 9,
+       "team": "Barracudas-SE",
+       "seed": "1:19.29"
+      },
+      {
+       "lane": 2,
+       "name": "Deacon, Maddie",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:16.81"
+      },
+      {
+       "lane": 3,
+       "name": "Harris, Charlotte R",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:13.95"
+      },
+      {
+       "lane": 4,
+       "name": "Hill, Sawyer",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:12.56"
+      },
+      {
+       "lane": 5,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:07.41"
+      },
+      {
+       "lane": 6,
+       "name": "Norkunas, Zoe M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:10.80"
+      },
+      {
+       "lane": 7,
+       "name": "Wolfe, Reagan",
+       "age": 10,
+       "team": "Flyers-SE",
+       "seed": "1:13.40"
+      },
+      {
+       "lane": 8,
+       "name": "Teng, Anna Y",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:14.31"
+      },
+      {
+       "lane": 9,
+       "name": "Lawrence, Abby E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:18.53"
+      }
+     ],
+     "start": "02:30 PM"
+    },
+    {
+     "heat": 11,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Powell, Callie M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:19.25"
+      },
+      {
+       "lane": 2,
+       "name": "Strauss, Olivia G",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:15.80"
+      },
+      {
+       "lane": 3,
+       "name": "Parker, Stella Kate K",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:13.90"
+      },
+      {
+       "lane": 4,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:11.59"
+      },
+      {
+       "lane": 5,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:03.82"
+      },
+      {
+       "lane": 6,
+       "name": "Stauder, Emerson M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:09.29"
+      },
+      {
+       "lane": 7,
+       "name": "Ouzts, Charlotte C",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:13.32"
+      },
+      {
+       "lane": 8,
+       "name": "Hernandez, Allison Y",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:14.17"
+      },
+      {
+       "lane": 9,
+       "name": "Chen, Olivia",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:17.91"
+      }
+     ],
+     "start": "02:32 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 126,
+   "name": "Boys 10 & Under 100 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 4,
+       "name": "Gleason, Cyprus Q",
+       "age": 5,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Harris, Paul J",
+       "age": 6,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Daley, Henry J",
+       "age": 6,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "02:34 PM"
+    },
+    {
+     "heat": 2,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Elder, Cortland C",
+       "age": 7,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Rumore, Max J",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Elder, Quincy J",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Salamanca, Bastian M",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Singh, Avi",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Harris, JT T",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 8,
+       "name": "Fischer, Brennan K",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "02:36 PM"
+    },
+    {
+     "heat": 3,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Miller, Greyson C",
+       "age": 7,
+       "team": "CCA-VA",
+       "seed": "2:27.08"
+      },
+      {
+       "lane": 2,
+       "name": "Kim, Sean M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "2:08.50"
+      },
+      {
+       "lane": 3,
+       "name": "Negley, Jacob W",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "1:58.64"
+      },
+      {
+       "lane": 4,
+       "name": "Hebron, Ethan M",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "1:52.49"
+      },
+      {
+       "lane": 5,
+       "name": "Fjallstrom-Hosack, Connall S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:49.80"
+      },
+      {
+       "lane": 6,
+       "name": "Dwyer, Will C",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "1:51.08"
+      },
+      {
+       "lane": 7,
+       "name": "Nunley, Brandon",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:55.02"
+      },
+      {
+       "lane": 8,
+       "name": "Clifton, Damien W",
+       "age": 8,
+       "team": "Barracudas-SE",
+       "seed": "2:04.38"
+      },
+      {
+       "lane": 9,
+       "name": "Tracey, AJ J",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:13.94"
+      }
+     ],
+     "start": "02:38 PM"
+    },
+    {
+     "heat": 4,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mobley, Ren A",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:49.28"
+      },
+      {
+       "lane": 2,
+       "name": "Johnson, Michael",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "1:45.80"
+      },
+      {
+       "lane": 3,
+       "name": "Dargan, Levi",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:45.25"
+      },
+      {
+       "lane": 4,
+       "name": "Dancer, Phil M",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "1:44.22"
+      },
+      {
+       "lane": 5,
+       "name": "Eldridge, Jackson",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:40.48"
+      },
+      {
+       "lane": 6,
+       "name": "Bevziuc, Daniel N",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "1:43.93"
+      },
+      {
+       "lane": 7,
+       "name": "Surpris, Ethan I",
+       "age": 7,
+       "team": "FSC-MD",
+       "seed": "1:44.65"
+      },
+      {
+       "lane": 8,
+       "name": "Gleason, Maverick T",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:45.64"
+      },
+      {
+       "lane": 9,
+       "name": "Deacon, Jack",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "1:46.27"
+      }
+     ],
+     "start": "02:41 PM"
+    },
+    {
+     "heat": 5,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Peng, Elliott Q",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:39.83"
+      },
+      {
+       "lane": 2,
+       "name": "Badgett, Ian F",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:38.44"
+      },
+      {
+       "lane": 3,
+       "name": "Dwyer, James L",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:35.40"
+      },
+      {
+       "lane": 4,
+       "name": "Eldridge, David",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:34.25"
+      },
+      {
+       "lane": 5,
+       "name": "Jewitt, Nolan M",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:33.69"
+      },
+      {
+       "lane": 6,
+       "name": "Fordyce, Lane L",
+       "age": 10,
+       "team": "ACAC-VA",
+       "seed": "1:33.99"
+      },
+      {
+       "lane": 7,
+       "name": "Safrit, Braxton B",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "1:34.44"
+      },
+      {
+       "lane": 8,
+       "name": "Shin, Chaehun",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:36.74"
+      },
+      {
+       "lane": 9,
+       "name": "Childrey, Caleb A",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "1:39.11"
+      }
+     ],
+     "start": "02:44 PM"
+    },
+    {
+     "heat": 6,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Song, Oliver C",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:32.57"
+      },
+      {
+       "lane": 2,
+       "name": "Mackey, Devin S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:30.52"
+      },
+      {
+       "lane": 3,
+       "name": "FitzGerald, Alexander T",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:28.45"
+      },
+      {
+       "lane": 4,
+       "name": "Matthiessen, Charlie",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:27.81"
+      },
+      {
+       "lane": 5,
+       "name": "Liu, Louie",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:27.48"
+      },
+      {
+       "lane": 6,
+       "name": "Thornton, Luke P",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:27.66"
+      },
+      {
+       "lane": 7,
+       "name": "Turner, Cole",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:28.04"
+      },
+      {
+       "lane": 8,
+       "name": "Melson, Julian A",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:29.82"
+      },
+      {
+       "lane": 9,
+       "name": "Kurek, Nik R",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:32.08"
+      }
+     ],
+     "start": "02:46 PM"
+    },
+    {
+     "heat": 7,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Calloway, Jaxon",
+       "age": 10,
+       "team": "YMST-VA",
+       "seed": "1:27.33"
+      },
+      {
+       "lane": 2,
+       "name": "Wright, Samuel",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:25.68"
+      },
+      {
+       "lane": 3,
+       "name": "Sherman, Brendan D",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:23.56"
+      },
+      {
+       "lane": 4,
+       "name": "Sellers, Dawson S",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:23.19"
+      },
+      {
+       "lane": 5,
+       "name": "Jensen, Ethan M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:22.03"
+      },
+      {
+       "lane": 6,
+       "name": "Burkhardt, George",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:22.47"
+      },
+      {
+       "lane": 7,
+       "name": "Wu, Daniel",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:23.32"
+      },
+      {
+       "lane": 8,
+       "name": "Sacre, Levi S",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:24.52"
+      },
+      {
+       "lane": 9,
+       "name": "Kurek, Thomas J",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:26.88"
+      }
+     ],
+     "start": "02:48 PM"
+    },
+    {
+     "heat": 8,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Martin, Kole",
+       "age": 10,
+       "team": "YMST-VA",
+       "seed": "1:21.50"
+      },
+      {
+       "lane": 2,
+       "name": "Hebron, Christian D",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:18.09"
+      },
+      {
+       "lane": 3,
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:13.08"
+      },
+      {
+       "lane": 4,
+       "name": "Corridori, Keenan M",
+       "age": 10,
+       "team": "Gnbc Dolphins-MA",
+       "seed": "1:09.56"
+      },
+      {
+       "lane": 5,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:05.24"
+      },
+      {
+       "lane": 6,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:06.41"
+      },
+      {
+       "lane": 7,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:11.61"
+      },
+      {
+       "lane": 8,
+       "name": "Lewis, Shane",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "1:15.81"
+      },
+      {
+       "lane": 9,
+       "name": "Throckmorton, Oakley",
+       "age": 9,
+       "team": "Waves-VA",
+       "seed": "1:18.92"
+      }
+     ],
+     "start": "02:50 PM"
+    },
+    {
+     "heat": 9,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Loera, Nolan J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:21.47"
+      },
+      {
+       "lane": 2,
+       "name": "Fischer, Clayton J",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:17.00"
+      },
+      {
+       "lane": 3,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:12.75"
+      },
+      {
+       "lane": 4,
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:09.38"
+      },
+      {
+       "lane": 5,
+       "name": "Kessel, Reid S",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:04.30"
+      },
+      {
+       "lane": 6,
+       "name": "Guillen, Lucas M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:05.66"
+      },
+      {
+       "lane": 7,
+       "name": "Cox, Anderson T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:11.41"
+      },
+      {
+       "lane": 8,
+       "name": "Bevziuc, Michael K",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:14.86"
+      },
+      {
+       "lane": 9,
+       "name": "Segear, Ben C",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:18.88"
+      }
+     ],
+     "start": "02:52 PM"
+    },
+    {
+     "heat": 10,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Neel, Jace C",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:19.37"
+      },
+      {
+       "lane": 2,
+       "name": "Moyer, Samuel C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:16.77"
+      },
+      {
+       "lane": 3,
+       "name": "Smith, Axel S",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "1:11.86"
+      },
+      {
+       "lane": 4,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:08.82"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:02.21"
+      },
+      {
+       "lane": 6,
+       "name": "Sebera, Silas R",
+       "age": 10,
+       "team": "LGSC-VA",
+       "seed": "1:05.44"
+      },
+      {
+       "lane": 7,
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:09.89"
+      },
+      {
+       "lane": 8,
+       "name": "Diaz, Sebastian E",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:14.23"
+      },
+      {
+       "lane": 9,
+       "name": "Daley, Lukey D",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:18.76"
+      }
+     ],
+     "start": "02:54 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 129,
+   "name": "Girls 10 & Under 100 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Wright, Isla",
+       "age": 6,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Hayes, Raelynn or Rae J",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Romero, Camila C",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Bilbrey, Jaylyn I",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Johnson, Natalie",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Hadj Abderrahman, Maya A",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 8,
+       "name": "Neel, Buckett B",
+       "age": 7,
+       "team": "LAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "02:55 PM"
+    },
+    {
+     "heat": 2,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hawks, Ryleigh J",
+       "age": 8,
+       "team": "UN-VA",
+       "seed": "2:52.99"
+      },
+      {
+       "lane": 2,
+       "name": "Thomas, Camryn R",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "2:22.29"
+      },
+      {
+       "lane": 3,
+       "name": "Burkhardt, Avery L",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:15.80"
+      },
+      {
+       "lane": 4,
+       "name": "Weeks, Fin I",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "2:07.97"
+      },
+      {
+       "lane": 5,
+       "name": "King, Kiersten G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "2:05.74"
+      },
+      {
+       "lane": 6,
+       "name": "Cagle, Kooper L",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "2:07.10"
+      },
+      {
+       "lane": 7,
+       "name": "Goodspeed, Grace",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "2:09.43"
+      },
+      {
+       "lane": 8,
+       "name": "Hadj Abderrahman, Sofia Z",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "2:22.23"
+      },
+      {
+       "lane": 9,
+       "name": "Gleason, Briar R",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "2:26.49"
+      }
+     ],
+     "start": "02:58 PM"
+    },
+    {
+     "heat": 3,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Crutchley, Ella G",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "2:05.21"
+      },
+      {
+       "lane": 2,
+       "name": "Hill, Rory E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "2:00.80"
+      },
+      {
+       "lane": 3,
+       "name": "Taflinger, Audrey E",
+       "age": 10,
+       "team": "LGSC-VA",
+       "seed": "1:59.69"
+      },
+      {
+       "lane": 4,
+       "name": "Wikramanayake, Emelie",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:57.82"
+      },
+      {
+       "lane": 5,
+       "name": "Loveday, Lizzy P",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "1:56.55"
+      },
+      {
+       "lane": 6,
+       "name": "Lohman, Evelyn N",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:57.75"
+      },
+      {
+       "lane": 7,
+       "name": "Throckmorton, Ember",
+       "age": 8,
+       "team": "Waves-VA",
+       "seed": "1:59.02"
+      },
+      {
+       "lane": 8,
+       "name": "Dameron, Molly E",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "2:00.27"
+      },
+      {
+       "lane": 9,
+       "name": "Ford, Kasey M",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "2:00.99"
+      }
+     ],
+     "start": "03:01 PM"
+    },
+    {
+     "heat": 4,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Melcher, Collins E",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:56.48"
+      },
+      {
+       "lane": 2,
+       "name": "LeButt, Evie R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:56.32"
+      },
+      {
+       "lane": 3,
+       "name": "Scianandre, Brooke E",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:52.67"
+      },
+      {
+       "lane": 4,
+       "name": "Loera, Claire A",
+       "age": 7,
+       "team": "PWSC-VA",
+       "seed": "1:50.55"
+      },
+      {
+       "lane": 5,
+       "name": "Eldridge, Lilly Ann",
+       "age": 10,
+       "team": "Flyers-SE",
+       "seed": "1:50.25"
+      },
+      {
+       "lane": 6,
+       "name": "White, Abigail N",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:50.54"
+      },
+      {
+       "lane": 7,
+       "name": "Smith, Aaliyah B",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:50.84"
+      },
+      {
+       "lane": 8,
+       "name": "Fantazier, Carly",
+       "age": 9,
+       "team": "LASO-VA",
+       "seed": "1:54.74"
+      },
+      {
+       "lane": 9,
+       "name": "Rainsford, Ava A",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:56.41"
+      }
+     ],
+     "start": "03:04 PM"
+    },
+    {
+     "heat": 5,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rasnick, Elliott",
+       "age": 7,
+       "team": "Barracudas-SE",
+       "seed": "1:49.88"
+      },
+      {
+       "lane": 2,
+       "name": "Gravely, Harper L",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:49.41"
+      },
+      {
+       "lane": 3,
+       "name": "Carroll, Cadence",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:46.54"
+      },
+      {
+       "lane": 4,
+       "name": "Dargan, Hope J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:42.78"
+      },
+      {
+       "lane": 5,
+       "name": "Rumore, Charlotte S",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:41.46"
+      },
+      {
+       "lane": 6,
+       "name": "Dietrich, Reid I",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:41.83"
+      },
+      {
+       "lane": 7,
+       "name": "Pitts-Wiley, Akuokor A",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:44.61"
+      },
+      {
+       "lane": 8,
+       "name": "Moozhikkattu, Layla G",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:46.59"
+      },
+      {
+       "lane": 9,
+       "name": "Kennon, Shiloh Fae N",
+       "age": 7,
+       "team": "ACAC-VA",
+       "seed": "1:49.68"
+      }
+     ],
+     "start": "03:06 PM"
+    },
+    {
+     "heat": 6,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Herman, Margaret O",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:41.31"
+      },
+      {
+       "lane": 2,
+       "name": "Barba, Jenica L",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:40.81"
+      },
+      {
+       "lane": 3,
+       "name": "Pitts-Wiley, Akwele L",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:38.92"
+      },
+      {
+       "lane": 4,
+       "name": "Surpris, Sofiayn E",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:37.65"
+      },
+      {
+       "lane": 5,
+       "name": "Heale, Hadlie",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:36.42"
+      },
+      {
+       "lane": 6,
+       "name": "Ishihara, Sena",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:36.64"
+      },
+      {
+       "lane": 7,
+       "name": "Quinlan, Kahlan L",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:38.60"
+      },
+      {
+       "lane": 8,
+       "name": "Overbeck, Charlotte H",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:39.49"
+      },
+      {
+       "lane": 9,
+       "name": "Wood, Ruby",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:40.82"
+      }
+     ],
+     "start": "03:08 PM"
+    },
+    {
+     "heat": 7,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rolando, Hanley G",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:35.99"
+      },
+      {
+       "lane": 2,
+       "name": "Grempler, Madeline J",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:34.91"
+      },
+      {
+       "lane": 3,
+       "name": "Wright, Charlotte",
+       "age": 8,
+       "team": "ACAC-VA",
+       "seed": "1:34.58"
+      },
+      {
+       "lane": 4,
+       "name": "Thompson, Alaina G",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:33.10"
+      },
+      {
+       "lane": 5,
+       "name": "Morris, Payton M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:32.26"
+      },
+      {
+       "lane": 6,
+       "name": "Davila, Vivian R",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:33.03"
+      },
+      {
+       "lane": 7,
+       "name": "Bowman, Aubrey",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:33.24"
+      },
+      {
+       "lane": 8,
+       "name": "Hobbins, Alaina L",
+       "age": 9,
+       "team": "VABR-VA",
+       "seed": "1:34.83"
+      },
+      {
+       "lane": 9,
+       "name": "Cuomo, Faith C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:35.86"
+      }
+     ],
+     "start": "03:11 PM"
+    },
+    {
+     "heat": 8,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Parker, Sloane K",
+       "age": 8,
+       "team": "Barracudas-SE",
+       "seed": "1:32.02"
+      },
+      {
+       "lane": 2,
+       "name": "Lawrence, Abby E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:27.96"
+      },
+      {
+       "lane": 3,
+       "name": "Neel, Allie E",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:24.35"
+      },
+      {
+       "lane": 4,
+       "name": "Goodwin, Noelle M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:22.40"
+      },
+      {
+       "lane": 5,
+       "name": "Thompson, Ellie M",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:17.86"
+      },
+      {
+       "lane": 6,
+       "name": "Harris, Charlotte R",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:21.15"
+      },
+      {
+       "lane": 7,
+       "name": "Powell, Callie M",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:23.99"
+      },
+      {
+       "lane": 8,
+       "name": "Strauss, Olivia G",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:25.76"
+      },
+      {
+       "lane": 9,
+       "name": "Toney, Landry K",
+       "age": 9,
+       "team": "Barracudas-SE",
+       "seed": "1:30.80"
+      }
+     ],
+     "start": "03:13 PM"
+    },
+    {
+     "heat": 9,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Chen, Olivia",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:31.26"
+      },
+      {
+       "lane": 2,
+       "name": "Parker, Stella Kate K",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:27.20"
+      },
+      {
+       "lane": 3,
+       "name": "Teng, Anna Y",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:24.33"
+      },
+      {
+       "lane": 4,
+       "name": "Wolfe, Reagan",
+       "age": 10,
+       "team": "Flyers-SE",
+       "seed": "1:21.86"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, Yoyo",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:17.38"
+      },
+      {
+       "lane": 6,
+       "name": "Stauder, Emerson M",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:21.01"
+      },
+      {
+       "lane": 7,
+       "name": "Ouzts, Charlotte C",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:23.52"
+      },
+      {
+       "lane": 8,
+       "name": "Ford, Domenica E",
+       "age": 10,
+       "team": "VABR-VA",
+       "seed": "1:25.72"
+      },
+      {
+       "lane": 9,
+       "name": "Davis, Kayla E",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:29.00"
+      }
+     ],
+     "start": "03:15 PM"
+    },
+    {
+     "heat": 10,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hill, Sawyer",
+       "age": 10,
+       "team": "Barracudas-SE",
+       "seed": "1:30.91"
+      },
+      {
+       "lane": 2,
+       "name": "Deacon, Maddie",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:26.02"
+      },
+      {
+       "lane": 3,
+       "name": "Hernandez, Allison Y",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:24.11"
+      },
+      {
+       "lane": 4,
+       "name": "Norkunas, Zoe M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:21.30"
+      },
+      {
+       "lane": 5,
+       "name": "White, Amelia J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:12.59"
+      },
+      {
+       "lane": 6,
+       "name": "Tinnell, Hadley G",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:20.83"
+      },
+      {
+       "lane": 7,
+       "name": "Gill, McKenna J",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:22.49"
+      },
+      {
+       "lane": 8,
+       "name": "Knight, Lucy A",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:25.13"
+      },
+      {
+       "lane": 9,
+       "name": "Kohlhofer, Isabel M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:28.04"
+      }
+     ],
+     "start": "03:17 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 130,
+   "name": "Boys 10 & Under 100 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Daley, Henry J",
+       "age": 6,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Miller, Greyson C",
+       "age": 7,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Elder, Cortland C",
+       "age": 7,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Surpris, Ethan I",
+       "age": 7,
+       "team": "FSC-MD",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Bevziuc, Daniel N",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "03:19 PM"
+    },
+    {
+     "heat": 2,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Shin, Chaehun",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 2,
+       "name": "Dancer, Phil M",
+       "age": 8,
+       "team": "FSC-MD",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Harris, JT T",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Johnson, Michael",
+       "age": 10,
+       "team": "LASO-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 5,
+       "name": "Fordyce, Lane L",
+       "age": 10,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 6,
+       "name": "Salamanca, Bastian M",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 7,
+       "name": "Sacre, Levi S",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 8,
+       "name": "Fjallstrom-Hosack, Connall S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 9,
+       "name": "Fischer, Brennan K",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "NT"
+      }
+     ],
+     "start": "03:21 PM"
+    },
+    {
+     "heat": 3,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Elder, Quincy J",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "NT"
+      },
+      {
+       "lane": 2,
+       "name": "Singh, Avi",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "2:23.16"
+      },
+      {
+       "lane": 3,
+       "name": "Deacon, Jack",
+       "age": 7,
+       "team": "FIRE-VA",
+       "seed": "2:11.99"
+      },
+      {
+       "lane": 4,
+       "name": "Hebron, Ethan M",
+       "age": 6,
+       "team": "PWSC-VA",
+       "seed": "2:06.11"
+      },
+      {
+       "lane": 5,
+       "name": "Dwyer, Will C",
+       "age": 8,
+       "team": "PWSC-VA",
+       "seed": "1:59.91"
+      },
+      {
+       "lane": 6,
+       "name": "Safrit, Braxton B",
+       "age": 10,
+       "team": "CCA-VA",
+       "seed": "2:04.58"
+      },
+      {
+       "lane": 7,
+       "name": "Mobley, Ren A",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "2:07.43"
+      },
+      {
+       "lane": 8,
+       "name": "Negley, Jacob W",
+       "age": 8,
+       "team": "CCA-VA",
+       "seed": "2:16.00"
+      },
+      {
+       "lane": 9,
+       "name": "Gleason, Maverick T",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "2:42.47"
+      }
+     ],
+     "start": "03:23 PM"
+    },
+    {
+     "heat": 4,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Metz, Kile P",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:59.25"
+      },
+      {
+       "lane": 2,
+       "name": "Childrey, Caleb A",
+       "age": 8,
+       "team": "LAC-VA",
+       "seed": "1:53.90"
+      },
+      {
+       "lane": 3,
+       "name": "Nunley, Brandon",
+       "age": 8,
+       "team": "YMST-VA",
+       "seed": "1:51.28"
+      },
+      {
+       "lane": 4,
+       "name": "Melson, Julian A",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:48.25"
+      },
+      {
+       "lane": 5,
+       "name": "Eldridge, Jackson",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:45.91"
+      },
+      {
+       "lane": 6,
+       "name": "Kurek, Nik R",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:47.22"
+      },
+      {
+       "lane": 7,
+       "name": "Dwyer, James L",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:49.63"
+      },
+      {
+       "lane": 8,
+       "name": "Jewitt, Nolan M",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:51.32"
+      },
+      {
+       "lane": 9,
+       "name": "Peng, Elliott Q",
+       "age": 8,
+       "team": "HOKI-VA",
+       "seed": "1:54.28"
+      }
+     ],
+     "start": "03:26 PM"
+    },
+    {
+     "heat": 5,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dargan, Levi",
+       "age": 9,
+       "team": "UN-VA",
+       "seed": "1:45.64"
+      },
+      {
+       "lane": 2,
+       "name": "Kurek, Thomas J",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:44.62"
+      },
+      {
+       "lane": 3,
+       "name": "Mackey, Devin S",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:41.94"
+      },
+      {
+       "lane": 4,
+       "name": "Wu, Daniel",
+       "age": 8,
+       "team": "FIRE-VA",
+       "seed": "1:40.29"
+      },
+      {
+       "lane": 5,
+       "name": "Jensen, Ethan M",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:37.70"
+      },
+      {
+       "lane": 6,
+       "name": "Eldridge, David",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:39.44"
+      },
+      {
+       "lane": 7,
+       "name": "Kim, Sean M",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:40.98"
+      },
+      {
+       "lane": 8,
+       "name": "Martin, Kole",
+       "age": 10,
+       "team": "YMST-VA",
+       "seed": "1:43.20"
+      },
+      {
+       "lane": 9,
+       "name": "Sherman, Brendan D",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:45.59"
+      }
+     ],
+     "start": "03:29 PM"
+    },
+    {
+     "heat": 6,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Matthiessen, Charlie",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:37.25"
+      },
+      {
+       "lane": 2,
+       "name": "Turner, Cole",
+       "age": 9,
+       "team": "CCA-VA",
+       "seed": "1:36.06"
+      },
+      {
+       "lane": 3,
+       "name": "Thornton, Luke P",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:35.70"
+      },
+      {
+       "lane": 4,
+       "name": "Fischer, Clayton J",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:35.31"
+      },
+      {
+       "lane": 5,
+       "name": "Loera, Nolan J",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:34.53"
+      },
+      {
+       "lane": 6,
+       "name": "Burkhardt, George",
+       "age": 9,
+       "team": "FIRE-VA",
+       "seed": "1:35.02"
+      },
+      {
+       "lane": 7,
+       "name": "FitzGerald, Alexander T",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:35.65"
+      },
+      {
+       "lane": 8,
+       "name": "Wright, Samuel",
+       "age": 8,
+       "team": "Flyers-SE",
+       "seed": "1:35.75"
+      },
+      {
+       "lane": 9,
+       "name": "Song, Oliver C",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:36.68"
+      }
+     ],
+     "start": "03:31 PM"
+    },
+    {
+     "heat": 7,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Segear, Ben C",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:32.93"
+      },
+      {
+       "lane": 2,
+       "name": "Earl, Arden S",
+       "age": 10,
+       "team": "LAC-VA",
+       "seed": "1:29.30"
+      },
+      {
+       "lane": 3,
+       "name": "Tanner, Keaton J",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:25.72"
+      },
+      {
+       "lane": 4,
+       "name": "Pickeral, Theo D",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:19.24"
+      },
+      {
+       "lane": 5,
+       "name": "Guillen, Lucas M",
+       "age": 9,
+       "team": "757-VA",
+       "seed": "1:14.00"
+      },
+      {
+       "lane": 6,
+       "name": "Snyder, Seth E",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:16.89"
+      },
+      {
+       "lane": 7,
+       "name": "Smith, Axel S",
+       "age": 10,
+       "team": "UN-VA",
+       "seed": "1:21.46"
+      },
+      {
+       "lane": 8,
+       "name": "Hamilton, Ronan H",
+       "age": 8,
+       "team": "757-VA",
+       "seed": "1:27.25"
+      },
+      {
+       "lane": 9,
+       "name": "Lewis, Shane",
+       "age": 9,
+       "team": "SMAC-NC",
+       "seed": "1:31.55"
+      }
+     ],
+     "start": "03:33 PM"
+    },
+    {
+     "heat": 8,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Liu, Louie",
+       "age": 9,
+       "team": "HOKI-VA",
+       "seed": "1:32.28"
+      },
+      {
+       "lane": 2,
+       "name": "Throckmorton, Oakley",
+       "age": 9,
+       "team": "Waves-VA",
+       "seed": "1:28.98"
+      },
+      {
+       "lane": 3,
+       "name": "Moyer, Samuel C",
+       "age": 10,
+       "team": "SMAC-VA",
+       "seed": "1:24.59"
+      },
+      {
+       "lane": 4,
+       "name": "Corridori, Keenan M",
+       "age": 10,
+       "team": "Gnbc Dolphins-MA",
+       "seed": "1:18.94"
+      },
+      {
+       "lane": 5,
+       "name": "Kessel, Reid S",
+       "age": 10,
+       "team": "757-VA",
+       "seed": "1:12.83"
+      },
+      {
+       "lane": 6,
+       "name": "Carpentier, Shepherd G",
+       "age": 10,
+       "team": "VABR-VA",
+       "seed": "1:16.57"
+      },
+      {
+       "lane": 7,
+       "name": "Cox, Anderson T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:20.98"
+      },
+      {
+       "lane": 8,
+       "name": "Diaz, Sebastian E",
+       "age": 10,
+       "team": "HOKI-VA",
+       "seed": "1:27.25"
+      },
+      {
+       "lane": 9,
+       "name": "Sellers, Dawson S",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:31.24"
+      }
+     ],
+     "start": "03:35 PM"
+    },
+    {
+     "heat": 9,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Neel, Jace C",
+       "age": 9,
+       "team": "LAC-VA",
+       "seed": "1:31.95"
+      },
+      {
+       "lane": 2,
+       "name": "Daley, Lukey D",
+       "age": 9,
+       "team": "ACAC-VA",
+       "seed": "1:28.76"
+      },
+      {
+       "lane": 3,
+       "name": "Bevziuc, Michael K",
+       "age": 9,
+       "team": "PWSC-VA",
+       "seed": "1:22.60"
+      },
+      {
+       "lane": 4,
+       "name": "Herman, Nathaniel T",
+       "age": 10,
+       "team": "FIRE-VA",
+       "seed": "1:17.77"
+      },
+      {
+       "lane": 5,
+       "name": "Selvaggi, Nick T",
+       "age": 10,
+       "team": "FSC-MD",
+       "seed": "1:12.14"
+      },
+      {
+       "lane": 6,
+       "name": "Sebera, Silas R",
+       "age": 10,
+       "team": "LGSC-VA",
+       "seed": "1:15.39"
+      },
+      {
+       "lane": 7,
+       "name": "Lucariello, Nolan P",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:20.65"
+      },
+      {
+       "lane": 8,
+       "name": "Bird, Charlie H",
+       "age": 9,
+       "team": "FSC-MD",
+       "seed": "1:26.50"
+      },
+      {
+       "lane": 9,
+       "name": "Hebron, Christian D",
+       "age": 10,
+       "team": "PWSC-VA",
+       "seed": "1:29.47"
+      }
+     ],
+     "start": "03:37 PM"
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": [],
+ "printed": "2026-12-05T19:28",
+ "uploaded": "2026-12-06T00:50:20+00:00",
+ "label": "Sun 10Under Session- Shallow End",
+ "file": "sunday_10_and_u_prelims-e69d00b4.pdf"
+}
