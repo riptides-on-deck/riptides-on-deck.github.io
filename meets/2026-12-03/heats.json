@@ -732,6 +732,528 @@
    "sheet": "Photo: Sat AM prelims (host scans)",
    "partial": true
   },
+  "95": {
+   "of": 2,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 2,
+     "lane": 6,
+     "start": "8:59 AM",
+     "of": 2
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "96": {
+   "of": 3,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 2,
+     "lane": 4,
+     "start": "9:05 AM",
+     "of": 3
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "99": {
+   "of": 10,
+   "entries": {
+    "VABR|harper|eliza|13": {
+     "heat": 6,
+     "lane": 6,
+     "start": "9:30 AM",
+     "of": 10
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "100": {
+   "of": 11,
+   "entries": {
+    "VABR|rau|nick|13": {
+     "heat": 5,
+     "lane": 7,
+     "start": "9:45 AM",
+     "of": 11
+    },
+    "VABR|carpentier|augustus|13": {
+     "heat": 6,
+     "lane": 1,
+     "start": "9:47 AM",
+     "of": 11
+    },
+    "VABR|cooper|nolan|13": {
+     "heat": 6,
+     "lane": 4,
+     "start": "9:47 AM",
+     "of": 11
+    },
+    "VABR|huffman|remington|13": {
+     "heat": 7,
+     "lane": 3,
+     "start": "9:48 AM",
+     "of": 11
+    },
+    "VABR|allen|parker|14": {
+     "heat": 9,
+     "lane": 2,
+     "start": "9:51 AM",
+     "of": 11
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "102": {
+   "of": 10,
+   "entries": {
+    "VABR|giraudeau|jonny|16": {
+     "heat": 3,
+     "lane": 5,
+     "start": "9:59 AM",
+     "of": 10
+    },
+    "VABR|king|lucas|16": {
+     "heat": 4,
+     "lane": 4,
+     "start": "10:00 AM",
+     "of": 10
+    },
+    "VABR|james|garrison|17": {
+     "heat": 5,
+     "lane": 3,
+     "start": "10:02 AM",
+     "of": 10
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "104": {
+   "of": 5,
+   "entries": {
+    "VABR|rau|nick|13": {
+     "heat": 2,
+     "lane": 9,
+     "start": "10:33 AM",
+     "of": 5
+    },
+    "VABR|huffman|remington|13": {
+     "heat": 3,
+     "lane": 8,
+     "start": "10:37 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "108": {
+   "of": 5,
+   "entries": {
+    "VABR|cooper|nolan|13": {
+     "heat": 3,
+     "lane": 7,
+     "start": "11:31 AM",
+     "of": 5
+    },
+    "VABR|rau|nick|13": {
+     "heat": 5,
+     "lane": 9,
+     "start": "11:38 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "111": {
+   "of": 9,
+   "entries": {
+    "VABR|harper|eliza|13": {
+     "heat": 5,
+     "lane": 1,
+     "start": "11:58 AM",
+     "of": 9
+    },
+    "VABR|queen|mallory|13": {
+     "heat": 7,
+     "lane": 4,
+     "start": "12:01 PM",
+     "of": 9
+    },
+    "VABR|stephenson|eva|14": {
+     "heat": 8,
+     "lane": 5,
+     "start": "12:02 PM",
+     "of": 9
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "112": {
+   "of": 10,
+   "entries": {
+    "VABR|cooper|nolan|13": {
+     "heat": 4,
+     "lane": 7,
+     "start": "12:07 PM"
+    },
+    "VABR|carpentier|augustus|13": {
+     "heat": 6,
+     "lane": 3,
+     "start": "12:10 PM",
+     "of": 10
+    },
+    "VABR|huffman|remington|13": {
+     "heat": 6,
+     "lane": 5,
+     "start": "12:10 PM",
+     "of": 10
+    },
+    "VABR|queen|oliver|13": {
+     "heat": 9,
+     "lane": 6,
+     "start": "12:13 PM",
+     "of": 10
+    },
+    "VABR|allen|parker|14": {
+     "heat": 9,
+     "lane": 7,
+     "start": "12:13 PM",
+     "of": 10
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "114": {
+   "of": 8,
+   "entries": {
+    "VABR|giraudeau|jonny|16": {
+     "heat": 3,
+     "lane": 1,
+     "start": "12:17 PM",
+     "of": 8
+    },
+    "VABR|james|garrison|17": {
+     "heat": 8,
+     "lane": 1,
+     "start": "12:22 PM",
+     "of": 8
+    },
+    "VABR|king|lucas|16": {
+     "heat": 8,
+     "lane": 9,
+     "start": "12:22 PM",
+     "of": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "117": {
+   "of": 3,
+   "entries": {
+    "VABR|schnetzler|blake|12": {
+     "heat": 2,
+     "lane": 6,
+     "start": "9:00 AM",
+     "of": 3
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "119": {
+   "of": 9,
+   "entries": {
+    "VABR|lawrence|cameryn|12": {
+     "heat": 2,
+     "lane": 4,
+     "start": "9:21 AM",
+     "of": 9
+    },
+    "VABR|lindberg|mackenzie|12": {
+     "heat": 5,
+     "lane": 2,
+     "start": "9:25 AM",
+     "of": 9
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 7,
+     "lane": 5,
+     "start": "9:27 AM",
+     "of": 9
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "120": {
+   "of": 6,
+   "entries": {
+    "VABR|galyen|clark|11": {
+     "heat": 3,
+     "lane": 2,
+     "start": "9:33 AM",
+     "of": 6
+    },
+    "VABR|huffman|barrett|11": {
+     "heat": 3,
+     "lane": 8,
+     "start": "9:33 AM",
+     "of": 6
+    },
+    "VABR|grish|aidan|11": {
+     "heat": 5,
+     "lane": 5,
+     "start": "9:35 AM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "101": {
+   "of": 14,
+   "entries": {
+    "VABR|ward|gracie|15": {
+     "heat": 5,
+     "lane": 7,
+     "start": "9:44 AM",
+     "of": 14
+    },
+    "VABR|klein|harper|15": {
+     "heat": 8,
+     "lane": 4,
+     "start": "9:48 AM"
+    },
+    "VABR|harper|norah|16": {
+     "heat": 8,
+     "lane": 6,
+     "start": "9:48 AM"
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "123": {
+   "of": 7,
+   "entries": {
+    "VABR|lawrence|cameryn|12": {
+     "heat": 3,
+     "lane": 7,
+     "start": "10:04 AM",
+     "of": 7
+    },
+    "VABR|lindberg|mackenzie|12": {
+     "heat": 7,
+     "lane": 1,
+     "start": "10:13 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "124": {
+   "of": 5,
+   "entries": {
+    "VABR|borloz|henry|11": {
+     "heat": 4,
+     "lane": 9,
+     "start": "10:23 AM",
+     "of": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "105": {
+   "of": 6,
+   "entries": {
+    "VABR|ward|gracie|15": {
+     "heat": 1,
+     "lane": 3,
+     "start": "10:27 AM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "127": {
+   "of": 9,
+   "entries": {
+    "VABR|lawrence|cameryn|12": {
+     "heat": 3,
+     "lane": 1,
+     "start": "10:52 AM",
+     "of": 9
+    },
+    "VABR|schnetzler|blake|12": {
+     "heat": 6,
+     "lane": 2,
+     "start": "10:57 AM"
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 9,
+     "lane": 4,
+     "start": "11:02 AM",
+     "of": 9
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "128": {
+   "of": 7,
+   "entries": {
+    "VABR|borloz|henry|11": {
+     "heat": 3,
+     "lane": 6,
+     "start": "11:08 AM",
+     "of": 7
+    },
+    "VABR|galyen|clark|11": {
+     "heat": 4,
+     "lane": 3,
+     "start": "11:09 AM",
+     "of": 7
+    },
+    "VABR|huffman|barrett|11": {
+     "heat": 4,
+     "lane": 9,
+     "start": "11:09 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "109": {
+   "of": 7,
+   "entries": {
+    "VABR|harper|norah|16": {
+     "heat": 3,
+     "lane": 3,
+     "start": "11:24 AM",
+     "of": 7
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "131": {
+   "of": 8,
+   "entries": {
+    "VABR|schnetzler|blake|12": {
+     "heat": 4,
+     "lane": 6,
+     "start": "11:47 AM",
+     "of": 8
+    },
+    "VABR|lindberg|mackenzie|12": {
+     "heat": 5,
+     "lane": 8,
+     "start": "11:49 AM",
+     "of": 8
+    },
+    "VABR|honaker|shae|11": {
+     "heat": 8,
+     "lane": 6,
+     "start": "11:54 AM",
+     "of": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "132": {
+   "of": 6,
+   "entries": {
+    "VABR|borloz|henry|11": {
+     "heat": 1,
+     "lane": 3,
+     "start": "11:56 AM",
+     "of": 6
+    },
+    "VABR|galyen|clark|11": {
+     "heat": 3,
+     "lane": 2,
+     "start": "12:01 PM",
+     "of": 6
+    },
+    "VABR|grish|aidan|11": {
+     "heat": 4,
+     "lane": 5,
+     "start": "12:03 PM",
+     "of": 6
+    },
+    "VABR|huffman|barrett|11": {
+     "heat": 6,
+     "lane": 1,
+     "start": "12:07 PM",
+     "of": 6
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
+  "113": {
+   "of": 11,
+   "entries": {
+    "VABR|ward|gracie|15": {
+     "heat": 3,
+     "lane": 2,
+     "start": "12:11 PM",
+     "of": 11
+    },
+    "VABR|harper|norah|16": {
+     "heat": 5,
+     "lane": 1,
+     "start": "12:13 PM",
+     "of": 11
+    },
+    "VABR|klein|harper|15": {
+     "heat": 6,
+     "lane": 4,
+     "start": "12:14 PM",
+     "of": 11
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sun AM prelims (host scans)",
+   "partial": true
+  },
   "11": {
    "of": 6,
    "entries": {
@@ -2396,7 +2918,7 @@
    "sheet": "Saturday Finals Boys Pool Deep End"
   }
  },
- "updated": "2026-12-06T00:50:20+00:00",
+ "updated": "2026-12-06T03:44:52+00:00",
  "sheets": [
   {
    "file": "photo-20261203-173941.json",
@@ -2414,6 +2936,12 @@
    "file": "photo-20261205-173844.json",
    "label": "Photo: Sat 10U finals (deck photos)",
    "uploaded": "2026-12-05T22:38:44+00:00",
+   "printed": null
+  },
+  {
+   "file": "photo-20261205-224452.json",
+   "label": "Photo: Sun AM prelims (host scans)",
+   "uploaded": "2026-12-06T03:44:52+00:00",
    "printed": null
   },
   {
