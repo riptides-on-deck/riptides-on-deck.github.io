@@ -2916,9 +2916,302 @@
    "entries": {},
    "alternates": {},
    "sheet": "Saturday Finals Boys Pool Deep End"
+  },
+  "96": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "98": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "100": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "102": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "104": {
+   "of": null,
+   "entries": {
+    "VABR|huffman|remington|13": {
+     "heat": 1,
+     "lane": 5,
+     "start": "05:12 PM",
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "106": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "108": {
+   "of": null,
+   "entries": {
+    "VABR|rau|nick|13": {
+     "heat": 1,
+     "lane": 1,
+     "start": "05:37 PM",
+     "final": "B",
+     "group": null
+    },
+    "VABR|cooper|nolan|13": {
+     "heat": 1,
+     "lane": 7,
+     "start": "05:37 PM",
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "110": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "112": {
+   "of": null,
+   "entries": {
+    "VABR|allen|parker|14": {
+     "heat": 1,
+     "lane": 4,
+     "start": "06:02 PM",
+     "final": "B",
+     "group": null
+    },
+    "VABR|queen|oliver|13": {
+     "heat": 2,
+     "lane": 8,
+     "start": "06:04 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "114": {
+   "of": null,
+   "entries": {
+    "VABR|king|lucas|16": {
+     "heat": 1,
+     "lane": 7,
+     "start": "06:06 PM",
+     "final": "C",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "118": {
+   "of": 2,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "120": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "04:51 PM",
+     "final": "A",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "124": {
+   "of": 2,
+   "entries": {},
+   "alternates": {
+    "VABR|borloz|henry|11": 1
+   },
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "128": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "132": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "05:57 PM",
+     "final": "A",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {
+    "VABR|huffman|barrett|11": 2
+   },
+   "sheet": "Sunday Finals: Boys Pool Deep End"
+  },
+  "95": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "97": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "99": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "101": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "103": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "105": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "107": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "109": {
+   "of": null,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "111": {
+   "of": null,
+   "entries": {
+    "VABR|stephenson|eva|14": {
+     "heat": 2,
+     "lane": 5,
+     "start": "06:08 PM",
+     "final": "A",
+     "group": null
+    },
+    "VABR|queen|mallory|13": {
+     "heat": 2,
+     "lane": 8,
+     "start": "06:08 PM",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "113": {
+   "of": null,
+   "entries": {
+    "VABR|klein|harper|15": {
+     "heat": 1,
+     "lane": 9,
+     "start": "06:10 PM",
+     "final": "C",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "117": {
+   "of": 3,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "119": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "04:52 PM",
+     "final": "A",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "123": {
+   "of": 2,
+   "entries": {},
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "127": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "05:35 PM",
+     "final": "A",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
+  },
+  "131": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 5,
+     "start": "06:00 PM",
+     "final": "A",
+     "group": "11 Year Olds"
+    }
+   },
+   "alternates": {},
+   "sheet": "Sunday Finals: Girls Pool- Shallow End"
   }
  },
- "updated": "2026-12-06T03:44:52+00:00",
+ "updated": "2026-12-06T19:00:25+00:00",
  "sheets": [
   {
    "file": "photo-20261203-173941.json",
@@ -3021,6 +3314,18 @@
    "label": "Sun 10Under Session- Shallow End",
    "uploaded": "2026-12-06T00:50:20+00:00",
    "printed": "2026-12-05T19:28"
+  },
+  {
+   "file": "sunday_finals_post_11_and_over_prelims-bb02011e.pdf",
+   "label": "Sunday Finals: Boys Pool Deep End",
+   "uploaded": "2026-12-06T19:00:24+00:00",
+   "printed": "2026-12-06T13:56"
+  },
+  {
+   "file": "sunday_finals_post_11_and_over_prelims_boys-b808c7b4.pdf",
+   "label": "Sunday Finals: Girls Pool- Shallow End",
+   "uploaded": "2026-12-06T19:00:25+00:00",
+   "printed": "2026-12-06T13:57"
   }
  ]
 }
