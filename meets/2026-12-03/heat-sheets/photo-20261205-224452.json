@@ -1,0 +1,937 @@
+{
+ "source": "photo",
+ "session": "Photo \u00b7 Prelims",
+ "label": "Photo: Sun AM prelims (host scans)",
+ "printed": null,
+ "uploaded": "2026-12-06T03:44:52+00:00",
+ "file": "photo-20261205-224452.json",
+ "events": [
+  {
+   "event": 95,
+   "name": "Girls 13-14 200 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Mallory",
+       "age": 13,
+       "lane": 6
+      }
+     ],
+     "start": "8:59 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 96,
+   "name": "Boys 13-14 200 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 3,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Oliver",
+       "age": 13,
+       "lane": 4
+      }
+     ],
+     "start": "9:05 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 99,
+   "name": "Girls 13-14 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 6,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Harper, Eliza",
+       "age": 13,
+       "lane": 6
+      }
+     ],
+     "start": "9:30 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 100,
+   "name": "Boys 13-14 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 5,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Rau, Nick",
+       "age": 13,
+       "lane": 7
+      }
+     ],
+     "start": "9:45 AM"
+    },
+    {
+     "heat": 6,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Carpentier, Augustus",
+       "age": 13,
+       "lane": 1
+      },
+      {
+       "team": "VABR",
+       "name": "Cooper, Nolan",
+       "age": 13,
+       "lane": 4
+      }
+     ],
+     "start": "9:47 AM"
+    },
+    {
+     "heat": 7,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Huffman, Remington",
+       "age": 13,
+       "lane": 3
+      }
+     ],
+     "start": "9:48 AM"
+    },
+    {
+     "heat": 9,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Allen, Parker",
+       "age": 14,
+       "lane": 2
+      }
+     ],
+     "start": "9:51 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 102,
+   "name": "Boys 15 & Over 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Giraudeau, Jonny",
+       "age": 16,
+       "lane": 5
+      }
+     ],
+     "start": "9:59 AM"
+    },
+    {
+     "heat": 4,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "King, Lucas",
+       "age": 16,
+       "lane": 4
+      }
+     ],
+     "start": "10:00 AM"
+    },
+    {
+     "heat": 5,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "James, Garrison",
+       "age": 17,
+       "lane": 3
+      }
+     ],
+     "start": "10:02 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 104,
+   "name": "Boys 13-14 200 Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 5,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Rau, Nick",
+       "age": 13,
+       "lane": 9
+      }
+     ],
+     "start": "10:33 AM"
+    },
+    {
+     "heat": 3,
+     "of": 5,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Huffman, Remington",
+       "age": 13,
+       "lane": 8
+      }
+     ],
+     "start": "10:37 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 108,
+   "name": "Boys 13-14 200 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 5,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Cooper, Nolan",
+       "age": 13,
+       "lane": 7
+      }
+     ],
+     "start": "11:31 AM"
+    },
+    {
+     "heat": 5,
+     "of": 5,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Rau, Nick",
+       "age": 13,
+       "lane": 9
+      }
+     ],
+     "start": "11:38 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 111,
+   "name": "Girls 13-14 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 5,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Harper, Eliza",
+       "age": 13,
+       "lane": 1
+      }
+     ],
+     "start": "11:58 AM"
+    },
+    {
+     "heat": 7,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Mallory",
+       "age": 13,
+       "lane": 4
+      }
+     ],
+     "start": "12:01 PM"
+    },
+    {
+     "heat": 8,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Stephenson, Eva",
+       "age": 14,
+       "lane": 5
+      }
+     ],
+     "start": "12:02 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 112,
+   "name": "Boys 13-14 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 4,
+     "of": null,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Cooper, Nolan",
+       "age": 13,
+       "lane": 7
+      }
+     ],
+     "start": "12:07 PM"
+    },
+    {
+     "heat": 6,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Carpentier, Augustus",
+       "age": 13,
+       "lane": 3
+      },
+      {
+       "team": "VABR",
+       "name": "Huffman, Remington",
+       "age": 13,
+       "lane": 5
+      }
+     ],
+     "start": "12:10 PM"
+    },
+    {
+     "heat": 9,
+     "of": 10,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Oliver",
+       "age": 13,
+       "lane": 6
+      },
+      {
+       "team": "VABR",
+       "name": "Allen, Parker",
+       "age": 14,
+       "lane": 7
+      }
+     ],
+     "start": "12:13 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 114,
+   "name": "Boys 15 & Over 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 8,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Giraudeau, Jonny",
+       "age": 16,
+       "lane": 1
+      }
+     ],
+     "start": "12:17 PM"
+    },
+    {
+     "heat": 8,
+     "of": 8,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "James, Garrison",
+       "age": 17,
+       "lane": 1
+      },
+      {
+       "team": "VABR",
+       "name": "King, Lucas",
+       "age": 16,
+       "lane": 9
+      }
+     ],
+     "start": "12:22 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 117,
+   "name": "Girls 11-12 200 Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 3,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Schnetzler, Blake",
+       "age": 12,
+       "lane": 6
+      }
+     ],
+     "start": "9:00 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 119,
+   "name": "Girls 11-12 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lawrence, Cameryn",
+       "age": 12,
+       "lane": 4
+      }
+     ],
+     "start": "9:21 AM"
+    },
+    {
+     "heat": 5,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lindberg, Mackenzie",
+       "age": 12,
+       "lane": 2
+      }
+     ],
+     "start": "9:25 AM"
+    },
+    {
+     "heat": 7,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Honaker, Shae",
+       "age": 11,
+       "lane": 5
+      }
+     ],
+     "start": "9:27 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 120,
+   "name": "Boys 11-12 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Galyen, Clark",
+       "age": 11,
+       "lane": 2
+      },
+      {
+       "team": "VABR",
+       "name": "Huffman, Barrett",
+       "age": 11,
+       "lane": 8
+      }
+     ],
+     "start": "9:33 AM"
+    },
+    {
+     "heat": 5,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Grish, Aidan",
+       "age": 11,
+       "lane": 5
+      }
+     ],
+     "start": "9:35 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 101,
+   "name": "Girls 15 & Over 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 5,
+     "of": 14,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Ward, Gracie",
+       "age": 15,
+       "lane": 7
+      }
+     ],
+     "start": "9:44 AM"
+    },
+    {
+     "heat": 8,
+     "of": null,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Klein, Harper",
+       "age": 15,
+       "lane": 4
+      },
+      {
+       "team": "VABR",
+       "name": "Harper, Norah",
+       "age": 16,
+       "lane": 6
+      }
+     ],
+     "start": "9:48 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 123,
+   "name": "Girls 11-12 100 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 7,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lawrence, Cameryn",
+       "age": 12,
+       "lane": 7
+      }
+     ],
+     "start": "10:04 AM"
+    },
+    {
+     "heat": 7,
+     "of": 7,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lindberg, Mackenzie",
+       "age": 12,
+       "lane": 1
+      }
+     ],
+     "start": "10:13 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 124,
+   "name": "Boys 11-12 100 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 4,
+     "of": 5,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Borloz, Henry",
+       "age": 11,
+       "lane": 9
+      }
+     ],
+     "start": "10:23 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 105,
+   "name": "Girls 15 & Over 200 Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Ward, Gracie",
+       "age": 15,
+       "lane": 3
+      }
+     ],
+     "start": "10:27 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 127,
+   "name": "Girls 11-12 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lawrence, Cameryn",
+       "age": 12,
+       "lane": 1
+      }
+     ],
+     "start": "10:52 AM"
+    },
+    {
+     "heat": 6,
+     "of": null,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Schnetzler, Blake",
+       "age": 12,
+       "lane": 2
+      }
+     ],
+     "start": "10:57 AM"
+    },
+    {
+     "heat": 9,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Honaker, Shae",
+       "age": 11,
+       "lane": 4
+      }
+     ],
+     "start": "11:02 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 128,
+   "name": "Boys 11-12 100 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 7,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Borloz, Henry",
+       "age": 11,
+       "lane": 6
+      }
+     ],
+     "start": "11:08 AM"
+    },
+    {
+     "heat": 4,
+     "of": 7,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Galyen, Clark",
+       "age": 11,
+       "lane": 3
+      },
+      {
+       "team": "VABR",
+       "name": "Huffman, Barrett",
+       "age": 11,
+       "lane": 9
+      }
+     ],
+     "start": "11:09 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 109,
+   "name": "Girls 15 & Over 200 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 7,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Harper, Norah",
+       "age": 16,
+       "lane": 3
+      }
+     ],
+     "start": "11:24 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 131,
+   "name": "Girls 11-12 100 IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 4,
+     "of": 8,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Schnetzler, Blake",
+       "age": 12,
+       "lane": 6
+      }
+     ],
+     "start": "11:47 AM"
+    },
+    {
+     "heat": 5,
+     "of": 8,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Lindberg, Mackenzie",
+       "age": 12,
+       "lane": 8
+      }
+     ],
+     "start": "11:49 AM"
+    },
+    {
+     "heat": 8,
+     "of": 8,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Honaker, Shae",
+       "age": 11,
+       "lane": 6
+      }
+     ],
+     "start": "11:54 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 132,
+   "name": "Boys 11-12 100 IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Borloz, Henry",
+       "age": 11,
+       "lane": 3
+      }
+     ],
+     "start": "11:56 AM"
+    },
+    {
+     "heat": 3,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Galyen, Clark",
+       "age": 11,
+       "lane": 2
+      }
+     ],
+     "start": "12:01 PM"
+    },
+    {
+     "heat": 4,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Grish, Aidan",
+       "age": 11,
+       "lane": 5
+      }
+     ],
+     "start": "12:03 PM"
+    },
+    {
+     "heat": 6,
+     "of": 6,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Huffman, Barrett",
+       "age": 11,
+       "lane": 1
+      }
+     ],
+     "start": "12:07 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 113,
+   "name": "Girls 15 & Over 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Ward, Gracie",
+       "age": 15,
+       "lane": 2
+      }
+     ],
+     "start": "12:11 PM"
+    },
+    {
+     "heat": 5,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Harper, Norah",
+       "age": 16,
+       "lane": 1
+      }
+     ],
+     "start": "12:13 PM"
+    },
+    {
+     "heat": 6,
+     "of": 11,
+     "round": "Prelims",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Klein, Harper",
+       "age": 15,
+       "lane": 4
+      }
+     ],
+     "start": "12:14 PM"
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": []
+}
