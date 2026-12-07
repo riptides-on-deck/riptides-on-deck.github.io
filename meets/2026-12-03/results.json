@@ -852,7 +852,7 @@
   {
    "event": 34,
    "event_name": "Boys 10 & Under 50 Yard Backstroke",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 7,
    "tie": false,
@@ -933,7 +933,7 @@
   {
    "event": 35,
    "event_name": "Girls 11 Year Olds 200 Yard Freestyle",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 1,
    "tie": false,
@@ -1043,7 +1043,7 @@
   {
    "event": 37,
    "event_name": "Girls 10 & Under 200 Yard Freestyle",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 9,
    "tie": false,
@@ -1122,7 +1122,7 @@
   {
    "event": 39,
    "event_name": "Girls 11 Year Olds 100 Yard Butterfly",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 2,
    "tie": false,
@@ -1179,7 +1179,7 @@
   {
    "event": 42,
    "event_name": "Boys 10 & Under 100 Yard Butterfly",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 5,
    "tie": false,
@@ -1213,7 +1213,7 @@
   {
    "event": 43,
    "event_name": "Girls 11 Year Olds 50 Yard Breaststroke",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 1,
    "tie": false,
@@ -1347,7 +1347,7 @@
   {
    "event": 46,
    "event_name": "Boys 10 & Under 50 Yard Breaststroke",
-   "round": "timed",
+   "round": "finals",
    "final": null,
    "place": 7,
    "tie": false,
