@@ -335,7 +335,7 @@
     html += `<section class="block">${bests.map(({ n, all, best }) => {
       const e = ev(n), en = sw.entries.find(x => x.event === n);
       const rows = [...all].sort((a, b) => (a.round === "finals") - (b.round === "finals"));
-      return `<div class="row"><div class="t"><b class="rt">${best ? esc(best.time) : "—"}</b><small>${best && all.filter(r => r.time).length > 1 ? roundName(best) : ""}</small></div><div><h3>Ev ${n} · ${esc(shortEv(e.name))}</h3>
+      return `<div class="row"><div class="t"><b class="rt">${best ? esc(best.time) : "—"}</b><small>${best && best.round !== "timed" ? roundName(best) : ""}</small></div><div><h3>Ev ${n} · ${esc(shortEv(e.name))}</h3>
         ${rows.map(r => resLine(r, false)).join("")}
         <div class="d">Seed <b>${esc(en?.seed || "NT")}</b>${best && best.drop != null ? ` · <b class="${best.drop < 0 ? "gap-in" : best.drop > 0 ? "gap-out" : ""}">${best.drop < 0 ? "−" : best.drop > 0 ? "+" : "±"}${Math.abs(best.drop).toFixed(2)} s</b>` : ""}</div>
         ${best ? `<div class="tags">${newCutPills(best, all)}${(best.cuts_met || []).filter(l => !(best.new_cuts || []).some(c => c.label === l)).map(l => ` <span class="pill cut">✓ ${esc(l)}</span>`).join("")}</div>` : ""}</div></div>`;
