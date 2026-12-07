@@ -117,6 +117,12 @@ def build(meet_dir, team):
     standards = build_meet.load_standards(meet_dir.parent.parent, meet["meet"].get("course"))
     sw_by = {s["id"]: s for s in meet["swimmers"]}
     data = parse(pdf, team)
+    # single-age finals ("Event 35 Girls 11 Year Olds ...") print no "A - Final" heading: a "timed" swim in an
+    # event that also has a prelims swim is that event's final
+    pre = {(s["key"], s["event"]) for s in data["swims"] if s["round"] == "prelims"}
+    for s in data["swims"]:
+        if s["round"] == "timed" and (s["key"], s["event"]) in pre:
+            s["round"] = "finals"
     missing = []
     for s in data["swims"]:
         sw = sw_by.get(s["key"])
