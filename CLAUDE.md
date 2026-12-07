@@ -130,6 +130,15 @@ it "Relay lineup from the coach"; re-polled every 2 minutes. A name it can't mat
 (console warning) — so check the rendered page. **Tell the coach who is swapped out and wait for OK before pushing.**
 Pipeline never touches the file.
 
+## Results (`scripts/parse_results.py`, added 2026-12-06)
+The host's full-meet results PDF -> `meets/<slug>/source/results.pdf` -> `results.json` (team swims + relays only:
+round, A/B/C final, place, time or DQ/NS, drop vs the psych seed, cuts met, NEW cuts = met by the result but not
+the seed). Read column by column; swim-offs and split events ("50 out of 100 free") skipped; a team line that
+doesn't match a psych entry is left off with a WARNING. A resent OLDER print never replaces a newer one. The mail
+watcher publishes results with team swimmers like heat sheets. app.js: result line on every swim, gold "★ New X cut"
+on the event's best swim, and a swimmer **Results** tab (meet recap) that opens by default once the meet is over.
+Unofficial — the host's results win. Team-wide recap tab: not built yet (coach's idea #3).
+
 ## Heat sheet photos from the deck (`scripts/photo_heats.py`, added 2026-12-02)
 The coach sends phone photos of heat sheets in THIS chat. A photo has no text layer, so Claude reads it.
 **Host PDF first:** if the host has posted the heat sheet PDF (event page), use that instead.

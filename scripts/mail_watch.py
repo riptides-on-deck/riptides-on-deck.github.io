@@ -9,7 +9,8 @@ For each NEW message in the inbox (read-only: nothing is marked read, moved or d
                                         mail without a PDF is ignored (newsletters, Google, spam)
   * allowlisted, meet PDF            -> committed to incoming/ in the bot's OWN clone, pushed, the
                                         GitHub Actions run is awaited, then one push with the result
-  * allowlisted, results / unknown   -> not published; push saying so (a copier SCAN -- pages, no text -- says
+  * allowlisted, results with team   -> published like a heat sheet (results.json; 2026-12-06)
+  * allowlisted, unknown             -> not published; push saying so (a copier SCAN -- pages, no text -- says
                                         "scanned picture, no text -- ask Claude to read it"; see photo_heats.py)
   * allowlisted, no PDF              -> push with sender, subject and the first lines (warm-up emails);
                                         tapping it opens the Claude app, where the coach says "post that"
@@ -215,6 +216,10 @@ def examine(repo, team, path):
             info["scan"] = bool(pdf.pages) and not any((pg.extract_text() or "").strip() for pg in pdf.pages)
     if kind == "heatsheet":
         info["team_entries"] = len(parse_heatsheet.team_view(parse_heatsheet.parse(path), team))
+    elif kind == "results":  # team swims + relays on the host's results (published like a heat sheet, 2026-12-06)
+        import parse_results
+        r = parse_results.parse(path, team)
+        info["team_entries"] = len(r["swims"]) + len(r["relays"])
     elif kind == "psych":
         _, evs = build_meet.parse_psych(path)
         info["team_entries"] = sum(1 for e in evs.values() for x in e["entries"] if x["team"].split("-")[0] == team)
@@ -275,6 +280,13 @@ def summarize(repo, team, published, lines):
                            if x["team"].split("-")[0] == team)
                 parts.append(f"Heat sheet · {title} · {data.get('label')}: {len(evs)} events, {len(rows)} "
                              f"{team} entries{f', {alts} alternates' if alts else ''}.")
+                continue
+        if info["kind"] == "results":
+            data = load_json(Path(repo, "meets", info["start"] or "", "results.json"), None)
+            if data:
+                ncuts = len({(s["key"], s["event"], c["label"]) for s in data["swims"] for c in s.get("new_cuts", [])})
+                parts.append(f"Results · {title}: {len(data['swims'])} {team} swim results, {len(data['relays'])} relays, "
+                             f"{ncuts} new cuts. Each swimmer's page now opens on their meet recap.")
                 continue
         parts.append(f"{info['kind'].capitalize()} · {title}" + (" — meet now on the site" if meet.get("ready") else
                                                               f" — waiting for {', '.join(meet.get('waiting_for', []))}" if meet else ""))
@@ -359,10 +371,9 @@ def handle(cfg, team, msg, notify, hashes, dry):
             except Exception as e:
                 held.append(f"{name}: unreadable PDF ({type(e).__name__})")
                 continue
-            if info["kind"] in ("results", "unknown"):
-                held.append(f"{name}: " + ("results — not shown on the site yet" if info["kind"] == "results" else
-                            "scanned picture, no text — ask Claude to read it" if info.get("scan") else "not a meet document"))
-            elif info["kind"] in ("psych", "heatsheet") and not info["team_entries"]:
+            if info["kind"] == "unknown":
+                held.append(f"{name}: " + ("scanned picture, no text — ask Claude to read it" if info.get("scan") else "not a meet document"))
+            elif info["kind"] in ("psych", "heatsheet", "results") and not info["team_entries"]:
                 held.append(f"{name}: {info['kind']} with no {team} swimmers — not published")
             else:
                 to_publish.append((stored, data, info))

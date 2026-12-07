@@ -9,6 +9,9 @@
                            -> meets/<slug>/relay-changes.json (optional; the coach's relay lineups, which replace
                               the psych sheet's: {"relays": {"<event>": {"<letter>": ["First Last", ...]}}}, names
                               spelled as on the psych sheet. Claude writes it on request; never regenerated.)
+                           -> meets/<slug>/results.json (optional; the host's results PDF, team swims only, with
+                              drop vs seed and new cuts -- scripts/parse_results.py. Shown on each swim and in the
+                              swimmer's Results tab, which opens by default once the meet is over.)
    Rule: heats and lanes are shown ONLY when they come from a real heat sheet.
          Times of day are always labeled as estimates. */
 (() => {
@@ -19,7 +22,7 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch { } }
   };
 
-  let M = null, H = null, TW = null, RC = null, PSYCH = null;  // meet data, heat-sheet data, team warm-up assignments
+  let M = null, H = null, TW = null, RC = null, PSYCH = null, R = null;  // meet data, heat-sheet data, team warm-up assignments
   const state = { mode: "swimmer", swimmer: "", day: null, teamTab: "schedule" };
 
   // ---------- formatting ----------
@@ -128,6 +131,21 @@
     return items;
   }
 
+  // ---------- results (host results PDF -> results.json) ----------
+  const resOf = (key, num) => (R?.swims || []).filter(s => s.key === key && s.event === num);
+  const relayRes = (num, letter) => (R?.relays || []).find(r => r.event === num && r.relay === letter);
+  const bestOf = rs => rs.filter(r => r.time).sort((a, b) => secs(a.time) - secs(b.time))[0];
+  const roundName = r => r.round === "finals" ? (r.final ? `${r.final} final` : "Final") : r.round === "prelims" ? "Prelims" : "Result";
+  const STATUS = { DQ: "DQ", NS: "Did not swim", SCR: "Scratched", DFS: "Scratched" };
+  function resLine(r, showDrop = true) {
+    if (!r) return "";
+    if (r.status) return `<div class="d res">${roundName(r)}: <b>${STATUS[r.status] || esc(r.status)}</b></div>`;
+    const drop = !showDrop || r.drop == null ? "" : ` · <b class="${r.drop < 0 ? "gap-in" : r.drop > 0 ? "gap-out" : ""}">${r.drop < 0 ? "−" : r.drop > 0 ? "+" : "±"}${Math.abs(r.drop).toFixed(2)} s vs seed</b>`;
+    return `<div class="d res">${roundName(r)}: <b class="rt">${esc(r.time)}</b>${r.place ? ` · ${ord(r.place)}${r.tie ? " (tie)" : ""}` : ""}${drop}</div>`;
+  }
+  // new-cut badges go on the event's BEST swim only (prelims and finals can both beat a cut)
+  const newCutPills = (r, all) => r && r === bestOf(all) ? (r.new_cuts || []).map(c => `<span class="pill newcut" title="${esc(c.name)} · cut ${esc(c.cut)}">★ New ${esc(c.label)}${c.provisional ? "*" : ""} cut</span>`).join(" ") : "";
+
   // ---------- render helpers ----------
   function timeCell(it) {
     if (it.real) return `<div class="t real">~${fmt(it.t)}<small>your heat · est.</small></div>`;
@@ -200,13 +218,31 @@
     }
     return out;
   }
+  function swimRes(it, sw) {
+    const all = resOf(sw.id, it.e.event), r = all.find(x => x.round !== "finals");
+    if (!r) return "";
+    const nc = newCutPills(r, all);
+    return resLine(r) + (nc ? `<div class="tags">${nc}</div>` : "");
+  }
+  function finalRes(fi, sw) {
+    const all = resOf(sw.id, fi.e.event), r = all.find(x => x.round === "finals");
+    if (!r) return "";
+    const nc = newCutPills(r, all);
+    return resLine(r) + (nc ? `<div class="tags">${nc}</div>` : "");
+  }
+  function relayResLine(it) {
+    const r = relayRes(it.e.event, it.rel.relay);
+    if (!r) return "";
+    const swam = r.legs.length ? `<div class="d">Swam: ${r.legs.map(l => esc(l.name)).join(", ")}</div>` : "";
+    return resLine({ ...r, drop: null }) + swam;
+  }
   function swimRow(it, sw) {
     const { en, e } = it;
     if (it.kind === "relay") {
       const legs = it.rel.legs.map(l => esc(l.name)).join(", ");
       return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
         <div class="d">${esc(M.meet.team)} “${esc(it.rel.relay)}” relay · seed <b>${esc(it.rel.seed)}</b> (${ord(it.rel.rank)} of ${it.rel.of})</div>
-        <div class="d">${legs}</div><div class="relay-note">${it.rel.coach ? COACH_NOTE : RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div></div></div>`;
+        <div class="d">${legs}</div><div class="relay-note">${it.rel.coach ? COACH_NOTE : RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div>${relayResLine(it)}</div></div>`;
     }
     if (it.kind === "final") {
       const fi = it, c = fi.cut;
@@ -220,7 +256,7 @@
       const cutLine = fi.spot.loaded ? "" : `<div class="d">Finals cutoff`;
       return `<div class="row ${fi.definite ? "" : "maybe soft"}">${timeCell(fi)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
         ${cutLine ? cutLine + ` (${ord(fi.rule.count)} seed): <b>${esc(c.finals || "—")}</b>${c.a_final ? ` · A final: ${esc(c.a_final)}` : ""}${gap}</div>` : ""}
-        <div class="tags">${status}</div></div></div>`;
+        <div class="tags">${status}</div>${finalRes(fi, sw)}</div></div>`;
     }
     const note = it.atNight ? `<div class="d">Seeded in the top ${e.final.entries}: swims this in the evening session (meet format, based on seed).</div>` :
       e.type === "timed_final_top_heat_at_night" ? `<div class="d">Timed final. Top ${e.final.entries} seeds swim it at night.</div>` :
@@ -229,7 +265,7 @@
       e.type === "timed_final" ? `<div class="d">Timed final (no evening swim).</div>` : "";
     const ci = checkinFor(it);
     return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
-      <div class="d">Seed <b>${esc(en.seed)}</b> · seeded ${ord(en.rank)} of ${en.of}</div>${note}
+      <div class="d">Seed <b>${esc(en.seed)}</b> · seeded ${ord(en.rank)} of ${en.of}</div>${note}${swimRes(it, sw)}
       <div class="tags">${spotTags(it)}${ci ? ` <span class="pill" title="${esc(ci)}">Coach check-in if required</span>` : ""}</div>
       ${en.cuts && en.cuts.length ? `<div class="tags cuts">${cutChips(en, e)}</div>` : ""}</div></div>`;
   }
@@ -240,11 +276,14 @@
     if (!sw) { $("#days").innerHTML = ""; $("#next-up").innerHTML = ""; $("#view").innerHTML = `<div class="empty">Pick a swimmer to see their events, warm-ups and estimated swim times.</div>`; return; }
     const items = swimmerItems(sw);
     const days = [...new Set(items.map(i => i.day))].sort();
-    if (!days.includes(+state.day) && state.day !== "arm") state.day = pickDay(days);
+    if (state.day === "results" && !R) state.day = null;
+    // once the meet is over and results are in, a swimmer opens on their Results recap
+    if (!days.includes(+state.day) && !["arm", "results"].includes(state.day)) state.day = R && todayISO() > M.meet.end ? "results" : pickDay(days);
     renderDayTabs(days, items.filter(i => i.definite).map(i => i.day), true);
     renderNextUp(items);
 
     if (state.day === "arm") return renderArm(sw, items);
+    if (state.day === "results") return renderResults(sw);
     const d = +state.day, dayItems = items.filter(i => i.day === d);
     const bySess = new Map();
     for (const it of dayItems) { if (!bySess.has(it.session)) bySess.set(it.session, []); bySess.get(it.session).push(it); }
@@ -279,6 +318,32 @@
         <table class="arm"><colgroup><col class="n"><col class="n"><col class="n"><col></colgroup>
         <tr><th>Event</th><th>Heat</th><th>Lane</th><th></th></tr>${c.rows.map(row).join("")}</table></section>`).join("")}
       ${any ? "" : `<div class="callout arm-note">Heats and lanes fill in when the host posts heat sheets.</div>`}`;
+  }
+
+  // ---------- swimmer's meet recap (Results tab) ----------
+  function renderResults(sw) {
+    const evs = [...new Set((R.swims || []).filter(r => r.key === sw.id).map(r => r.event))].sort((a, b) => a - b);
+    const rels = (R.relays || []).filter(r => r.legs.some(l => l.name === sw.name));
+    const bests = evs.map(n => ({ n, all: resOf(sw.id, n) })).map(x => ({ ...x, best: bestOf(x.all) }));
+    const swum = bests.filter(x => x.best), faster = swum.filter(x => x.best.drop != null && x.best.drop < 0);
+    const finals = bests.filter(x => x.all.some(r => r.round === "finals"));
+    const cuts = swum.flatMap(x => (x.best.new_cuts || []).map(c => ({ c, x })));
+    const stat = (n, label) => `<div class="stat"><b>${n}</b><span>${label}</span></div>`;
+    let html = `<div class="arm-title"><h2>Meet recap · ${esc(sw.name)}</h2><small>Unofficial</small></div>
+      <section class="block recap"><div class="stats">${stat(swum.length, swum.length === 1 ? "swim" : "swims")}${stat(faster.length, "faster than seed")}${finals.length ? stat(finals.length, finals.length === 1 ? "final" : "finals") : ""}${stat(cuts.length, cuts.length === 1 ? "new cut" : "new cuts")}</div>
+      ${cuts.length ? `<ul class="newcuts">${cuts.map(({ c, x }) => `<li><span class="pill newcut">★ New ${esc(c.label)}${c.provisional ? "*" : ""} cut</span> ${esc(shortEv(ev(x.n).name))} · <b>${esc(x.best.time)}</b> <small>(cut ${esc(c.cut)})</small></li>`).join("")}</ul>` : ""}</section>`;
+    html += `<section class="block">${bests.map(({ n, all, best }) => {
+      const e = ev(n), en = sw.entries.find(x => x.event === n);
+      const rows = [...all].sort((a, b) => (a.round === "finals") - (b.round === "finals"));
+      return `<div class="row"><div class="t"><b class="rt">${best ? esc(best.time) : "—"}</b><small>${best ? "best" : ""}</small></div><div><h3>Ev ${n} · ${esc(shortEv(e.name))}</h3>
+        ${rows.map(r => resLine(r, false)).join("")}
+        <div class="d">Seed <b>${esc(en?.seed || "NT")}</b>${best && best.drop != null ? ` · <b class="${best.drop < 0 ? "gap-in" : best.drop > 0 ? "gap-out" : ""}">${best.drop < 0 ? "−" : best.drop > 0 ? "+" : "±"}${Math.abs(best.drop).toFixed(2)} s</b>` : ""}</div>
+        ${best ? `<div class="tags">${newCutPills(best, all)}${(best.cuts_met || []).filter(l => !(best.new_cuts || []).some(c => c.label === l)).map(l => ` <span class="pill cut">✓ ${esc(l)}</span>`).join("")}</div>` : ""}</div></div>`;
+    }).join("")}
+      ${rels.map(r => `<div class="row"><div class="t"><b class="rt">${r.time ? esc(r.time) : "—"}</b><small>relay</small></div><div><h3>Ev ${r.event} · ${esc(shortEv(ev(r.event)?.name || r.event_name))}</h3>
+        ${resLine({ ...r, drop: null })}<div class="d">“${esc(r.relay)}” relay: ${r.legs.map(l => esc(l.name)).join(", ")}</div></div></div>`).join("")}</section>
+      <div class="callout arm-note">${esc(R.note || "Unofficial — the host's results win.")}</div>`;
+    $("#view").innerHTML = html;
   }
 
   // ---------- team view ----------
@@ -386,8 +451,9 @@
   function renderDayTabs(days, dotDays, withArm) {
     const t = todayISO();
     $("#days").innerHTML = days.map(d => { const c = dayCfg(d); return `<button data-day="${d}" class="${+state.day === d ? "on" : ""}"><b>${esc(c.label)}${dotDays.includes(d) ? '<i class="dot"></i>' : ""}</b><span>${c.date === t ? "Today" : esc(new Date(c.date + "T12:00").toLocaleDateString(undefined, { month: "short", day: "numeric" }))}</span></button>`; }).join("")
-      + (withArm ? `<button data-day="arm" class="${state.day === "arm" ? "on" : ""}"><b>Arm marks</b><span>Ev / Ht / Ln</span></button>` : "");
-    $("#days").querySelectorAll("button").forEach(b => b.onclick = () => { state.day = b.dataset.day === "arm" ? "arm" : +b.dataset.day; save(); render(); });
+      + (withArm ? `<button data-day="arm" class="${state.day === "arm" ? "on" : ""}"><b>Arm marks</b><span>Ev / Ht / Ln</span></button>` : "")
+      + (withArm && R ? `<button data-day="results" class="${state.day === "results" ? "on" : ""}"><b>Results</b><span>Meet recap</span></button>` : "");
+    $("#days").querySelectorAll("button").forEach(b => b.onclick = () => { state.day = ["arm", "results"].includes(b.dataset.day) ? b.dataset.day : +b.dataset.day; save(); render(); });
   }
   function renderNextUp(items) {
     const now = new Date(), t = todayISO(), nowM = now.getHours() * 60 + now.getMinutes();
@@ -418,6 +484,7 @@
     $("#sheets-info").innerHTML = sheets.length
       ? `<b>Heat sheets in:</b> ${[...new Set(sheets.map(s => s.label))].map(esc).join(" · ")}`
       : `Heats and lanes appear when the host posts heat sheets.`;
+    if (R) $("#sheets-info").innerHTML += `<br><b>Results in</b> (host's results, unofficial).`;
   }
   function render() {
     document.querySelectorAll(".mode button").forEach(b => b.classList.toggle("on", b.dataset.mode === state.mode));
@@ -434,7 +501,7 @@
     const p = new URLSearchParams(location.hash.slice(1));
     if (p.has("team")) state.mode = "team";
     if (p.get("swimmer")) state.swimmer = p.get("swimmer");
-    if (p.get("day")) state.day = p.get("day") === "arm" ? "arm" : +p.get("day");
+    if (p.get("day")) state.day = ["arm", "results"].includes(p.get("day")) ? p.get("day") : +p.get("day");
   }
 
   async function getJSON(url) { const r = await fetch(url + (url.includes("?") ? "&" : "?") + "v=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(r.status); return r.json(); }
@@ -452,6 +519,7 @@
     try { H = await getJSON(`meets/${slug}/heats.json`); } catch { H = null; }
     try { TW = await getJSON(`meets/${slug}/team-warmups.json`); } catch { TW = null; }
     try { RC = await getJSON(`meets/${slug}/relay-changes.json`); } catch { RC = null; }
+    try { R = await getJSON(`meets/${slug}/results.json`); } catch { R = null; }
     applyRelayChanges();
     const m = M.meet;
     document.title = `VABR Riptides · Pool Deck · ${m.title}`;
@@ -475,6 +543,8 @@
       try { const n = await getJSON(`meets/${slug}/team-warmups.json`); if (JSON.stringify(n) !== JSON.stringify(TW)) { TW = n; renderNotes(); render(); } } catch { }
       let n = null; try { n = await getJSON(`meets/${slug}/relay-changes.json`); } catch { }
       if (JSON.stringify(n) !== JSON.stringify(RC)) { RC = n; applyRelayChanges(); render(); }
+      let r = null; try { r = await getJSON(`meets/${slug}/results.json`); } catch { }
+      if (JSON.stringify(r) !== JSON.stringify(R)) { R = r; render(); }
     };
     setInterval(() => { if (!document.hidden) poll(); }, 120000);      // no network while the page is hidden
     setInterval(() => { if (!document.hidden) render(); }, 60000);     // Next up / "Today" follow the clock (no network)

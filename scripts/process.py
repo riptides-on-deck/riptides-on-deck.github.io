@@ -4,9 +4,11 @@
 For each PDF in incoming/ it works out what it is and which meet it belongs to (by the meet's dates):
   invite / timeline (Session Report) / psych sheet  -> meets/<start-date>/source/
   heat sheet (prelims, timed finals or finals)       -> meets/<start-date>/heat-sheets/
+  results (host's full-meet results)                 -> meets/<start-date>/source/results.pdf -> results.json
   anything else                                      -> incoming/unrecognized/  (with a WARNING)
 Then, for every meet that has a timeline and psych sheet, it rewrites config.json (from the invite),
-meet.json (from the timeline + psych sheet) and heats.json (from the heat sheets), and the meet list.
+meet.json (from the timeline + psych sheet), heats.json (from the heat sheets), results.json (from the
+results), and the meet list.
 
 Usage: python scripts/process.py [--root .]
 """
@@ -14,7 +16,7 @@ import argparse, json, re, shutil, sys, datetime, traceback
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from hytek import classify
-import meet_config, build_meet, update_heats
+import meet_config, build_meet, update_heats, parse_results, hytek
 
 
 def main():
@@ -41,7 +43,7 @@ def main():
     found.sort(key=lambda x: order.get(x[1], 9))
 
     for p, kind, start, end, name in found:
-        if kind in ("unknown", "results") or (kind != "invite" and not start):
+        if kind == "unknown" or (kind != "invite" and not start):
             dest = incoming / "unrecognized"
             dest.mkdir(exist_ok=True)
             shutil.move(str(p), dest / p.name)
@@ -56,6 +58,22 @@ def main():
             log.append(f"WARNING {p.name}: couldn't read the invite's dates; filed with the latest meet ({latest[-1].name})")
         meet_dir = meets / start.isoformat()
         (meet_dir / "source").mkdir(parents=True, exist_ok=True)
+        if kind == "results":
+            # the host's full results (2026-12-06): one per meet; a resent OLDER print never replaces a newer one
+            dest = meet_dir / "source" / "results.pdf"
+            if not (meet_dir / "source" / "psych.pdf").exists():
+                (incoming / "unrecognized").mkdir(exist_ok=True)
+                shutil.move(str(p), incoming / "unrecognized" / p.name)
+                log.append(f"WARNING {p.name}: results for a meet that isn't on the site ({start}); moved to incoming/unrecognized/")
+                continue
+            if dest.exists() and (hytek.printed_at(dest) or "") > (hytek.printed_at(p) or ""):
+                p.unlink()
+                log.append(f"WARNING {p.name}: older than the results already on the site for {meet_dir.name}; ignored")
+                continue
+            replaced = dest.exists()
+            shutil.move(str(p), dest)
+            log.append(f"results {'replaced' if replaced else 'added'} for meet {meet_dir.name} ({p.name})")
+            continue
         if kind == "heatsheet":
             try:
                 log.append(update_heats.file_sheet(p, meet_dir))
@@ -94,6 +112,9 @@ def main():
                 log.append(f"WARNING meet {meet_dir.name}: couldn't tell yards from meters on the psych sheet; "
                            "course left blank and no cut tags shown")
             n_sheets = update_heats.rebuild(meet_dir, team["team"], log)
+            res = parse_results.build(meet_dir, team["team"])
+            if res:
+                log += res.split("\n")
         except Exception as e:
             # keep serving this meet's last good files; other meets still rebuild (C2)
             log.append(f"ERROR meet {meet_dir.name}: rebuild failed ({type(e).__name__}: {e}); "
