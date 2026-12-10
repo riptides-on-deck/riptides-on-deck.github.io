@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T00:48",
+ "generated": "2026-12-10T01:18",
  "meet": {
   "slug": "2026-12-10",
   "title": "YOTA-Arena Capital Classic Meet",
   "dates": "Dec 10\u201313, 2026",
   "start": "2026-12-10",
   "end": "2026-12-13",
-  "venue": "",
-  "address": "",
+  "venue": "Triangle Aquatic Center",
+  "address": "275 Convention Drive, Cary, NC 27511",
   "team": "VABR",
   "team_name": "VABR Riptides",
   "days": {
@@ -37,7 +37,7 @@
    "All times of day are estimates from the host's timeline. Heats and lanes appear only once the host posts heat sheets and the coach uploads them.",
    "Parents and spectators sit in the stands. Only swimmers, coaches and officials on deck."
   ],
-  "has_invite": false,
+  "has_invite": true,
   "course": "SCY"
  },
  "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
@@ -55,7 +55,7 @@
    "warmup": "4:30 PM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -575,7 +575,7 @@
    "warmup": "8:00 AM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -720,7 +720,7 @@
    "warmup": "8:00 AM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -855,7 +855,7 @@
    "warmup": "4:10 PM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -1040,7 +1040,7 @@
    "warmup": "8:00 AM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -1155,7 +1155,7 @@
    "warmup": "8:00 AM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals",
@@ -1270,7 +1270,7 @@
    "warmup": "4:10 PM",
    "warmup_end": null,
    "warmup_note": "about",
-   "note": null,
+   "note": "Distance events: bring your own timer and lap counter.",
    "rows": [
     {
      "round": "Finals-1",
@@ -1482,7 +1482,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 24
   },
   "104": {
@@ -1505,7 +1505,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 25
   },
   "105": {
@@ -1528,7 +1528,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 8
   },
   "106": {
@@ -1551,7 +1551,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 12
   },
   "107": {
@@ -1574,7 +1574,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 14
   },
   "108": {
@@ -1597,7 +1597,7 @@
    },
    "final": null,
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 12
   },
   "201": {
@@ -3258,7 +3258,7 @@
     "pool": ""
    },
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 39,
    "finals_rule": {
     "per_age": false,
@@ -3303,7 +3303,7 @@
     "pool": ""
    },
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 33,
    "finals_rule": {
     "per_age": false,
@@ -3440,7 +3440,7 @@
     "pool": ""
    },
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 10,
    "finals_rule": {
     "per_age": false,
@@ -3485,7 +3485,7 @@
     "pool": ""
    },
    "fast_to_slow": false,
-   "own_timer": false,
+   "own_timer": true,
    "field": 21,
    "finals_rule": {
     "per_age": false,
