@@ -81,9 +81,19 @@
       "note": "Distance events: bring your own timer and lap counter."
     }
   },
-  "checkin": {},
-  "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
-  "checkin_note": "Coaches typically do positive check-in for distance events (400 IM, 500 free and longer). Whether it's required depends on the meet and session; coaches confirm. Nothing for parents to do.",
+  "checkin": {
+    "1": "1650 yd. Freestyle: check in by 8:45 AM Sunday",
+    "2": "1650 yd. Freestyle: check in by 8:45 AM Sunday",
+    "3": "1650 yd. Freestyle: check in by 8:45 AM Sunday",
+    "4": "1650 yd. Freestyle: check in by 8:45 AM Sunday"
+  },
+  "checkin_events_match": "\\b(1650 ((Yard|[LS]C Meter) )?Free(style)?)$",
+  "checkin_note": "From the meet packet. Coaches handle check-in; nothing for parents to do.",
+  "protected_ages": [
+    13,
+    14
+  ],
+  "a_final_size": 8,
   "fast_to_slow_events": [],
   "own_timer_events": [
     103,
