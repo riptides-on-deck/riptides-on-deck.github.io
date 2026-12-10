@@ -95,6 +95,28 @@ def read_invite(path):
             "distances": [int(x) for x in re.findall(r"\b(500|800|1000|1500|1650)\b", txt)],
         })
     out["own_timers"] = bool(out["own_timer_rules"])
+
+    full = first_text(path, pages=40)
+    # "There will be a 13-14 protected Bonus Heat (D) ..." (Capital Classic 2026): after the open finals heats,
+    # one more heat for the fastest 13-14s not already in them
+    out["protected_ages"] = [13, 14] if re.search(r"13\s*-\s*14\s+protected", full, re.I) else None
+    # "Athletes placing 1st- 8th ... qualify for the Championship Heat (A)" -> A-final size, only when stated
+    m = re.search(r"1st\s*-\s*(\d+)(?:st|nd|rd|th)\b.{0,150}?Championship Heat\s*\(A\)", full, re.I | re.S)
+    out["a_final_size"] = int(m.group(1)) if m else None
+
+    # "CHECK-IN PROCEDURE ... 1650 yd. Freestyle----------by 8:45 a.m. Sunday" -> the meet's own positive
+    # check-in events (replaces team.json's guess). A line marked "only if scratching" is a scratch deadline.
+    out["checkin_events"] = None
+    if m := re.search(r"CHECK-?\s*IN PROCEDURE(.*?)(?=^[A-Z][A-Z &/-]{8,}$)", full, re.S | re.M):
+        out["checkin_events"], out["checkin_by"] = [], []
+        for line in m.group(1).splitlines():
+            lm = re.match(r"(.+?)-{3,}\s*by\s+" + TIME + r"\s*(\w+day)", line.strip(), re.I)
+            if not lm or re.search(r"only if scratching", line, re.I):
+                continue
+            for dist, stroke in re.findall(r"(\d{2,4})\s*(?:yd\.?|yard)?\s*(Free|Back|Breast|Fly|Butterfly|IM)", lm.group(1), re.I):
+                out["checkin_events"].append((dist, stroke.lower()))
+            out["checkin_by"].append(f"{' '.join(lm.group(1).split())}: check in by "
+                                     f"{fmt(to_min(lm.group(2), lm.group(3), lm.group(4)))} {lm.group(5).title()}")
     return out
 
 
@@ -199,6 +221,13 @@ def generate(meet_dir, team, start, end, meet_name):
         for k, v in days.items():
             if v["label"] in inv["checkin"]:
                 checkin[k] = inv["checkin"][v["label"]]
+    checkin_match = team.get("checkin_events_match")
+    if inv and inv.get("checkin_events") is not None:  # the packet lists its check-in events: use exactly those
+        STROKE = {"free": "Free(style)?", "back": "Back(stroke)?", "breast": "Breast(stroke)?", "fly": "(Fly|Butterfly)",
+                  "butterfly": "(Fly|Butterfly)", "im": "(IM|Individual Medley)"}
+        alts = [rf"{d} ((Yard|[LS]C Meter) )?{STROKE[s]}" for d, s in inv["checkin_events"]]
+        checkin_match = rf"\b({'|'.join(alts)})$" if alts else r"(?!)"
+        checkin = {k: " · ".join(inv["checkin_by"]) for k in days} if inv["checkin_by"] else {}
 
     title = re.sub(r"^\d+(st|nd|rd|th)\s+Annual\s+", "", meet_name).strip() or "Swim Meet"
     if start.month == end.month:
@@ -212,7 +241,12 @@ def generate(meet_dir, team, start, end, meet_name):
         "venue": (inv or {}).get("venue", ""), "address": (inv or {}).get("address", ""),
         "team": team["team"], "team_name": team["team_name"], "days": days, "sessions": sess_cfg,
         "checkin": checkin,
-        "checkin_events_match": team.get("checkin_events_match"), "checkin_note": team.get("checkin_note"),
+        "checkin_events_match": checkin_match,
+        "checkin_note": "From the meet packet. Coaches handle check-in; nothing for parents to do."
+                        if inv and inv.get("checkin_events") is not None else team.get("checkin_note"),
+        # meet-specific finals rules: keys exist only when THIS meet's packet states them (2026-12-10)
+        **({"protected_ages": inv["protected_ages"]} if (inv or {}).get("protected_ages") else {}),
+        **({"a_final_size": inv["a_final_size"]} if (inv or {}).get("a_final_size") else {}),
         "fast_to_slow_events": sorted(set((inv or {}).get("fast_to_slow", []))),
         "own_timer_events": timer_events,
         "notes": team.get("notes", []),

@@ -19,7 +19,7 @@ Usage: parse_heatsheet.py SHEET.pdf [--team VABR] [-o out.json]
 import argparse, json, re, sys
 import pdfplumber
 
-TEAM = r"[A-Za-z0-9$&'. ]{1,30}?-[A-Z]{2}"
+TEAM = r"[A-Za-z0-9$&'. ]{1,30}?(?:-[A-Z0-9]{1,4})?-[A-Z]{2}"  # "CA-Y-VA": a dash inside the club code (2026-12-10)
 TIME = r"(?:NT|NS|DQ|SCR|\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2})[A-Z]?"
 
 RE_EVENT = re.compile(r"^(?:Event\s+|#)(\d+)(?:\s*/\s*(\d+))?\s+(.+)$")

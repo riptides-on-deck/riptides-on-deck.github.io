@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_meet
 from build_meet import secs, swimmer_key
 
-TEAM_RE = r"[A-Za-z0-9][A-Za-z0-9 .&']*?-[A-Z]{2}"
+TEAM_RE = r"[A-Za-z0-9][A-Za-z0-9 .&']*?(?:-[A-Z0-9]{1,4})?-[A-Z]{2}"  # "CA-Y-VA"
 RE_EVENT = re.compile(r"^Event\s+(\d+)\s+(.+)$")
 RE_CONT = re.compile(r"^(A - Final|B - Final|C - Final|Preliminaries|Finals)\s*\.\.\.\s*\(Event\s+(\d+)\s+(.+)\)\s*$")
 RE_SECTION = re.compile(r"^(A|B|C) - Final\b|^Preliminaries\b")

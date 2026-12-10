@@ -49,6 +49,12 @@ Live at https://riptides.pooldeck.team (GitHub Pages custom domain; riptides-on-
   (no ages there — the coach finds them redundant). One pool → no sub-headings. The block's age label
   comes from the host's event names (`band()`/`groupAges()` in app.js), never typed in. **Finals blocks list nobody — not even relays — until a finals heat sheet is in**;
   until then a tan box says finals info comes after prelims. Events within a pool are in swim order.
+- **Every meet has its OWN rules — read each new meet's packet (invite) for them; never carry one meet's rules to
+  another, and never change a finished meet's output.** Check: finals format (how many make finals, A-final size,
+  protected/bonus heats such as Capital Classic's 13-14 D heat), positive check-in events and deadlines, timed-final
+  and distance events. The reader turns a packet rule on ONLY when it finds it (`meet_config.read_invite`:
+  `protected_ages`, `a_final_size`, the CHECK-IN PROCEDURE list); otherwise the defaults apply. A rule the reader
+  doesn't know: tell the coach, add it gated on the packet text, and confirm older meets rebuild byte-identical.
 - **Course comes from the psych sheet's event names** ("Yard" → SCY, "LC Meter" → LCM, "SC Meter" →
   SCM; `detect_course()`), stored in config.json and meet.json, never assumed. Bare "Meter", or mixed
   → course blank, no cut tags, WARNING.

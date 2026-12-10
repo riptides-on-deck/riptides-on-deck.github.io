@@ -15,7 +15,7 @@ import json, re, sys, datetime
 from pathlib import Path
 import pdfplumber
 
-TEAM = r"[A-Za-z0-9$&'. ]{1,30}?-[A-Z]{2}"
+TEAM = r"[A-Za-z0-9$&'. ]{1,30}?(?:-[A-Z0-9]{1,4})?-(?:[A-Z]{2}|\s?\d{1,2})"  # "CA-Y-VA": a dash inside the club code (2026-12-10)
 TIME = r"NT|NS|(?:\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2})[LSY]?"
 
 
@@ -142,11 +142,21 @@ def swimmer_key(name, age, team):
     return f"{team.split('-')[0]}|{last.lower()}|{first.lower()}|{age}"
 
 
-def finals_rule(ev_name, finalists):
-    """How many from this swimmer's age band make it back. 11-12 events are scored by single age."""
+def finals_rule(ev_name, finalists, heats=1, protected_ages=None, a_final_size=None):
+    """How many from this swimmer's age band make it back. 11-12 events are scored by single age.
+    Meet-specific, ONLY when the meet's packet says so (config.json; Capital Classic 2026):
+      protected_ages [13, 14]: the LAST finals heat of a 13 & Over event is protected for those ages -- the
+        open places are the other heats, then the fastest 13-14s not already in.
+      a_final_size: the packet's A-final size ("placing 1st- 8th ... Championship Heat (A)")."""
     if re.search(r"\b11-12\b", ev_name):
         return {"per_age": True, "count": finalists // 2}
-    return {"per_age": False, "count": finalists}
+    rule = {"per_age": False, "count": finalists}
+    if a_final_size:
+        rule["a_final"] = a_final_size
+    if protected_ages and heats >= 2 and re.search(r"\b13 & Over\b", ev_name, re.I):
+        per_heat = finalists // heats
+        rule.update(count=finalists - per_heat, protected={"ages": protected_ages, "count": per_heat})
+    return rule
 
 
 # ---------------------------------------------------------------- time standards (cuts)
@@ -278,7 +288,8 @@ def build(meet_dir):
         if num in psych:
             e["field"] = len(psych[num]["entries"])
         if e["final"]:
-            e["finals_rule"] = finals_rule(e["name"], e["final"]["entries"])
+            e["finals_rule"] = finals_rule(e["name"], e["final"]["entries"], e["final"]["heats"],
+                                           cfg.get("protected_ages"), cfg.get("a_final_size"))
         events[num] = e
 
     # finals cutoffs from the psych sheet (seed of the last qualifier, by age band where it applies)
@@ -306,8 +317,15 @@ def build(meet_dir):
                 ages = sorted({x["age"] for x in psych[num]["entries"]})
                 e["cutoffs"] = {str(a): {"finals": cutoff(num, a), "a_final": None} for a in ages}
             else:
-                e["cutoffs"] = {"all": {"finals": cutoff(num),
-                                        "a_final": cutoff(num, count=r["count"] // 2) if r["count"] >= 18 else None}}
+                # A final: the packet's size when it states one, else half the finalists (finals of 18+)
+                a = cutoff(num, count=r["a_final"]) if r.get("a_final") and r["count"] > r["a_final"] else \
+                    cutoff(num, count=r["count"] // 2) if r["count"] >= 18 else None
+                e["cutoffs"] = {"all": {"finals": cutoff(num), "a_final": a}}
+                if p := r.get("protected"):  # slowest seed that still makes the protected heat
+                    ent = [x for x in psych[num]["entries"] if x["seed"] not in ("NT", "NS")]
+                    rest = [x for x in ent[r["count"]:] if x["age"] in p["ages"]]
+                    e["cutoffs"]["protected"] = {"finals": rest[p["count"] - 1]["seed"] if len(rest) >= p["count"] else None,
+                                                 "a_final": a}
 
     # team swimmers
     swimmers = {}
@@ -324,8 +342,13 @@ def build(meet_dir):
             sw = swimmers.setdefault(k, {"id": k, "name": f"{first} {last}", "sort": f"{last}, {first}",
                                          "age": x["age"], "entries": [], "relays": []})
             band_place, band_n = place_in_band(num, x)
+            p = (events[num].get("finals_rule") or {}).get("protected")
+            prot = None  # place among the protected ages seeded OUTSIDE the open finals places
+            if p and x["age"] in p["ages"] and band_place > events[num]["finals_rule"]["count"]:
+                prot = 1 + sum(1 for y in pe["entries"][events[num]["finals_rule"]["count"]:pe["entries"].index(x)]
+                               if y["age"] in p["ages"])
             sw["entries"].append({"event": num, "seed": x["seed"], "rank": x["rank"], "of": len(pe["entries"]),
-                                  "band_rank": band_place, "band_of": band_n,
+                                  "band_rank": band_place, "band_of": band_n, **({"protected_rank": prot} if prot else {}),
                                   "dist": int(event_key(events[num]["name"])[0].split()[0]) if event_key(events[num]["name"]) else None,
                                   "cuts": cuts_for(standards, events[num]["name"], x["age"], x["seed"])})
 

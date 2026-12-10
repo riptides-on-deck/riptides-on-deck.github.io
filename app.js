@@ -106,9 +106,11 @@
       if (e.type === "prelim_final" && e.final) {
         const fs = realSpot(en.event, sw.id, "finals");
         const rule = e.finals_rule;
-        const cut = e.cutoffs?.[rule.per_age ? String(sw.age) : "all"] || {};
+        // protected 13-14 heat: a 13-14 seeded outside the open places is measured against that heat's cutoff
+        const prot = rule.protected && rule.protected.ages.includes(sw.age) && e.cutoffs?.protected;
+        const cut = (prot ? e.cutoffs.protected : e.cutoffs?.[rule.per_age ? String(sw.age) : "all"]) || {};
         const s = secs(en.seed), c = secs(cut.finals);
-        const seededIn = s != null && en.band_rank <= rule.count;
+        const seededIn = s != null && (en.band_rank <= rule.count || (en.protected_rank || 99) <= (rule.protected?.count || 0));
         const fi = { kind: "final", en, e, row: e.final, session: e.final.session, day: e.final.day,
           spot: fs, cut, seededIn, gap: (s != null && c != null) ? s - c : null, rule };
         fi.definite = fs.loaded && !!fs.heat;
@@ -247,15 +249,18 @@
     if (it.kind === "final") {
       const fi = it, c = fi.cut;
       let status;
+      const isProt = !!(fi.rule.protected && fi.rule.protected.ages.includes(sw.age));
       if (fi.spot.heat) status = `<span class="pill in">Made finals</span> ${spotTags(fi)}`;
       else if (fi.spot.alternate) status = `<span class="pill alt">Alternate #${fi.spot.alternate}</span>`;
       else if (fi.out) status = `<span class="pill out">Did not make finals</span>`;
-      else if (fi.seededIn) status = `<span class="pill in">Seeded in (${ord(en.band_rank)})</span>`;
-      else status = `<span class="pill est">Needs top ${fi.rule.count}${fi.rule.per_age ? " for age " + sw.age : ""}</span>`;
+      else if (fi.seededIn) status = en.band_rank <= fi.rule.count ? `<span class="pill in">Seeded in (${ord(en.band_rank)})</span>`
+        : `<span class="pill in">Seeded into the 13-14 heat (${ord(en.protected_rank)} 13-14 after the top ${fi.rule.count})</span>`;
+      else status = `<span class="pill est">Needs top ${fi.rule.count}${fi.rule.per_age ? " for age " + sw.age : ""}${isProt ? `, or a top-${fi.rule.protected.count} 13-14 after that` : ""}</span>`;
       const gap = fi.gap == null ? "" : ` · <b class="${fi.gap <= 0 ? "gap-in" : "gap-out"}">${fi.gap <= 0 ? "inside cutoff by " + Math.abs(fi.gap).toFixed(2) + " s" : "needs " + Math.abs(fi.gap).toFixed(2) + " s faster"}</b>`;
       const cutLine = fi.spot.loaded ? "" : `<div class="d">Finals cutoff`;
+      const cutWhat = isProt ? "13-14 heat" : `${ord(fi.rule.count)} seed`;
       return `<div class="row ${fi.definite ? "" : "maybe soft"}">${timeCell(fi)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
-        ${cutLine ? cutLine + ` (${ord(fi.rule.count)} seed): <b>${esc(c.finals || "—")}</b>${c.a_final ? ` · A final: ${esc(c.a_final)}` : ""}${gap}</div>` : ""}
+        ${cutLine ? cutLine + ` (${cutWhat}): <b>${esc(c.finals || "—")}</b>${c.a_final ? ` · A final: ${esc(c.a_final)}` : ""}${gap}</div>` : ""}
         <div class="tags">${status}</div>${finalRes(fi, sw)}</div></div>`;
     }
     const note = it.atNight ? `<div class="d">Seeded in the top ${e.final.entries}: swims this in the evening session (meet format, based on seed).</div>` :
@@ -423,7 +428,7 @@
       const list = (title, arr, fn) => arr.length ? `<section class="block final"><header><h2>${title}</h2><div class="meta">${arr.length}</div></header><div class="team-ev"><ul>${arr.map(fn).join("")}</ul></div></section>` : "";
       html += list("Made finals", made, i => `<li><span>${esc(i.sw.name)} — Ev ${i.e.event} ${esc(shortEv(i.e.name))}</span><span class="r">H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""} · ~${fmt(i.t)}</span></li>`);
       html += list("Alternates", alts, i => `<li><span>${esc(i.sw.name)} — Ev ${i.e.event}</span><span class="r">Alt #${i.spot.alternate}</span></li>`);
-      html += list("Seeded inside the finals cutoff", seeded, i => `<li><span>${esc(i.sw.name)} — Ev ${i.e.event} ${esc(shortEv(i.e.name))}</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.band_rank)} of ${i.rule.count}</span></li>`);
+      html += list("Seeded inside the finals cutoff", seeded, i => `<li><span>${esc(i.sw.name)} — Ev ${i.e.event} ${esc(shortEv(i.e.name))}</span><span class="r">${esc(i.en.seed)} · ${i.en.band_rank <= i.rule.count ? `${ord(i.en.band_rank)} of ${i.rule.count}` : `13-14 heat (${ord(i.en.protected_rank)})`}</span></li>`);
       html += list("Within reach (≤3% off the cutoff)", bubble, i => `<li><span>${esc(i.sw.name)} — Ev ${i.e.event} ${esc(shortEv(i.e.name))}</span><span class="r">${esc(i.en.seed)} · needs ${i.gap.toFixed(2)} s faster</span></li>`);
       if (!fin.length) html += `<div class="empty">No prelim/final events for ${esc(M.meet.team)} this day.</div>`;
     }
