@@ -9,6 +9,13 @@
    "start": "2026-12-03",
    "end": "2026-12-06",
    "venue": "Christiansburg Aquatic Center"
+  },
+  {
+   "slug": "2026-12-10",
+   "ready": false,
+   "waiting_for": [
+    "psych"
+   ]
   }
  ]
 }
