@@ -12,10 +12,12 @@
   },
   {
    "slug": "2026-12-10",
-   "ready": false,
-   "waiting_for": [
-    "psych"
-   ]
+   "ready": true,
+   "title": "YOTA-Arena Capital Classic Meet",
+   "dates": "Dec 10\u201313, 2026",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "venue": ""
   }
  ]
 }

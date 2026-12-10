@@ -1,0 +1,87 @@
+{
+  "_generated": "Written automatically from the invite and timeline. Don't edit; re-upload PDFs instead.",
+  "slug": "2026-12-10",
+  "title": "YOTA-Arena Capital Classic Meet",
+  "dates": "Dec 10–13, 2026",
+  "start": "2026-12-10",
+  "end": "2026-12-13",
+  "course": "SCY",
+  "venue": "",
+  "address": "",
+  "team": "VABR",
+  "team_name": "VABR Riptides",
+  "days": {
+    "1": {
+      "date": "2026-12-10",
+      "label": "Thursday",
+      "short": "Thu"
+    },
+    "2": {
+      "date": "2026-12-11",
+      "label": "Friday",
+      "short": "Fri"
+    },
+    "3": {
+      "date": "2026-12-12",
+      "label": "Saturday",
+      "short": "Sat"
+    },
+    "4": {
+      "date": "2026-12-13",
+      "label": "Sunday",
+      "short": "Sun"
+    }
+  },
+  "sessions": {
+    "1": {
+      "warmup": "4:30 PM",
+      "warmup_note": "about"
+    },
+    "2": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "202": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "3": {
+      "warmup": "4:10 PM",
+      "warmup_note": "about"
+    },
+    "4": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "204": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "5": {
+      "warmup": "4:10 PM",
+      "warmup_note": "about"
+    },
+    "6": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "206": {
+      "warmup": "8:00 AM",
+      "warmup_note": "about"
+    },
+    "7": {
+      "warmup": "4:10 PM",
+      "warmup_note": "about"
+    }
+  },
+  "checkin": {},
+  "checkin_events_match": "\\b(400 ((Yard|[LS]C Meter) )?(IM|Individual Medley)|(500|1000|1650) (Yard )?Free(style)?|(400|800|1500) [LS]C Meter Free(style)?)$",
+  "checkin_note": "Coaches typically do positive check-in for distance events (400 IM, 500 free and longer). Whether it's required depends on the meet and session; coaches confirm. Nothing for parents to do.",
+  "fast_to_slow_events": [],
+  "own_timer_events": [],
+  "notes": [
+    "All times of day are estimates from the host's timeline. Heats and lanes appear only once the host posts heat sheets and the coach uploads them.",
+    "Parents and spectators sit in the stands. Only swimmers, coaches and officials on deck."
+  ],
+  "has_invite": false
+}
