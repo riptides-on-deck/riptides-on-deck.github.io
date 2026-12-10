@@ -14,47 +14,70 @@
   }
  },
  "sessions": {
+  "1": {
+   "warmup": "4:30 PM",
+   "source": "host email",
+   "note": "Specifics 5:00–5:20. Relay swimmers arrive by 3:30 PM"
+  },
   "2": {
    "warmup": "7:30 AM",
    "on_deck": "7:15 AM",
    "pool": "Program",
    "source": "host email",
-   "note": "3 lanes, one shared with TCY and TRY"
+   "note": "3 lanes, one shared with TCY and TRY. Specifics 8:30–8:50"
   },
-  "202": {
-   "warmup": "7:30 AM",
-   "on_deck": "7:15 AM",
-   "pool": "Program",
+  "3": {
+   "warmup": "4:00 PM",
+   "on_deck": "3:45 PM",
    "source": "host email",
-   "note": "3 lanes, one shared with TCY and TRY"
+   "note": "No assigned lanes. Specifics 4:40–5:00"
   },
   "4": {
    "warmup": "8:00 AM",
    "on_deck": "7:45 AM",
    "pool": "West",
    "source": "host email",
-   "note": "3 lanes, one shared with TCY and TRY"
+   "note": "3 lanes, one shared with TCY and TRY. Specifics 8:30–8:50"
   },
-  "204": {
-   "warmup": "8:00 AM",
-   "on_deck": "7:45 AM",
-   "pool": "West",
+  "5": {
+   "warmup": "4:00 PM",
+   "on_deck": "3:45 PM",
    "source": "host email",
-   "note": "3 lanes, one shared with TCY and TRY"
+   "note": "No assigned lanes. Specifics 4:40–5:00"
   },
   "6": {
    "warmup": "8:00 AM",
    "on_deck": "7:45 AM",
    "pool": "East",
    "source": "host email",
-   "note": "2 lanes"
+   "note": "2 lanes. Specifics 8:30–8:50"
+  },
+  "7": {
+   "warmup": "4:00 PM",
+   "on_deck": "3:45 PM",
+   "source": "host email",
+   "note": "No assigned lanes. Specifics 4:40–5:00"
+  },
+  "202": {
+   "warmup": "7:30 AM",
+   "on_deck": "7:15 AM",
+   "pool": "Program",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY. Specifics 8:30–8:50"
+  },
+  "204": {
+   "warmup": "8:00 AM",
+   "on_deck": "7:45 AM",
+   "pool": "West",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY. Specifics 8:30–8:50"
   },
   "206": {
    "warmup": "8:00 AM",
    "on_deck": "7:45 AM",
    "pool": "East",
    "source": "host email",
-   "note": "2 lanes"
+   "note": "2 lanes. Specifics 8:30–8:50"
   }
  }
 }
