@@ -1,0 +1,60 @@
+{
+ "days": {
+  "1": {
+   "shirt": "Any Riptides shirt"
+  },
+  "2": {
+   "shirt": "New aqua Riptides shirt"
+  },
+  "3": {
+   "shirt": "Fan gear or black Riptides shirt"
+  },
+  "4": {
+   "shirt": "Any dark Riptides shirt"
+  }
+ },
+ "sessions": {
+  "2": {
+   "warmup": "7:30 AM",
+   "on_deck": "7:15 AM",
+   "pool": "Program",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY"
+  },
+  "202": {
+   "warmup": "7:30 AM",
+   "on_deck": "7:15 AM",
+   "pool": "Program",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY"
+  },
+  "4": {
+   "warmup": "8:00 AM",
+   "on_deck": "7:45 AM",
+   "pool": "West",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY"
+  },
+  "204": {
+   "warmup": "8:00 AM",
+   "on_deck": "7:45 AM",
+   "pool": "West",
+   "source": "host email",
+   "note": "3 lanes, one shared with TCY and TRY"
+  },
+  "6": {
+   "warmup": "8:00 AM",
+   "on_deck": "7:45 AM",
+   "pool": "East",
+   "source": "host email",
+   "note": "2 lanes"
+  },
+  "206": {
+   "warmup": "8:00 AM",
+   "on_deck": "7:45 AM",
+   "pool": "East",
+   "source": "host email",
+   "note": "2 lanes"
+  }
+ }
+}
