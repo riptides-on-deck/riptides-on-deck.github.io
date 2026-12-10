@@ -43,7 +43,7 @@ def main():
     found.sort(key=lambda x: order.get(x[1], 9))
 
     for p, kind, start, end, name in found:
-        if kind == "unknown" or (kind != "invite" and not start):
+        if kind in ("unknown", "warmups") or (kind != "invite" and not start):
             dest = incoming / "unrecognized"
             dest.mkdir(exist_ok=True)
             shutil.move(str(p), dest / p.name)

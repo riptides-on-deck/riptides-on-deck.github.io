@@ -13,7 +13,7 @@ def first_text(path, pages=1):
 
 
 def classify(path):
-    """-> (kind, start_date, end_date, meet_name). kind: psych | timeline | heatsheet | results | invite | unknown"""
+    """-> (kind, start_date, end_date, meet_name). kind: psych | timeline | heatsheet | results | warmups | invite | unknown"""
     t = first_text(path)
     # drop the "HY-TEK's MEET MANAGER 8.0 - <print date> Page 1" stamp so its date isn't taken for the meet's
     head = "\n".join(re.sub(r"HY-TEK'?s MEET MANAGER.*$", "", l) for l in t.splitlines()[:6])
@@ -32,6 +32,8 @@ def classify(path):
         kind = "heatsheet"
     elif re.search(r"\bResults\b", head, re.I):
         kind = "results"
+    elif re.search(r"Warm-?\s*up\s*#\s*\d|Warm-?\s*up\s+Assignments", t, re.I):
+        kind = "warmups"  # host's warm-up LANE sheet (2026-12-09: was taken for an invite) -- a person posts it
     elif re.search(r"SANCTION|Meet Director|WARM-?\s*UP|ENTRIES", t, re.I):
         kind = "invite"
         start, end = invite_dates(first_text(path, 2))

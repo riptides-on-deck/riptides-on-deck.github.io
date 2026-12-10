@@ -371,7 +371,9 @@ def handle(cfg, team, msg, notify, hashes, dry):
             except Exception as e:
                 held.append(f"{name}: unreadable PDF ({type(e).__name__})")
                 continue
-            if info["kind"] == "unknown":
+            if info["kind"] == "warmups":
+                held.append(f"{name}: warm-up lane assignments — ask Claude to post them")
+            elif info["kind"] == "unknown":
                 held.append(f"{name}: " + ("scanned picture, no text — ask Claude to read it" if info.get("scan") else "not a meet document"))
             elif info["kind"] in ("psych", "heatsheet", "results") and not info["team_entries"]:
                 held.append(f"{name}: {info['kind']} with no {team} swimmers — not published")

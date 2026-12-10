@@ -16,7 +16,7 @@ from pathlib import Path
 import pdfplumber
 
 TEAM = r"[A-Za-z0-9$&'. ]{1,30}?-[A-Z]{2}"
-TIME = r"NT|NS|\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2}"
+TIME = r"NT|NS|(?:\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2})[LSY]?"
 
 
 def mins(t):
@@ -35,7 +35,7 @@ def secs(t):
 
 
 # ---------------------------------------------------------------- timeline
-RE_SESSION = re.compile(r"Session:\s*(\d+)\s+(.+?)\s*$")
+RE_SESSION = re.compile(r"Session:\s*(\d+)([A-Z]?)\s+(.+?)\s*$")  # "2B" = a second pool running beside session 2
 RE_DAY = re.compile(r"Day of Meet:\s*(\d+)\s+Starts at\s+(\d{1,2}:\d{2}\s*[AP]M)", re.I)
 RE_ROW = re.compile(r"^(Prelims|Finals-S|Finals-1|Finals|Semis)\s+(\d+)\s+(.+?)\s+(\d+)\s+(\d+)\s+u?\s*(\d{1,2}:\d{2}\s*[AP]M)")
 RE_BREAK = re.compile(r"Break:\s*(\d+)\s*Min", re.I)
@@ -48,9 +48,13 @@ def parse_timeline(path):
         lines = [l.strip() for p in pdf.pages for l in (p.extract_text() or "").splitlines()]
     for l in lines:
         if m := RE_SESSION.search(l):
-            name = m.group(2)
+            name = m.group(3)
             pool = "Deep End" if re.search(r"deep", name, re.I) else "Shallow End" if re.search(r"shallow", name, re.I) else ""
-            cur = {"id": int(m.group(1)), "name": name, "pool": pool, "rows": [], "pending_break": 0}
+            if not pool and (pm := re.search(r"-\s*(\w+)\s+Pool\s*$", name)):  # "Friday Prelims - Girls Pool"
+                pool = pm.group(1)
+            # ids stay numbers (team-warmups keys, sort order): "2B" -> 202, "2C" -> 302; the host's label is kept
+            sid = int(m.group(1)) + (100 * (ord(m.group(2)) - 64) if m.group(2) else 0)
+            cur = {"id": sid, "host_id": m.group(1) + m.group(2), "name": name, "pool": pool, "rows": [], "pending_break": 0}
             sessions.append(cur)
         elif cur and (m := RE_DAY.search(l)):
             cur["day"], cur["start"] = int(m.group(1)), mins(m.group(2))
@@ -73,20 +77,34 @@ def parse_timeline(path):
 
 
 # ---------------------------------------------------------------- psych sheet
-RE_EV = re.compile(r"^(?:\S*#)?(\d+)\s+(?:\.\.\.\s*\()?((?:Girls|Boys|Mixed|Women|Men)\b.+?(?:Yard|Meter).+?)\)?$")
+RE_EV = re.compile(r"^(?:\S*#|Event\s+)?(\d+)\s+(?:\.\.\.\s*\()?((?:Girls|Boys|Mixed|Women|Men)\b.+?(?:Yard|Meter).+?)\)?$")
 RE_IND = re.compile(rf"^(\d+)\s+(.+?)\s+(\d{{1,2}})\s+({TEAM})\s+({TIME})$")
 RE_REL = re.compile(rf"^(\d+)\s+({TEAM})\s+([A-Z])\s+({TIME})$")
 RE_LEG = re.compile(r"([A-Z][A-Za-z'\-. ]*?, [A-Za-z'\-. ()]+?)\s*(\d{1,2})(?=\s|[A-Z]|$)")
+
+
+def column_edges(pdf):
+    """Column boundaries from where "Event" headings start across the whole sheet (2026-12-09: the Capital
+    Classic prints TWO columns, Speedo printed three). Falls back to thirds."""
+    w = pdf.pages[0].width
+    xs = sorted({round(x["x0"]) for p in pdf.pages for x in p.extract_words() if x["text"] == "Event"})
+    starts = []
+    for x in xs:
+        if not starts or x - starts[-1] > 100:
+            starts.append(x)
+    if len(starts) < 2:
+        return [i * w / 3 for i in range(4)]
+    return [0] + [x - 6 for x in starts[1:]] + [w]
 
 
 def parse_psych(path):
     events, ev, last_relay = {}, None, None
     with pdfplumber.open(path) as pdf:
         meet_line = (pdf.pages[0].extract_text() or "").splitlines()[1]
+        edges = column_edges(pdf)
         for page in pdf.pages:
-            w = page.width
-            for i in range(3):
-                text = page.crop((i * w / 3, 0, (i + 1) * w / 3, page.height)).extract_text(x_tolerance=1.5) or ""
+            for x0, x1 in zip(edges, edges[1:]):
+                text = page.crop((x0, 0, x1, page.height)).extract_text(x_tolerance=1.5) or ""
                 for l in text.splitlines():
                     l = re.sub(r"\s+#\s*$", "", l.strip())  # '#' bleeding in from the next column's header
                     if m := RE_EV.match(l):
@@ -105,7 +123,7 @@ def parse_psych(path):
                         ev["entries"].append(last_relay)
                     elif ev["relay"] and last_relay is not None and (legs := RE_LEG.findall(l)):
                         last_relay["legs"] += [{"name": n.strip(), "age": int(a)} for n, a in legs]
-    meet = re.sub(r"\s*-\s*-\s*.*$", "", meet_line).strip()
+    meet = re.sub(r"\s*-\s*-?\s*\d{1,2}/\d{1,2}/\d{4}.*$", "", meet_line).strip()
     return meet, events
 
 
