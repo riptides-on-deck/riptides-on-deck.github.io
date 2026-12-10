@@ -37,6 +37,9 @@ def read_invite(path):
         loc = re.sub(r"\.?\s*\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}.*$", "", m.group(1)).strip(" .")
         venue, _, addr = loc.partition(",")
         out["venue"], out["address"] = venue.strip(), addr.strip() or venue.strip()
+    elif m := re.search(r"^Location\s*:\s*(.+)\n(\d+ .+)\n(.+?, [A-Z]{2} \d{5})", t, re.M):
+        # "Location: Triangle Aquatic Center" / "275 Convention Drive" / "Cary, NC 27511" (2026-12-10 packet)
+        out["venue"], out["address"] = m.group(1).strip(), f"{m.group(2).strip()}, {m.group(3).strip()}"
 
     # warm-ups: one statement per bullet; sub-lines inherit the bullet's heading
     wu = section(t, r"WARM-?\s*UPS?")
