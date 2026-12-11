@@ -59,20 +59,27 @@ def main():
         meet_dir = meets / start.isoformat()
         (meet_dir / "source").mkdir(parents=True, exist_ok=True)
         if kind == "results":
-            # the host's full results (2026-12-06): one per meet; a resent OLDER print never replaces a newer one
-            dest = meet_dir / "source" / "results.pdf"
+            # the host's results (2026-12-06); since 2026-12-10 every results PDF is KEPT in meets/<slug>/results/
+            # and parse_results merges them by print stamp (a session's results never wipe an earlier session's)
             if not (meet_dir / "source" / "psych.pdf").exists():
                 (incoming / "unrecognized").mkdir(exist_ok=True)
                 shutil.move(str(p), incoming / "unrecognized" / p.name)
                 log.append(f"WARNING {p.name}: results for a meet that isn't on the site ({start}); moved to incoming/unrecognized/")
                 continue
-            if dest.exists() and (hytek.printed_at(dest) or "") > (hytek.printed_at(p) or ""):
+            rdir = meet_dir / "results"
+            rdir.mkdir(exist_ok=True)
+            body = p.read_bytes()
+            known = [meet_dir / "source" / "results.pdf", *rdir.glob("*.pdf")]
+            if any(k.exists() and k.read_bytes() == body for k in known):
                 p.unlink()
-                log.append(f"WARNING {p.name}: older than the results already on the site for {meet_dir.name}; ignored")
+                log.append(f"results {p.name}: already on the site for {meet_dir.name}; ignored")
                 continue
-            replaced = dest.exists()
+            stem = re.sub(r"[^a-z0-9]+", "-", p.stem.lower()).strip("-") or "results"
+            dest, n = rdir / f"{stem}.pdf", 2
+            while dest.exists():
+                dest, n = rdir / f"{stem}-{n}.pdf", n + 1
             shutil.move(str(p), dest)
-            log.append(f"results {'replaced' if replaced else 'added'} for meet {meet_dir.name} ({p.name})")
+            log.append(f"results added for meet {meet_dir.name} ({p.name} -> results/{dest.name})")
             continue
         if kind == "heatsheet":
             try:

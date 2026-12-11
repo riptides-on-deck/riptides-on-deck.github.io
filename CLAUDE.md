@@ -144,6 +144,9 @@ doesn't match a psych entry is left off with a WARNING. A resent OLDER print nev
 watcher publishes results with team swimmers like heat sheets. app.js: result line on every swim, gold "★ New X cut"
 on the event's best swim, and a swimmer **Results** tab (meet recap) that opens by default once the meet is over.
 Unofficial — the host's results win. Team-wide recap tab: not built yet (coach's idea #3).
+**Session results (2026-12-10):** every results PDF is kept in `meets/<slug>/results/` (older meets: the single
+`source/results.pdf`) and merged by HY-TEK print stamp — a newer PDF replaces only the event+round sections it
+prints, so one session's results never wipe another's. Byte-identical re-sends are ignored.
 
 ## Heat sheet photos from the deck (`scripts/photo_heats.py`, added 2026-12-02)
 The coach sends phone photos of heat sheets in THIS chat. A photo has no text layer, so Claude reads it.

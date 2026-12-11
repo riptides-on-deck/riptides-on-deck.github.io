@@ -16,6 +16,14 @@ For every swim it also works out, from meet.json (the psych sheet):
   new_cuts   standards the RESULT meets that the SEED did not ("new cut earned")
 Unofficial: the host's results win. Nothing here is guessed -- a line we can't read is skipped and
 counted in "unread".
+
+SESSION RESULTS (2026-12-10, Capital Classic): a host may post results one session at a time. Every results PDF
+for a meet is kept (meets/<slug>/results/*.pdf, plus the older single source/results.pdf) and they are MERGED in
+print-stamp order: a newer PDF replaces only the event+round sections it prints, so Thursday's results stay when
+Friday's arrive. A single PDF gives exactly what it always did.
+Also: a cut tag after the time ("27.37 YNAT") is ignored, and a first name cut off by the host's column
+("Huffman, Remingto 1n3 M") is put back together and matched to the ONE psych entrant in that event with the
+same team, last name and age (as the heat-sheet reader does).
 """
 import json, re, sys
 from pathlib import Path
@@ -28,8 +36,10 @@ TEAM_RE = r"[A-Za-z0-9][A-Za-z0-9 .&']*?(?:-[A-Z0-9]{1,4})?-[A-Z]{2}"  # "CA-Y-V
 RE_EVENT = re.compile(r"^Event\s+(\d+)\s+(.+)$")
 RE_CONT = re.compile(r"^(A - Final|B - Final|C - Final|Preliminaries|Finals)\s*\.\.\.\s*\(Event\s+(\d+)\s+(.+)\)\s*$")
 RE_SECTION = re.compile(r"^(A|B|C) - Final\b|^Preliminaries\b")
-RE_IND = re.compile(r"^(\*?\d+|---)\s+(.+?,.*?)\s+(\d{1,2})\s*(" + TEAM_RE + r")\s+(NS|SCR|DFS|DQ(?:\s+[JX]?[\d:.]+|\s+DQ)?|[JX]?[\d:]*\d\.\d\d)\s*$")
-RE_REL = re.compile(r"^(\*?\d+|---)\s+(" + TEAM_RE + r")\s+([A-Z])\s+(NS|SCR|DFS|DQ(?:\s+[\d:.]+)?|[JX]?[\d:]*\d\.\d\d)\s*$")
+TAG = r"(?:\s+[A-Z]{2,6})?"  # "27.37 YNAT": cut tag after the time (2026-12-10)
+RE_IND = re.compile(r"^(\*?\d+|---)\s+(.+?,.*?)\s+(\d{1,2})\s*(" + TEAM_RE + r")\s+(NS|SCR|DFS|DQ(?:\s+[JX]?[\d:.]+|\s+DQ)?|[JX]?[\d:]*\d\.\d\d)" + TAG + r"\s*$")
+RE_REL = re.compile(r"^(\*?\d+|---)\s+(" + TEAM_RE + r")\s+([A-Z])\s+(NS|SCR|DFS|DQ(?:\s+[\d:.]+)?|[JX]?[\d:]*\d\.\d\d)" + TAG + r"\s*$")
+RE_CLIP = re.compile(r"\s(\d)(?:[a-z]{1,3}|\s[A-Z])(\d)(?:\s[A-Z])?(?=\s*" + TEAM_RE + r"\s)")
 RE_LEG = re.compile(r"(\d)\)\s+(.+?,.+?)\s+(\d{1,2})(?=\s+\d\)|\s*$)")
 
 
@@ -54,11 +64,12 @@ def status_time(tail):
 def parse(path, team):
     """-> {"swims": [...], "relays": [...], "unread": n}; team lines only."""
     swims, relays, unread = [], [], 0
+    printed = set()  # (event, round) sections this PDF prints -- what it replaces when merged
     ev = name = rnd = final = None
     last_relay = None
     for lines in columns(path):
         for raw in lines:
-            l = raw.strip()
+            l = RE_CLIP.sub(r" \1\2", raw.strip())
             m = RE_CONT.match(l)
             if m:
                 ev, name = int(m.group(2)), m.group(3)
@@ -83,6 +94,8 @@ def parse(path, team):
                 continue
             if RE_IND.match(l) or RE_REL.match(l):
                 last_relay = None  # a DQ reason line may sit between a relay and its legs -- keep waiting
+            if ev is not None and rnd != "skip":
+                printed.add((ev, rnd))
             if ev is None or rnd == "skip" or team not in l:
                 continue
             m = RE_IND.match(l)
@@ -103,20 +116,52 @@ def parse(path, team):
                 relays.append(last_relay)
                 continue
             unread += 1
-    return {"swims": swims, "relays": relays, "unread": unread}
+    return {"swims": swims, "relays": relays, "unread": unread, "printed_sections": sorted(printed)}
+
+
+def results_pdfs(meet_dir):
+    """Every results PDF for the meet, oldest print first (the single source/results.pdf of older meets too)."""
+    from hytek import printed_at
+    pdfs = [p for p in [meet_dir / "source" / "results.pdf"] if p.exists()] + sorted((meet_dir / "results").glob("*.pdf"))
+    return sorted(pdfs, key=lambda p: printed_at(str(p)) or "")
+
+
+def merged(meet_dir, team):
+    """Parse every results PDF; a newer one replaces only the (event, round) sections it prints."""
+    data = {"swims": [], "relays": [], "unread": 0}
+    for pdf in results_pdfs(meet_dir):
+        d = parse(pdf, team)
+        sec = set(map(tuple, d["printed_sections"]))
+        # a single-age final prints as "timed" (fixed up later): it replaces that event's finals too
+        cover = sec | {(e, "finals") for e, r in sec if r == "timed"} | {(e, "timed") for e, r in sec if r == "finals"}
+        data["swims"] = [s for s in data["swims"] if (s["event"], s["round"]) not in cover] + d["swims"]
+        data["relays"] = [r for r in data["relays"] if (r["event"], r["round"]) not in cover] + d["relays"]
+        data["unread"] += d["unread"]
+    return data
 
 
 def build(meet_dir, team):
     """meet_dir/source/results.pdf + meet.json -> meet_dir/results.json. Returns a log line (or None)."""
     meet_dir = Path(meet_dir)
-    pdf = meet_dir / "source" / "results.pdf"
     out = meet_dir / "results.json"
-    if not pdf.exists():
+    pdfs = results_pdfs(meet_dir)
+    if not pdfs:
         return None
     meet = json.loads((meet_dir / "meet.json").read_text())
     standards = build_meet.load_standards(meet_dir.parent.parent, meet["meet"].get("course"))
     sw_by = {s["id"]: s for s in meet["swimmers"]}
-    data = parse(pdf, team)
+    data = merged(meet_dir, team)
+    entrants = {}
+    for sid, sw in sw_by.items():
+        for e in sw["entries"]:
+            entrants.setdefault(e["event"], []).append(sid)
+    for s in data["swims"]:  # first name cut off by the host's column -> the ONE matching psych entrant
+        if s["key"] not in sw_by:
+            p = s["key"].split("|")
+            hits = [k for k in entrants.get(s["event"], []) if len(p) == 4 and len(p[2]) >= 4 and
+                    (q := k.split("|"))[0] == p[0] and q[1] == p[1] and q[3] == p[3] and q[2].startswith(p[2])]
+            if len(hits) == 1:
+                s["key"] = hits[0]
     # single-age finals ("Event 35 Girls 11 Year Olds ...") print no "A - Final" heading: a "timed" swim in an
     # event that also has a prelims swim is that event's final
     pre = {(s["key"], s["event"]) for s in data["swims"] if s["round"] == "prelims"}
@@ -142,7 +187,7 @@ def build(meet_dir, team):
                              for c in cuts if c["met"] and c["label"] not in seed_met]
     data["swims"] = [s for s in data["swims"] if "seed" in s]
     from hytek import printed_at
-    data["printed"] = printed_at(str(pdf))
+    data["printed"] = max((printed_at(str(p)) or "" for p in pdfs), default="") or None
     data["note"] = "Unofficial — from the host's results PDF; the host's results win."
     out.write_text(json.dumps(data, indent=1))
     msg = (f"results {meet_dir.name}: {len(data['swims'])} {team} swim results, {len(data['relays'])} relays, "
