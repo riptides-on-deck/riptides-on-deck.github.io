@@ -1414,6 +1414,9 @@
     "VABR|allen|parker|14": 2
    },
    "sheet": "Photo: Fri finals (East pool scan)",
+   "alternate_prelims": {
+    "VABR|allen|parker|14": "1:05.79"
+   },
    "partial": true
   },
   "214": {
@@ -1515,12 +1518,12 @@
    "partial": true
   }
  },
- "updated": "2026-12-11T21:08:02+00:00",
+ "updated": "2026-12-11T21:15:15+00:00",
  "sheets": [
   {
-   "file": "photo-20261211-160802.json",
+   "file": "photo-20261211-161515.json",
    "label": "Photo: Fri finals (East pool scan)",
-   "uploaded": "2026-12-11T21:08:02+00:00",
+   "uploaded": "2026-12-11T21:15:15+00:00",
    "printed": null
   },
   {

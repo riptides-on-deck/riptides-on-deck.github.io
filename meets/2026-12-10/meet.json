@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:57",
+ "generated": "2026-12-11T21:16",
  "meet": {
   "slug": "2026-12-10",
   "title": "YOTA-Arena Capital Classic Meet",
@@ -407,6 +407,26 @@
    "warmup_note": "about",
    "note": null,
    "rows": [
+    {
+     "round": "Finals-2",
+     "event": 203,
+     "name": "Girls 13 & Over 200 Freestyle Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1030,
+     "break_before": 0,
+     "duration": 6
+    },
+    {
+     "round": "Finals-2",
+     "event": 204,
+     "name": "Boys 13 & Over 200 Freestyle Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1036,
+     "break_before": 0,
+     "duration": 5
+    },
     {
      "round": "Finals",
      "event": 205,
@@ -1030,7 +1050,27 @@
      "heats": 4,
      "start": 1151,
      "break_before": 0,
-     "duration": 42
+     "duration": 23
+    },
+    {
+     "round": "Finals-2",
+     "event": 323,
+     "name": "Girls 13 & Over 400 Freestyle Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1174,
+     "break_before": 0,
+     "duration": 10
+    },
+    {
+     "round": "Finals-2",
+     "event": 324,
+     "name": "Boys 13 & Over 400 Freestyle Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1184,
+     "break_before": 0,
+     "duration": 9
     }
    ]
   },
@@ -1415,7 +1455,27 @@
      "heats": 1,
      "start": 1146,
      "break_before": 0,
-     "duration": 25
+     "duration": 4
+    },
+    {
+     "round": "Finals-2",
+     "event": 417,
+     "name": "Girls 13 & Over 400 Medley Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1150,
+     "break_before": 0,
+     "duration": 11
+    },
+    {
+     "round": "Finals-2",
+     "event": 418,
+     "name": "Boys 13 & Over 400 Medley Relay",
+     "entries": 16,
+     "heats": 2,
+     "start": 1161,
+     "break_before": 0,
+     "duration": 10
     }
    ]
   }
@@ -1669,10 +1729,33 @@
     "day": 2,
     "pool": "Girls"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 203,
+    "name": "Girls 13 & Over 200 Freestyle Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1030,
+    "break_before": 0,
+    "duration": 6,
+    "session": 3,
+    "day": 2,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 34
+   "field": 34,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "1:42.26",
+     "a_final": "1:40.57"
+    }
+   }
   },
   "204": {
    "event": 204,
@@ -1692,10 +1775,33 @@
     "day": 2,
     "pool": "Boys"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 204,
+    "name": "Boys 13 & Over 200 Freestyle Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1036,
+    "break_before": 0,
+    "duration": 5,
+    "session": 3,
+    "day": 2,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 38
+   "field": 38,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "1:31.96",
+     "a_final": "1:29.30"
+    }
+   }
   },
   "205": {
    "event": 205,
@@ -3520,7 +3626,7 @@
     "heats": 4,
     "start": 1151,
     "break_before": 0,
-    "duration": 42,
+    "duration": 23,
     "session": 5,
     "day": 3,
     "pool": ""
@@ -3569,10 +3675,33 @@
     "day": 3,
     "pool": "Girls"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 323,
+    "name": "Girls 13 & Over 400 Freestyle Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1174,
+    "break_before": 0,
+    "duration": 10,
+    "session": 5,
+    "day": 3,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 31
+   "field": 31,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "3:43.24",
+     "a_final": "3:36.42"
+    }
+   }
   },
   "324": {
    "event": 324,
@@ -3592,10 +3721,33 @@
     "day": 3,
     "pool": "Boys"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 324,
+    "name": "Boys 13 & Over 400 Freestyle Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1184,
+    "break_before": 0,
+    "duration": 9,
+    "session": 5,
+    "day": 3,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 38
+   "field": 38,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "3:21.42",
+     "a_final": "3:16.04"
+    }
+   }
   },
   "325": {
    "event": 325,
@@ -4379,7 +4531,7 @@
     "heats": 1,
     "start": 1146,
     "break_before": 0,
-    "duration": 25,
+    "duration": 4,
     "session": 7,
     "day": 4,
     "pool": ""
@@ -4417,10 +4569,33 @@
     "day": 4,
     "pool": "Girls"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 417,
+    "name": "Girls 13 & Over 400 Medley Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1150,
+    "break_before": 0,
+    "duration": 11,
+    "session": 7,
+    "day": 4,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 31
+   "field": 31,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "4:05.10",
+     "a_final": "3:59.01"
+    }
+   }
   },
   "418": {
    "event": 418,
@@ -4440,10 +4615,33 @@
     "day": 4,
     "pool": "Boys"
    },
-   "final": null,
+   "final": {
+    "round": "Finals-2",
+    "event": 418,
+    "name": "Boys 13 & Over 400 Medley Relay",
+    "entries": 16,
+    "heats": 2,
+    "start": 1161,
+    "break_before": 0,
+    "duration": 10,
+    "session": 7,
+    "day": 4,
+    "pool": ""
+   },
    "fast_to_slow": false,
    "own_timer": false,
-   "field": 37
+   "field": 37,
+   "finals_rule": {
+    "per_age": false,
+    "count": 16,
+    "a_final": 8
+   },
+   "cutoffs": {
+    "all": {
+     "finals": "3:41.07",
+     "a_final": "3:32.13"
+    }
+   }
   },
   "419": {
    "event": 419,
