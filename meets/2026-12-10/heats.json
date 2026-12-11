@@ -1325,12 +1325,14 @@
     "VABR|queen|mallory|13": {
      "heat": 1,
      "lane": 3,
+     "prelim": "2:00.32",
      "final": "D",
      "group": null
     },
     "VABR|perkins|devon|15": {
      "heat": 2,
      "lane": 7,
+     "prelim": "1:57.84",
      "final": "C",
      "group": null
     }
@@ -1345,12 +1347,14 @@
     "VABR|mizuba|max|17": {
      "heat": 2,
      "lane": 8,
+     "prelim": "1:47.28",
      "final": "C",
      "group": null
     },
     "VABR|thompson|aspen|17": {
      "heat": 3,
      "lane": 6,
+     "prelim": "1:45.29",
      "final": "B",
      "group": null
     }
@@ -1365,18 +1369,21 @@
     "VABR|sturgill|kennedy|17": {
      "heat": 3,
      "lane": 6,
+     "prelim": "1:08.19",
      "final": "B",
      "group": null
     },
     "VABR|stephenson|eva|15": {
      "heat": 4,
      "lane": 3,
+     "prelim": "1:05.12",
      "final": "A",
      "group": null
     },
     "VABR|howes|maddie|17": {
      "heat": 4,
      "lane": 8,
+     "prelim": "1:06.09",
      "final": "A",
      "group": null
     }
@@ -1391,12 +1398,14 @@
     "VABR|sawyer|tucker|17": {
      "heat": 2,
      "lane": 4,
+     "prelim": "1:00.49",
      "final": "C",
      "group": null
     },
     "VABR|woodford|bryce|18": {
      "heat": 3,
      "lane": 2,
+     "prelim": "59.95",
      "final": "B",
      "group": null
     }
@@ -1412,7 +1421,8 @@
    "entries": {
     "VABR|grish|aidan|11": {
      "heat": 1,
-     "lane": 5
+     "lane": 5,
+     "prelim": "31.26"
     }
    },
    "alternates": {},
@@ -1425,24 +1435,28 @@
     "VABR|queen|mallory|13": {
      "heat": 1,
      "lane": 4,
+     "prelim": "1:00.68",
      "final": "D",
      "group": null
     },
     "VABR|livingston|bea|16": {
      "heat": 2,
      "lane": 2,
+     "prelim": "1:00.08",
      "final": "C",
      "group": null
     },
     "VABR|stephenson|eva|15": {
      "heat": 4,
      "lane": 1,
+     "prelim": "58.48",
      "final": "A",
      "group": null
     },
     "VABR|sturgill|kennedy|17": {
      "heat": 4,
      "lane": 7,
+     "prelim": "57.88",
      "final": "A",
      "group": null
     }
@@ -1457,24 +1471,28 @@
     "VABR|queen|oliver|13": {
      "heat": 1,
      "lane": 1,
+     "prelim": "56.53",
      "final": "D",
      "group": null
     },
     "VABR|sturgill|beau|14": {
      "heat": 1,
      "lane": 2,
+     "prelim": "56.13",
      "final": "D",
      "group": null
     },
     "VABR|mizuba|max|17": {
      "heat": 2,
      "lane": 7,
+     "prelim": "53.25",
      "final": "C",
      "group": null
     },
     "VABR|biscotte|carter|17": {
      "heat": 4,
      "lane": 1,
+     "prelim": "51.40",
      "final": "A",
      "group": null
     }
@@ -1488,7 +1506,8 @@
    "entries": {
     "VABR|grish|aidan|11": {
      "heat": 1,
-     "lane": 8
+     "lane": 8,
+     "prelim": "1:07.61"
     }
    },
    "alternates": {},
@@ -1496,12 +1515,12 @@
    "partial": true
   }
  },
- "updated": "2026-12-11T20:55:03+00:00",
+ "updated": "2026-12-11T21:08:02+00:00",
  "sheets": [
   {
-   "file": "photo-20261211-155503.json",
+   "file": "photo-20261211-160802.json",
    "label": "Photo: Fri finals (East pool scan)",
-   "uploaded": "2026-12-11T20:55:03+00:00",
+   "uploaded": "2026-12-11T21:08:02+00:00",
    "printed": null
   },
   {
