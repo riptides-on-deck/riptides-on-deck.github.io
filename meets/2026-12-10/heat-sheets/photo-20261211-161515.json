@@ -3,8 +3,8 @@
  "session": "Photo \u00b7 Finals",
  "label": "Photo: Fri finals (East pool scan)",
  "printed": null,
- "uploaded": "2026-12-11T21:08:02+00:00",
- "file": "photo-20261211-160802.json",
+ "uploaded": "2026-12-11T21:15:15+00:00",
+ "file": "photo-20261211-161515.json",
  "events": [
   {
    "event": 207,
@@ -180,7 +180,8 @@
        "team": "VABR",
        "name": "Allen, Parker",
        "age": 14,
-       "rank": 2
+       "rank": 2,
+       "prelim": "1:05.79"
       }
      ]
     }
