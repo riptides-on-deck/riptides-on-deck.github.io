@@ -37,7 +37,7 @@ def secs(t):
 # ---------------------------------------------------------------- timeline
 RE_SESSION = re.compile(r"Session:\s*(\d+)([A-Z]?)\s+(.+?)\s*$")  # "2B" = a second pool running beside session 2
 RE_DAY = re.compile(r"Day of Meet:\s*(\d+)\s+Starts at\s+(\d{1,2}:\d{2}\s*[AP]M)", re.I)
-RE_ROW = re.compile(r"^(Prelims|Finals-S|Finals-1|Finals|Semis)\s+(\d+)\s+(.+?)\s+(\d+)\s+(\d+)\s+u?\s*(\d{1,2}:\d{2}\s*[AP]M)")
+RE_ROW = re.compile(r"^(Prelims|Finals-S|Finals-\d|Finals|Semis)\s+(\d+)\s+(.+?)\s+(\d+)\s+(\d+)\s+u?\s*(\d{1,2}:\d{2}\s*[AP]M)")
 RE_BREAK = re.compile(r"Break:\s*(\d+)\s*Min", re.I)
 RE_FINISH = re.compile(r"Finish Time\s+(\d{1,2}:\d{2}\s*[AP]M)")
 
@@ -278,7 +278,8 @@ def build(meet_dir):
         elif "Finals-S" in rounds:
             e["type"] = "timed_final_top_heat_at_night"
             e["swim"] = rounds["Finals-S"]
-            e["final"] = rounds.get("Finals-1")
+            # the night heats: "Finals-1" = top heat (Speedo 2026), "Finals-2" = top 2 heats (Capital Classic 2026)
+            e["final"] = next((rounds[k] for k in sorted(rounds) if re.fullmatch(r"Finals-\d", k)), None)
         else:
             e["type"] = "timed_final"
             e["swim"] = apps[0]
@@ -289,7 +290,8 @@ def build(meet_dir):
             e["field"] = len(psych[num]["entries"])
         if e["final"]:
             e["finals_rule"] = finals_rule(e["name"], e["final"]["entries"], e["final"]["heats"],
-                                           cfg.get("protected_ages"), cfg.get("a_final_size"))
+                                           None if e["relay"] else cfg.get("protected_ages"),  # relays: no age heat
+                                           cfg.get("a_final_size"))
         events[num] = e
 
     # finals cutoffs from the psych sheet (seed of the last qualifier, by age band where it applies)

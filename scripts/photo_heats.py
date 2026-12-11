@@ -111,6 +111,8 @@ def check(meet_dir, draft):
         if (ev["event"], key) in seen_sw:
             errors.append(f"{where}: {who} is listed twice in {short(ev)}"); continue
         seen_sw.add((ev["event"], key))
+        if "prelim" in x and not re.fullmatch(r"(\d{1,2}:)?\d{1,2}\.\d{2}", str(x["prelim"])):
+            errors.append(f"{where}: {who}: prelim time '{x['prelim']}' isn't a time like 1:02.34"); continue
         if "alternate" in x:
             if rnd != "finals":
                 errors.append(f"{where}: alternates only appear on finals sheets"); continue
@@ -163,7 +165,7 @@ def readback(draft, good):
         parts = []
         for g in sorted(by[num], key=lambda g: (g.get("heat") or 99, g.get("lane") or 0, g.get("alternate") or 0)):
             if "alternate" in g:
-                parts.append(f"{g['_who']} Alt #{g['alternate']}")
+                parts.append(f"{g['_who']} Alt #{g['alternate']}{(' prelim ' + g['prelim']) if g.get('prelim') else ''}")
             else:
                 parts.append(f"{g['_who']} H{g['heat']}{('/' + str(g['of'])) if g.get('of') else ''} L{g['lane']}"
                              f"{(' @' + g['start']) if g.get('start') else ''}"
@@ -188,7 +190,8 @@ def to_sheet(draft, good, team, stamp):
         if "alternate" in g:
             if not e["alternates"]:
                 e["alternates"].append({"alternates": True, "group": None, "entries": []})
-            e["alternates"][0]["entries"].append({**entry, "rank": g["alternate"]})
+            e["alternates"][0]["entries"].append({**entry, "rank": g["alternate"],
+                                                  **({"prelim": g["prelim"]} if g.get("prelim") else {})})
             continue
         entry["lane"] = g["lane"]
         if g.get("prelim"):

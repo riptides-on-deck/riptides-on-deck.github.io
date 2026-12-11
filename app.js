@@ -74,7 +74,7 @@
       const e = src.entries?.[key];
       if (e) return { loaded: true, ...e };
       const alt = src.alternates?.[key];
-      if (alt) return { loaded: true, alternate: alt };
+      if (alt) return { loaded: true, alternate: alt, prelim: src.alternate_prelims?.[key] };
       if (src.partial) return null;  // from a deck photo: not on it yet is NOT "not on sheet"
       return { loaded: true, missing: true };
     };
@@ -132,8 +132,17 @@
     const key = `${M.meet.team}|${rel.relay}`;
     const bucket = /final/i.test(session(e.swim.session).name) ? "finals" : "heats";
     const spot = realSpot(rel.event, key, bucket, e.type === "timed_final");
-    return { kind: "relay", rel, e, row: e.swim, session: e.swim.session, day: e.swim.day, definite: true, spot,
-      t: spot.heat ? heatTime(e.swim, spot.heat, spot.of, spot.start) : e.swim.start, real: !!spot.heat };
+    // timed final with its top heat(s) at night (timeline "Finals-S" + "Finals-1/-2"): the last e.final.heats heats
+    // on the sheet swim in the evening session; before a heat sheet, the top e.final.entries seeds do. The morning
+    // sheet's printed "Starts at" for those heats is not when they swim, so it's ignored (Capital Classic, 12-11).
+    let row = e.swim, heat = spot.heat, start = spot.start, of = spot.of;
+    if (e.type === "timed_final_top_heat_at_night" && e.final) {
+      const firstNight = (spot.of || 0) - (e.final.heats || 1) + 1;
+      const night = spot.heat ? spot.of && spot.heat >= firstNight : rel.rank <= e.final.entries;
+      if (night) { row = e.final; start = null; if (spot.heat) { heat = spot.heat - firstNight + 1; of = e.final.heats; } }
+    }
+    return { kind: "relay", rel, e, row, session: row.session, day: row.day, definite: true, spot, atNight: row !== e.swim,
+      t: spot.heat ? heatTime(row, heat, of, start) : row.start, real: !!spot.heat };
   }
   // some psych sheets list a relay with no swimmers (Capital Classic 2026: "VABR-VA A 1:49.68"): it belongs to
   // nobody's plan, so the Team tab adds it on its own, shown as "VABR A relay" like the heat sheet
@@ -256,7 +265,7 @@
       let status;
       const isProt = !!(fi.rule.protected && fi.rule.protected.ages.includes(sw.age));
       if (fi.spot.heat) status = `<span class="pill in">Made finals${fi.spot.prelim ? ` with a ${esc(fi.spot.prelim)}` : ""}</span> ${spotTags(fi)}`;
-      else if (fi.spot.alternate) status = `<span class="pill alt">Alternate #${fi.spot.alternate}</span>`;
+      else if (fi.spot.alternate) status = `<span class="pill alt">Alternate #${fi.spot.alternate}${fi.spot.prelim ? ` with a ${esc(fi.spot.prelim)}` : ""}</span>`;
       else if (fi.out) status = `<span class="pill out">Did not make finals</span>`;
       else if (fi.seededIn) status = en.band_rank <= fi.rule.count ? `<span class="pill in">Seeded in (${ord(en.band_rank)})</span>`
         : `<span class="pill in">Seeded into the 13-14 heat (${ord(en.protected_rank)} 13-14 after the top ${fi.rule.count})</span>`;

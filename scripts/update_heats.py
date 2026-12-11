@@ -54,6 +54,8 @@ def merge(sheets, team, prelim=False):
                 for x in a["entries"]:
                     if x["team"].split("-")[0] == team and "name" in x:
                         slot["alternates"][swimmer_key(x["name"], x["age"], x["team"])] = x["rank"]
+                        if prelim and x.get("prelim"):
+                            slot.setdefault("alternate_prelims", {})[swimmer_key(x["name"], x["age"], x["team"])] = x["prelim"]
             if sh.get("source") == "photo":
                 # a photo shows only part of an event (photo_heats.py): it ADDS swimmers, and a second
                 # photo of the same event combines with the first instead of replacing it
@@ -61,6 +63,8 @@ def merge(sheets, team, prelim=False):
                 prev = out[b].get(str(e["event"]))
                 if prev and prev.get("partial"):
                     prev["entries"].update(slot["entries"]); prev["alternates"].update(slot["alternates"])
+                    if slot.get("alternate_prelims"):
+                        prev.setdefault("alternate_prelims", {}).update(slot["alternate_prelims"])
                     prev["of"] = prev["of"] or slot["of"]
                     continue
             else:
