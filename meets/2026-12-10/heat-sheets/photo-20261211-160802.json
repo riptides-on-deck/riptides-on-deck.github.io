@@ -3,8 +3,8 @@
  "session": "Photo \u00b7 Finals",
  "label": "Photo: Fri finals (East pool scan)",
  "printed": null,
- "uploaded": "2026-12-11T20:55:03+00:00",
- "file": "photo-20261211-155503.json",
+ "uploaded": "2026-12-11T21:08:02+00:00",
+ "file": "photo-20261211-160802.json",
  "events": [
   {
    "event": 207,
@@ -20,7 +20,8 @@
        "team": "VABR",
        "name": "Queen, Mallory",
        "age": 13,
-       "lane": 3
+       "lane": 3,
+       "prelim": "2:00.32"
       }
      ],
      "final": "D",
@@ -35,7 +36,8 @@
        "team": "VABR",
        "name": "Perkins, Devon",
        "age": 15,
-       "lane": 7
+       "lane": 7,
+       "prelim": "1:57.84"
       }
      ],
      "final": "C",
@@ -58,7 +60,8 @@
        "team": "VABR",
        "name": "Mizuba, Max",
        "age": 17,
-       "lane": 8
+       "lane": 8,
+       "prelim": "1:47.28"
       }
      ],
      "final": "C",
@@ -73,7 +76,8 @@
        "team": "VABR",
        "name": "Thompson, Aspen",
        "age": 17,
-       "lane": 6
+       "lane": 6,
+       "prelim": "1:45.29"
       }
      ],
      "final": "B",
@@ -96,7 +100,8 @@
        "team": "VABR",
        "name": "Sturgill, Kennedy",
        "age": 17,
-       "lane": 6
+       "lane": 6,
+       "prelim": "1:08.19"
       }
      ],
      "final": "B",
@@ -111,13 +116,15 @@
        "team": "VABR",
        "name": "Stephenson, Eva",
        "age": 15,
-       "lane": 3
+       "lane": 3,
+       "prelim": "1:05.12"
       },
       {
        "team": "VABR",
        "name": "Howes, Maddie",
        "age": 17,
-       "lane": 8
+       "lane": 8,
+       "prelim": "1:06.09"
       }
      ],
      "final": "A",
@@ -140,7 +147,8 @@
        "team": "VABR",
        "name": "Sawyer, Tucker",
        "age": 17,
-       "lane": 4
+       "lane": 4,
+       "prelim": "1:00.49"
       }
      ],
      "final": "C",
@@ -155,7 +163,8 @@
        "team": "VABR",
        "name": "Woodford, Bryce",
        "age": 18,
-       "lane": 2
+       "lane": 2,
+       "prelim": "59.95"
       }
      ],
      "final": "B",
@@ -191,7 +200,8 @@
        "team": "VABR",
        "name": "Grish, Aidan",
        "age": 11,
-       "lane": 5
+       "lane": 5,
+       "prelim": "31.26"
       }
      ]
     }
@@ -212,7 +222,8 @@
        "team": "VABR",
        "name": "Queen, Mallory",
        "age": 13,
-       "lane": 4
+       "lane": 4,
+       "prelim": "1:00.68"
       }
      ],
      "final": "D",
@@ -227,7 +238,8 @@
        "team": "VABR",
        "name": "Livingston, Bea",
        "age": 16,
-       "lane": 2
+       "lane": 2,
+       "prelim": "1:00.08"
       }
      ],
      "final": "C",
@@ -242,13 +254,15 @@
        "team": "VABR",
        "name": "Stephenson, Eva",
        "age": 15,
-       "lane": 1
+       "lane": 1,
+       "prelim": "58.48"
       },
       {
        "team": "VABR",
        "name": "Sturgill, Kennedy",
        "age": 17,
-       "lane": 7
+       "lane": 7,
+       "prelim": "57.88"
       }
      ],
      "final": "A",
@@ -271,13 +285,15 @@
        "team": "VABR",
        "name": "Queen, Oliver",
        "age": 13,
-       "lane": 1
+       "lane": 1,
+       "prelim": "56.53"
       },
       {
        "team": "VABR",
        "name": "Sturgill, Beau",
        "age": 14,
-       "lane": 2
+       "lane": 2,
+       "prelim": "56.13"
       }
      ],
      "final": "D",
@@ -292,7 +308,8 @@
        "team": "VABR",
        "name": "Mizuba, Max",
        "age": 17,
-       "lane": 7
+       "lane": 7,
+       "prelim": "53.25"
       }
      ],
      "final": "C",
@@ -307,7 +324,8 @@
        "team": "VABR",
        "name": "Biscotte, Carter",
        "age": 17,
-       "lane": 1
+       "lane": 1,
+       "prelim": "51.40"
       }
      ],
      "final": "A",
@@ -330,7 +348,8 @@
        "team": "VABR",
        "name": "Grish, Aidan",
        "age": 11,
-       "lane": 8
+       "lane": 8,
+       "prelim": "1:07.61"
       }
      ]
     }
