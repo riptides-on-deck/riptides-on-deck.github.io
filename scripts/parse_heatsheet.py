@@ -22,6 +22,8 @@ import pdfplumber
 TEAM = r"[A-Za-z0-9$&'. ]{1,30}?(?:-[A-Z0-9]{1,4})?-[A-Z]{2}"  # "CA-Y-VA": a dash inside the club code (2026-12-10)
 TIME = r"(?:NT|NS|DQ|SCR|\d{1,2}:\d{2}\.\d{2}|\d{1,2}\.\d{2})[A-Z]?"
 
+# a standard tag printed after the seed ("1:04.33 YNAT" = holds the Y Nationals cut; Capital Classic 2026)
+TAG = r"(?:\s+[A-Z]{2,6})?"
 RE_EVENT = re.compile(r"^(?:Event\s+|#)(\d+)(?:\s*/\s*(\d+))?\s+(.+)$")
 RE_PAIR_HEAT = re.compile(r"^Heat\s+(\d+)\s+\(Heat\s+(\d+)\s+(Girls|Boys|Women|Men)\b[^)]*\)", re.I)
 RE_HEAT_OF = re.compile(r"^Heat\s+(\d+)\s+of\s+(\d+)\s+(Prelims|Finals|Timed Finals|Swim-off)\b", re.I)
@@ -33,8 +35,19 @@ RE_HEAT_AGE = re.compile(r"^Heat\s+(\d+)\s+(\d+\s+Year\s+Olds?|.+?\s+Year\s+Olds
 RE_HEAT_ONE = re.compile(r"^Heat\s+(\d+)\s+Finals?\b(?!\s*\(|\s*-)", re.I)
 RE_LEGS = re.compile(r"^[A-Za-z][^\d]*,[^\d]*\s\d{1,2}(\s*[A-Za-z][^\d]*,[^\d]*\s\d{1,2})*$")  # relay leg names
 RE_ALT = re.compile(r"^Alternates\b\s*(.*)$", re.I)
-RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s*({TEAM})\s+({TIME})(?:\s+_+)?$")
-RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?$")
+RE_SWIMMER = re.compile(rf"^(\d{{1,2}})\s+(.+?)\s+(\d{{1,2}})\s*({TEAM})\s+({TIME})(?:\s+_+)?{TAG}$")
+RE_RELAY = re.compile(rf"^(\d{{1,2}})\s+({TEAM})\s+([A-Z])\s+({TIME})(?:\s+_+)?{TAG}$")
+# A name too long for its column is CLIPPED on the page, but the hidden letters stay in the text layer and land
+# inside the age: "Huffman, Remingto 1n3 M VABR-VA 27.37" (page shows "Huffman, Reming… 13"), "Donahue,
+# Catherine 1 E5 WNCY-NC" (Capital Classic 2026). Put the age back together and drop the stray letters; the
+# cut-off first name is matched to the psych sheet in update_heats.check_entries (never guessed).
+RE_CLIP = re.compile(rf"\s(\d)(?:[a-z]{{1,3}}|\s[A-Z])(\d)(?:\s[A-Z])?(?=\s+{TEAM}\s)")
+
+
+def unclip(line):
+    return RE_CLIP.sub(r" \1\2", line)
+
+
 RE_EMPTY = re.compile(r"^(\d{1,2})(?:\s+_+)?$")
 SKIP = re.compile(r"^(\d\)\s.+\d$|Lane\s|Name\s+Age\s+Team|.*\s-\s\d+/\d+/\d{4}( to \d+/\d+/\d{4})?$|HY-TEK|Meet Program|\d{1,2}:\d{2}\.\d{2}\s+\S+.*Standards$|[\d.:]+\s+.*Time Standards$)")
 
@@ -133,6 +146,7 @@ def parse(path):
     for line in column_lines(pdf):
         if not line:
             continue
+        line = unclip(line)
         if line.startswith("Heat") and (c := re.search(r"\(#(\d+)", line)) and int(c.group(1)) in events:
             ev = events[int(c.group(1))]
         if m := RE_EVENT.match(line):

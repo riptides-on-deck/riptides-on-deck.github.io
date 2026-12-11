@@ -110,9 +110,27 @@ def check_entries(merged, meet_dir):
     entered = {(s["id"], x["event"]) for s in meet["swimmers"] for x in s["entries"]}
     relays = {(r["event"], r["relay"]) for r in meet["relays"]}
     errors = []
+    by_event = {}
+    for sid, ev in entered:
+        by_event.setdefault(ev, []).append(sid)
+
+    def unclipped(key, ev):
+        """A first name cut off by the host's column ("VABR|huffman|remingto|13") -> the ONE psych entrant in
+        that event with the same team, last name and age whose first name starts with it; else None."""
+        p = key.split("|")
+        if len(p) != 4 or len(p[2]) < 4:
+            return None
+        hits = [s for s in by_event.get(ev, []) if (q := s.split("|")) and len(q) == 4 and q[0] == p[0]
+                and q[1] == p[1] and q[3] == p[3] and q[2].startswith(p[2]) and q[2] != p[2]]
+        return hits[0] if len(hits) == 1 else None
+
     for b in ("heats", "finals"):
         for ev, slot in merged[b].items():
             for key in list(slot["entries"]):
+                if (key.count("|") == 3 and (key, int(ev)) not in entered and (full := unclipped(key, int(ev)))
+                        and full not in slot["entries"]):
+                    slot["entries"][full] = slot["entries"].pop(key)
+                    continue
                 letter = key.split("|")[1] if key.count("|") == 1 else None
                 ok = (int(ev), letter) in relays if letter else (key, int(ev)) in entered
                 if not ok:
