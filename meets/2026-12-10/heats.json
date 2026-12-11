@@ -1318,9 +1318,192 @@
    "sheet": "Thursday PM"
   }
  },
- "finals": {},
- "updated": "2026-12-11T01:23:52+00:00",
+ "finals": {
+  "207": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 1,
+     "lane": 3,
+     "final": "D",
+     "group": null
+    },
+    "VABR|perkins|devon|15": {
+     "heat": 2,
+     "lane": 7,
+     "final": "C",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "208": {
+   "of": null,
+   "entries": {
+    "VABR|mizuba|max|17": {
+     "heat": 2,
+     "lane": 8,
+     "final": "C",
+     "group": null
+    },
+    "VABR|thompson|aspen|17": {
+     "heat": 3,
+     "lane": 6,
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "211": {
+   "of": null,
+   "entries": {
+    "VABR|sturgill|kennedy|17": {
+     "heat": 3,
+     "lane": 6,
+     "final": "B",
+     "group": null
+    },
+    "VABR|stephenson|eva|15": {
+     "heat": 4,
+     "lane": 3,
+     "final": "A",
+     "group": null
+    },
+    "VABR|howes|maddie|17": {
+     "heat": 4,
+     "lane": 8,
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "212": {
+   "of": null,
+   "entries": {
+    "VABR|sawyer|tucker|17": {
+     "heat": 2,
+     "lane": 4,
+     "final": "C",
+     "group": null
+    },
+    "VABR|woodford|bryce|18": {
+     "heat": 3,
+     "lane": 2,
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {
+    "VABR|allen|parker|14": 2
+   },
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "214": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 5
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "215": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 1,
+     "lane": 4,
+     "final": "D",
+     "group": null
+    },
+    "VABR|livingston|bea|16": {
+     "heat": 2,
+     "lane": 2,
+     "final": "C",
+     "group": null
+    },
+    "VABR|stephenson|eva|15": {
+     "heat": 4,
+     "lane": 1,
+     "final": "A",
+     "group": null
+    },
+    "VABR|sturgill|kennedy|17": {
+     "heat": 4,
+     "lane": 7,
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "216": {
+   "of": null,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 1,
+     "lane": 1,
+     "final": "D",
+     "group": null
+    },
+    "VABR|sturgill|beau|14": {
+     "heat": 1,
+     "lane": 2,
+     "final": "D",
+     "group": null
+    },
+    "VABR|mizuba|max|17": {
+     "heat": 2,
+     "lane": 7,
+     "final": "C",
+     "group": null
+    },
+    "VABR|biscotte|carter|17": {
+     "heat": 4,
+     "lane": 1,
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  },
+  "218": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 8
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Fri finals (East pool scan)",
+   "partial": true
+  }
+ },
+ "updated": "2026-12-11T20:55:03+00:00",
  "sheets": [
+  {
+   "file": "photo-20261211-155503.json",
+   "label": "Photo: Fri finals (East pool scan)",
+   "uploaded": "2026-12-11T20:55:03+00:00",
+   "printed": null
+  },
   {
    "file": "friday-girls-am.pdf",
    "label": "Friday Prelims - Girls Pool",
