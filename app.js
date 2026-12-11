@@ -255,7 +255,7 @@
       const fi = it, c = fi.cut;
       let status;
       const isProt = !!(fi.rule.protected && fi.rule.protected.ages.includes(sw.age));
-      if (fi.spot.heat) status = `<span class="pill in">Made finals</span> ${spotTags(fi)}`;
+      if (fi.spot.heat) status = `<span class="pill in">Made finals${fi.spot.prelim ? ` with a ${esc(fi.spot.prelim)}` : ""}</span> ${spotTags(fi)}`;
       else if (fi.spot.alternate) status = `<span class="pill alt">Alternate #${fi.spot.alternate}</span>`;
       else if (fi.out) status = `<span class="pill out">Did not make finals</span>`;
       else if (fi.seededIn) status = en.band_rank <= fi.rule.count ? `<span class="pill in">Seeded in (${ord(en.band_rank)})</span>`
@@ -393,7 +393,7 @@
             l.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
               const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
               if (i.kind === "relay") return `<li><span>${i.rel.legs.length ? `“${esc(i.rel.relay)}” relay — ` + i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ") + `<small class="relay-note">${i.rel.coach ? COACH_NOTE : RELAY_NOTE}</small>` : `${esc(M.meet.team)} ${esc(i.rel.relay)} relay`}</span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
-              if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
+              if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${i.spot?.prelim ? esc(i.spot.prelim) : `prelim seed ${ord(i.en.band_rank)}`}${spot ? " · " + spot : ""}</span></li>`;
               return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
             }).join("")}</ul></div>`;
         }).join("");

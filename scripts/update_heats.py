@@ -10,6 +10,10 @@ from parse_heatsheet import parse
 from build_meet import swimmer_key
 from hytek import printed_at
 
+# Finals sheets print each finalist's PRELIM time (the time that seeds the final). heats.json carries it from
+# this meet on (2026-12-11, coach); earlier meets are finished and must rebuild byte-identical, so they don't.
+PRELIM_TIMES_FROM = "2026-12-10"
+
 
 def bucket_of(sheet, event):
     sess = sheet.get("session", "")
@@ -18,7 +22,7 @@ def bucket_of(sheet, event):
     return "finals" if any(h.get("final") for h in event["heats"]) else "heats"
 
 
-def merge(sheets, team):
+def merge(sheets, team, prelim=False):
     out = {"heats": {}, "finals": {}}
     for sh in sheets:
         for e in sh["events"]:
@@ -38,6 +42,8 @@ def merge(sheets, team):
                         spot["start"] = h["start"]  # host's printed "Starts at" time
                     if h.get("of") and not h.get("final"):
                         spot["of"] = h["of"]
+                    if prelim and x.get("prelim"):
+                        spot["prelim"] = x["prelim"]
                     if h.get("final"):
                         spot["final"] = h["final"]
                         spot["group"] = h.get("group")
@@ -159,7 +165,7 @@ def rebuild(meet_dir, team, log=None):
     # Deck PHOTOS (photo_heats.py) sort before every PDF, so a host PDF for the same event always wins.
     sheets.sort(key=lambda s: (s.get("source") != "photo", s.get("printed") or s.get("uploaded", "")[:16],
                                s.get("uploaded", ""), s.get("file", "")))
-    merged = merge(sheets, team)
+    merged = merge(sheets, team, prelim=Path(meet_dir).name >= PRELIM_TIMES_FROM)
     errors = check_entries(merged, meet_dir)
     if log is not None:
         log += errors

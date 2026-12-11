@@ -22,7 +22,8 @@ Draft (written by Claude from the photo; only what the photo SHOWS -- never fill
      {"event": 12, "heat": 4, "of": 7, "lane": 2, "swimmer": "Thatcher Kidd"},   # "of" only if printed
      {"event": 12, "heat": 6, "lane": 7, "swimmer": "Oliver Queen", "start": "8:58 AM"},  # printed "Starts at"
      {"event": 49, "heat": 2, "lane": 3, "relay": "A"},
-     {"event": 12, "heat": 2, "lane": 4, "final": "A", "swimmer": "Oliver Queen"},  # finals sheet
+     {"event": 12, "heat": 2, "lane": 4, "final": "A", "swimmer": "Oliver Queen", "prelim": "1:02.34"},  # finals sheet
+                                                    # ("prelim" = the Prelims time the finals sheet prints; optional)
      {"event": 12, "alternate": 1, "swimmer": "Thatcher Kidd"},                    # finals alternates
      {"event": 16, "heat": 9, "lane": 3, "swimmer": "Nick Rau", "override": true}  # see below
    ]}
@@ -123,6 +124,8 @@ def check(meet_dir, draft):
             errors.append(f"{where}: {who}: heat {heat}, but the session report has only {row['heats']} heats "
                           f"for {short(ev)} -- re-check the photo (if it really says {heat}, mark it override)")
             continue
+        if "prelim" in x and not re.fullmatch(r"(\d{1,2}:)?\d{1,2}\.\d{2}", str(x["prelim"])):
+            errors.append(f"{where}: {who}: prelim time '{x['prelim']}' isn't a time like 1:02.34"); continue
         spot = (ev["event"], heat, lane)
         if spot in seen_spot:
             errors.append(f"{where}: {who} and {seen_spot[spot]} are both in heat {heat} lane {lane}"); continue
@@ -164,7 +167,8 @@ def readback(draft, good):
             else:
                 parts.append(f"{g['_who']} H{g['heat']}{('/' + str(g['of'])) if g.get('of') else ''} L{g['lane']}"
                              f"{(' @' + g['start']) if g.get('start') else ''}"
-                             f"{(' ' + g['final'] + ' final') if g.get('final') else ''}{' (override)' if g.get('override') else ''}")
+                             f"{(' ' + g['final'] + ' final') if g.get('final') else ''}"
+                             f"{(' prelim ' + g['prelim']) if g.get('prelim') else ''}{' (override)' if g.get('override') else ''}")
         lines.append(f"Ev {num} {short(ev)}: " + " · ".join(parts))
     return f"{draft['round'].upper()} from photo{(' — ' + draft['label']) if draft.get('label') else ''}\n" + "\n".join(lines)
 
@@ -187,6 +191,8 @@ def to_sheet(draft, good, team, stamp):
             e["alternates"][0]["entries"].append({**entry, "rank": g["alternate"]})
             continue
         entry["lane"] = g["lane"]
+        if g.get("prelim"):
+            entry["prelim"] = g["prelim"]
         h = next((h for h in e["heats"] if h["heat"] == g["heat"] and h.get("final") == g.get("final")), None)
         if not h:
             h = {"heat": g["heat"], "of": g.get("of"), "round": "Finals" if draft["round"] == "finals" else "Prelims",
