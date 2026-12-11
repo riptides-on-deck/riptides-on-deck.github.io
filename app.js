@@ -122,16 +122,21 @@
       }
     }
     for (const r of sw.relays) {
-      const rel = M.relays.find(x => x.event === r.event && x.relay === r.relay); const e = ev(r.event); if (!rel || !e) continue;
-      const key = `${M.meet.team}|${rel.relay}`;
-      const sess = session(e.swim.session);
-      const bucket = /final/i.test(sess.name) ? "finals" : "heats";
-      const spot = realSpot(r.event, key, bucket, e.type === "timed_final");
-      items.push({ kind: "relay", rel, e, row: e.swim, session: e.swim.session, day: e.swim.day, definite: true, spot,
-        t: spot.heat ? heatTime(e.swim, spot.heat, spot.of, spot.start) : e.swim.start, real: !!spot.heat });
+      const rel = M.relays.find(x => x.event === r.event && x.relay === r.relay);
+      const it = rel && relayItem(rel); if (it) items.push(it);
     }
     return items;
   }
+  function relayItem(rel) {
+    const e = ev(rel.event); if (!e) return null;
+    const key = `${M.meet.team}|${rel.relay}`;
+    const bucket = /final/i.test(session(e.swim.session).name) ? "finals" : "heats";
+    const spot = realSpot(rel.event, key, bucket, e.type === "timed_final");
+    return { kind: "relay", rel, e, row: e.swim, session: e.swim.session, day: e.swim.day, definite: true, spot,
+      t: spot.heat ? heatTime(e.swim, spot.heat, spot.of, spot.start) : e.swim.start, real: !!spot.heat };
+  }
+  // some psych sheets list a relay with no swimmers (Capital Classic 2026: "VABR-VA A 1:49.68"): it belongs to
+  // nobody's plan, so the Team tab adds it on its own, shown as "VABR A relay" like the heat sheet
 
   // ---------- results (host results PDF -> results.json) ----------
   const resOf = (key, num) => (R?.swims || []).filter(s => s.key === key && s.event === num);
@@ -243,8 +248,8 @@
     if (it.kind === "relay") {
       const legs = it.rel.legs.map(l => esc(l.name)).join(", ");
       return `<div class="row">${timeCell(it)}<div><h3>Ev ${e.event} · ${esc(shortEv(e.name))}</h3>
-        <div class="d">${esc(M.meet.team)} “${esc(it.rel.relay)}” relay · seed <b>${esc(it.rel.seed)}</b> (${ord(it.rel.rank)} of ${it.rel.of})</div>
-        <div class="d">${legs}</div><div class="relay-note">${it.rel.coach ? COACH_NOTE : RELAY_NOTE}</div><div class="tags">${spotTags(it)}</div>${relayResLine(it)}</div></div>`;
+        <div class="d">${it.rel.legs.length ? `${esc(M.meet.team)} “${esc(it.rel.relay)}” relay` : `${esc(M.meet.team)} ${esc(it.rel.relay)} relay`} · seed <b>${esc(it.rel.seed)}</b> (${ord(it.rel.rank)} of ${it.rel.of})</div>
+        ${it.rel.legs.length ? `<div class="d">${legs}</div>` : ""}${it.rel.legs.length ? `<div class="relay-note">${it.rel.coach ? COACH_NOTE : RELAY_NOTE}</div>` : ""}<div class="tags">${spotTags(it)}</div>${relayResLine(it)}</div></div>`;
     }
     if (it.kind === "final") {
       const fi = it, c = fi.cut;
@@ -355,6 +360,7 @@
   function teamItems() {
     const all = [];
     for (const sw of M.swimmers) for (const it of swimmerItems(sw)) { it.sw = sw; all.push(it); }
+    for (const rel of M.relays) if (!rel.legs.length) { const it = relayItem(rel); if (it) all.push(it); }
     return all;
   }
   function renderTeam() {
@@ -368,7 +374,7 @@
     const d = +state.day, di = items.filter(i => i.day === d);
     // Finals watch only for meets that have prelims/finals; timed-finals meets don't get the tab
     const hasFinals = Object.values(M.events).some(e => e.type === "prelim_final" && e.final);
-    const tabs = [["schedule", "Schedule"], ...(hasFinals ? [["finals", "Finals watch"]] : []), ["relays", "Relays"], ["checkin", "Possible check-ins"]];
+    const tabs = [["schedule", "Schedule"], ...(hasFinals ? [["finals", "Finals watch"]] : []), ["relays", "Relays"], ...(items.some(i => i.kind === "swim" && needsCheckin(i.e)) ? [["checkin", "Possible check-ins"]] : [])];
     if (!tabs.some(([k]) => k === state.teamTab)) state.teamTab = "schedule";
     let html = `<div class="sub-tabs">${tabs.map(([k, l]) => `<button data-tt="${k}" class="${state.teamTab === k ? "on" : ""}">${l}</button>`).join("")}</div>`;
 
@@ -386,7 +392,7 @@
           return `<div class="team-ev"><div class="h"><b>Ev ${num} · ${esc(shortEv(e.name))}</b><span>~${fmt(row.start)} est.</span></div><ul>${
             l.sort((a, b) => (a.spot?.heat || 99) - (b.spot?.heat || 99) || (a.en?.rank || a.rel?.rank) - (b.en?.rank || b.rel?.rank)).map(i => {
               const spot = i.spot?.heat ? `H${i.spot.heat} L${i.spot.lane}${i.spot.final ? " · " + i.spot.final : ""}` : i.spot?.alternate ? `Alt #${i.spot.alternate}` : i.spot?.missing ? "not on sheet" : "";
-              if (i.kind === "relay") return `<li><span>“${esc(i.rel.relay)}” relay — ${i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ")}<small class="relay-note">${i.rel.coach ? COACH_NOTE : RELAY_NOTE}</small></span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
+              if (i.kind === "relay") return `<li><span>${i.rel.legs.length ? `“${esc(i.rel.relay)}” relay — ` + i.rel.legs.map(l => esc(l.name.split(" ")[0])).join(", ") + `<small class="relay-note">${i.rel.coach ? COACH_NOTE : RELAY_NOTE}</small>` : `${esc(M.meet.team)} ${esc(i.rel.relay)} relay`}</span><span class="r">${esc(i.rel.seed)} · ${ord(i.rel.rank)}${spot ? " · " + spot : ""}</span></li>`;
               if (i.kind === "final") return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">prelim seed ${ord(i.en.band_rank)}${spot ? " · " + spot : ""}</span></li>`;
               return `<li><span>${esc(i.sw.name)} (${i.sw.age})</span><span class="r">${esc(i.en.seed)} · ${ord(i.en.rank)}/${i.en.of}${spot ? " · " + spot : ""}</span></li>`;
             }).join("")}</ul></div>`;
@@ -442,7 +448,8 @@
       const by = new Map();
       for (const i of di) { if (i.kind !== "swim" || !needsCheckin(i.e)) continue; if (!by.has(i.sw.id)) by.set(i.sw.id, { sw: i.sw, evs: [] }); by.get(i.sw.id).evs.push(i.e.event); }
       const rows = [...by.values()].sort((a, b) => a.sw.sort.localeCompare(b.sw.sort));
-      html += `<div class="status">${esc(M.meet.checkin[String(d)] || "")} · ${rows.length} swimmers${M.checkin_note ? " · " + esc(M.checkin_note) : ""}</div>
+      if (!rows.length) html += `<div class="empty">No ${esc(M.meet.team)} swims need positive check-in this day.</div>`;
+      else html += `<div class="status">${esc(M.meet.checkin[String(d)] || "")} · ${rows.length} swimmers${M.checkin_note ? " · " + esc(M.checkin_note) : ""}</div>
         <section class="block"><table class="arm"><tr><th>Swimmer</th><th>Age</th><th>Events</th></tr>
         ${rows.map(r => `<tr><td>${esc(r.sw.sort)}</td><td>${r.sw.age}</td><td>${r.evs.sort((a, b) => a - b).join(", ")}</td></tr>`).join("")}</table></section>`;
     }
