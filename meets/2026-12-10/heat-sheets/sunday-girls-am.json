@@ -1,0 +1,4192 @@
+{
+ "host": "YMCA of the Triangle Area",
+ "meet": "33rd Annual YOTA-Arena Capital Classic Meet",
+ "start": "12/10/2026",
+ "end": "12/13/2026",
+ "session": "Sunday Prelims - Girls Pool",
+ "events": [
+  {
+   "event": 401,
+   "name": "Girls 13 & Over 1650 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "name": "Detwiler, Alyssa",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "17:36.16",
+       "rank": 1
+      },
+      {
+       "name": "Shives, Claire L",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "17:54.00",
+       "rank": 2
+      },
+      {
+       "name": "Shives, Chloe L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "17:55.03",
+       "rank": 3
+      },
+      {
+       "name": "Thompson, Isabelle",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "18:01.63",
+       "rank": 4
+      },
+      {
+       "name": "McNutt, Payton A",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "18:04.99",
+       "rank": 5
+      },
+      {
+       "name": "Peterson, Iris J",
+       "age": 17,
+       "team": "WNCY-NC",
+       "seed": "18:10.47",
+       "rank": 6
+      },
+      {
+       "name": "Donahue, Catherine",
+       "age": 15,
+       "team": "WNCY-NC",
+       "seed": "18:11.70",
+       "rank": 7
+      },
+      {
+       "name": "Dawson, Clementin",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "18:14.11",
+       "rank": 8
+      },
+      {
+       "name": "Schliepp, Anna G",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "18:15.76",
+       "rank": 9
+      },
+      {
+       "name": "Muttillo, Anna M",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "18:57.39",
+       "rank": 10
+      },
+      {
+       "name": "Moore, Alana L",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "19:05.07",
+       "rank": 11
+      },
+      {
+       "name": "Kluttz, Leila A",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "20:57.05L",
+       "rank": 12
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 403,
+   "name": "Girls 12 & Under 200 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 1,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "With, Olivia T",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "2:58.91L"
+      },
+      {
+       "lane": 2,
+       "name": "Akers, Emersyn J",
+       "age": 11,
+       "team": "CC-MA",
+       "seed": "2:37.78"
+      },
+      {
+       "lane": 3,
+       "name": "Cope, Ivy R",
+       "age": 11,
+       "team": "LOY-NC",
+       "seed": "2:33.76"
+      },
+      {
+       "lane": 4,
+       "name": "Otranto, Kassidy R",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "2:26.71"
+      },
+      {
+       "lane": 5,
+       "name": "Hughes, Quinn",
+       "age": 11,
+       "team": "YCM-MD",
+       "seed": "2:33.64"
+      },
+      {
+       "lane": 6,
+       "name": "Pisano, Norah M",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "2:34.12"
+      },
+      {
+       "lane": 7,
+       "name": "Forkin, Brynn",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "2:42.33"
+      },
+      {
+       "lane": 8,
+       "name": "Mettu, Ananya R",
+       "age": 12,
+       "team": "RMY-NC",
+       "seed": "NT"
+      }
+     ],
+     "start": "09:00 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 405,
+   "name": "Girls 13 & Over 200 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Smith, Molly E",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "2:34.65L"
+      },
+      {
+       "lane": 2,
+       "name": "Romero, Maddie R",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "2:26.74"
+      },
+      {
+       "lane": 3,
+       "name": "Mizell, Hailey L",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:25.50"
+      },
+      {
+       "lane": 4,
+       "name": "Shang, Gracie W",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:24.08"
+      },
+      {
+       "lane": 5,
+       "name": "Whitehurst, Auburn",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "2:25.22"
+      },
+      {
+       "lane": 6,
+       "name": "Maglente, Kaitlin A",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "2:25.77"
+      },
+      {
+       "lane": 7,
+       "name": "Heit, Annie B",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:29.69"
+      }
+     ],
+     "start": "09:04 AM"
+    },
+    {
+     "heat": 2,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Carias, Gabby E",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "2:22.49"
+      },
+      {
+       "lane": 2,
+       "name": "Fleming, Violet E",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:22.46"
+      },
+      {
+       "lane": 3,
+       "name": "Butler, Emory Q",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:21.03"
+      },
+      {
+       "lane": 4,
+       "name": "Johnson, Ellie K",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "2:20.25"
+      },
+      {
+       "lane": 5,
+       "name": "Kooy, Ashton C",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "2:20.77"
+      },
+      {
+       "lane": 6,
+       "name": "McEndree, Teagan E",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "2:21.15"
+      },
+      {
+       "lane": 7,
+       "name": "Jones, Scarlett",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "2:22.48"
+      },
+      {
+       "lane": 8,
+       "name": "Wang, Kaylee",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "2:23.79"
+      }
+     ],
+     "start": "09:07 AM"
+    },
+    {
+     "heat": 3,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hyche, Blakely N",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:19.71"
+      },
+      {
+       "lane": 2,
+       "name": "Crosby, Ellie G",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:18.81"
+      },
+      {
+       "lane": 4,
+       "name": "Bernal, Nevaeh L",
+       "age": 17,
+       "team": "LOY-NC",
+       "seed": "2:17.30"
+      },
+      {
+       "lane": 5,
+       "name": "Egan, Molly A",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "2:17.39"
+      },
+      {
+       "lane": 6,
+       "name": "Cinson, Alayna M",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "2:17.84"
+      },
+      {
+       "lane": 7,
+       "name": "Jones, Lucy G",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "2:18.84"
+      },
+      {
+       "lane": 8,
+       "name": "Bates, London O",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:20.05"
+      }
+     ],
+     "start": "09:10 AM"
+    },
+    {
+     "heat": 4,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Moore, Abigail R",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:17.03"
+      },
+      {
+       "lane": 2,
+       "name": "Tanis, Gwen M",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:16.88"
+      },
+      {
+       "lane": 3,
+       "name": "Smith, McKayla S",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:15.92"
+      },
+      {
+       "lane": 4,
+       "name": "Welker, Samantha",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "2:15.82"
+      },
+      {
+       "lane": 5,
+       "name": "Hill, Liz A",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "2:15.86"
+      },
+      {
+       "lane": 6,
+       "name": "Todd, Lilly K",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "2:16.32"
+      },
+      {
+       "lane": 7,
+       "name": "Contiliano, Anna J",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:16.90"
+      },
+      {
+       "lane": 8,
+       "name": "Cegelis, Parker A",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:17.08"
+      }
+     ],
+     "start": "09:13 AM"
+    },
+    {
+     "heat": 5,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Newport, Olivia R",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "2:15.51"
+      },
+      {
+       "lane": 2,
+       "name": "Patterson, Greta",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "2:15.47"
+      },
+      {
+       "lane": 3,
+       "name": "Cavill, Emalee N",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "2:14.06"
+      },
+      {
+       "lane": 4,
+       "name": "Fink, Brittany M",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "2:13.83"
+      },
+      {
+       "lane": 5,
+       "name": "Clark, Zhoie A",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "2:13.92"
+      },
+      {
+       "lane": 6,
+       "name": "Henderson, Brooke",
+       "age": 1,
+       "team": "C5 GCY-NC",
+       "seed": "2:15.12"
+      },
+      {
+       "lane": 7,
+       "name": "Ziegler, Hadley J",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "2:15.48"
+      },
+      {
+       "lane": 8,
+       "name": "Walker, Sadie S",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "2:15.63"
+      }
+     ],
+     "start": "09:17 AM"
+    },
+    {
+     "heat": 6,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Crutchfield, Lucy M",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "2:13.44"
+      },
+      {
+       "lane": 2,
+       "name": "Upton, Camryn M",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "2:13.08"
+      },
+      {
+       "lane": 4,
+       "name": "Bell, Makenzie A",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "2:11.85"
+      },
+      {
+       "lane": 5,
+       "name": "Dawson, Lola",
+       "age": 13,
+       "team": "CA-Y-VA",
+       "seed": "2:11.85"
+      },
+      {
+       "lane": 6,
+       "name": "Rosales, Isa M",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "2:13.07"
+      },
+      {
+       "lane": 7,
+       "name": "Willis, Mary Elizabe",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "2:13.40"
+      },
+      {
+       "lane": 8,
+       "name": "Ballard, Riley T",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "2:13.74"
+      }
+     ],
+     "start": "09:20 AM"
+    },
+    {
+     "heat": 7,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ross, Sadie B",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "2:10.86"
+      },
+      {
+       "lane": 2,
+       "name": "Penny, Harper Mae",
+       "age": 1,
+       "team": "M7 YSSC-SC",
+       "seed": "2:08.82"
+      },
+      {
+       "lane": 3,
+       "name": "Keller, Laney M",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "2:06.82"
+      },
+      {
+       "lane": 4,
+       "name": "Stewart, Bella M",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "2:03.94"
+      },
+      {
+       "lane": 5,
+       "name": "Ziegler, Gracie N",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "2:06.63"
+      },
+      {
+       "lane": 6,
+       "name": "Welsh, Zoe T",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "2:08.34"
+      },
+      {
+       "lane": 7,
+       "name": "Huang, Chloe J",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:09.68"
+      },
+      {
+       "lane": 8,
+       "name": "Queen, Mallory A",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "2:11.43"
+      }
+     ],
+     "start": "09:23 AM"
+    },
+    {
+     "heat": 8,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cordell, Callie J",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "2:10.63"
+      },
+      {
+       "lane": 2,
+       "name": "Phillips, Willow N",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "2:08.77"
+      },
+      {
+       "lane": 3,
+       "name": "Thorpe, Livvy R",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:06.81"
+      },
+      {
+       "lane": 4,
+       "name": "Stalfort, Alison J",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "2:02.22"
+      },
+      {
+       "lane": 5,
+       "name": "Palmer, Zoee Z",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "2:06.36"
+      },
+      {
+       "lane": 6,
+       "name": "Greene, Mary L",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "2:07.12"
+      },
+      {
+       "lane": 7,
+       "name": "Dees, Priscilla A",
+       "age": 16,
+       "team": "RMY-NC",
+       "seed": "2:09.57"
+      },
+      {
+       "lane": 8,
+       "name": "Nolde, Anna E",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:11.28"
+      }
+     ],
+     "start": "09:25 AM"
+    },
+    {
+     "heat": 9,
+     "of": 9,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Houtz, Haley G",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:10.11"
+      },
+      {
+       "lane": 2,
+       "name": "Martin, Caitlin G",
+       "age": 16,
+       "team": "PSDY-CT",
+       "seed": "2:08.47"
+      },
+      {
+       "lane": 3,
+       "name": "Hayes, Ellery M",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "2:06.65"
+      },
+      {
+       "lane": 4,
+       "name": "Zimmerly, Kenna M",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "2:01.29"
+      },
+      {
+       "lane": 5,
+       "name": "Bumbaugh, Avery L",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "2:06.21"
+      },
+      {
+       "lane": 6,
+       "name": "Purdy, Erin M",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "2:07.06"
+      },
+      {
+       "lane": 7,
+       "name": "Ghent, Miriam R",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "2:08.94"
+      },
+      {
+       "lane": 8,
+       "name": "Keller, Audrey E",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "2:10.92"
+      }
+     ],
+     "start": "09:28 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 407,
+   "name": "Girls 12 & Under 100 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Reed, Carson E",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:07.68"
+      },
+      {
+       "lane": 2,
+       "name": "Akers, Emersyn J",
+       "age": 11,
+       "team": "CC-MA",
+       "seed": "1:07.49"
+      },
+      {
+       "lane": 3,
+       "name": "Sutphin, Emma",
+       "age": 12,
+       "team": "SVY-SC",
+       "seed": "1:07.14"
+      },
+      {
+       "lane": 4,
+       "name": "Body, Hayden F",
+       "age": 12,
+       "team": "SPY-MD",
+       "seed": "1:06.75"
+      },
+      {
+       "lane": 6,
+       "name": "Davis, Gwen C",
+       "age": 11,
+       "team": "SPY-MD",
+       "seed": "1:07.16"
+      },
+      {
+       "lane": 7,
+       "name": "Sauls, Kai",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:07.59"
+      }
+     ],
+     "start": "09:31 AM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Perry, Macie G",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:05.82"
+      },
+      {
+       "lane": 2,
+       "name": "Mettu, Ananya R",
+       "age": 12,
+       "team": "RMY-NC",
+       "seed": "1:04.75"
+      },
+      {
+       "lane": 3,
+       "name": "Brefczynski, Gracie",
+       "age": 1,
+       "team": "R2 OSHY-WI",
+       "seed": "1:02.34"
+      },
+      {
+       "lane": 4,
+       "name": "Molten, Millie A",
+       "age": 12,
+       "team": "GOLD-NC",
+       "seed": "59.93"
+      },
+      {
+       "lane": 5,
+       "name": "Randar, Vienna R",
+       "age": 11,
+       "team": "RAYS-SC",
+       "seed": "1:01.81"
+      },
+      {
+       "lane": 6,
+       "name": "Brooke, Olivia A",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:03.44"
+      },
+      {
+       "lane": 7,
+       "name": "Malla, Parisha",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "1:05.36"
+      },
+      {
+       "lane": 8,
+       "name": "Dunsmore, Abigail",
+       "age": 11,
+       "team": "YCM-MD",
+       "seed": "1:06.41"
+      }
+     ],
+     "start": "09:33 AM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Pan, Clara S",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:05.42"
+      },
+      {
+       "lane": 2,
+       "name": "Lovati, Charlotte",
+       "age": 12,
+       "team": "GCY-NC",
+       "seed": "1:04.21"
+      },
+      {
+       "lane": 3,
+       "name": "Honaker, Shae E",
+       "age": 11,
+       "team": "VABR-VA",
+       "seed": "1:02.15"
+      },
+      {
+       "lane": 4,
+       "name": "Rubin, Ava O",
+       "age": 12,
+       "team": "OSHY-WI",
+       "seed": "59.77"
+      },
+      {
+       "lane": 5,
+       "name": "Joseph, Vanessa",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "1:01.62"
+      },
+      {
+       "lane": 6,
+       "name": "Pisano, Norah M",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "1:02.37"
+      },
+      {
+       "lane": 7,
+       "name": "Fragedakis, Petra",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:04.86"
+      },
+      {
+       "lane": 8,
+       "name": "Hartnett, Mia A",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "1:06.35"
+      }
+     ],
+     "start": "09:35 AM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bradshaw, Piper R",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "1:05.40"
+      },
+      {
+       "lane": 2,
+       "name": "Fulton, Eden J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "1:03.51"
+      },
+      {
+       "lane": 3,
+       "name": "Clague, Amelia",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "1:02.01"
+      },
+      {
+       "lane": 4,
+       "name": "Berryman, Langsto n1",
+       "age": 2,
+       "team": "O YOTA-NC",
+       "seed": "56.95"
+      },
+      {
+       "lane": 5,
+       "name": "Hadley, Flora J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "1:00.02"
+      },
+      {
+       "lane": 6,
+       "name": "Cope, Ivy R",
+       "age": 11,
+       "team": "LOY-NC",
+       "seed": "1:02.35"
+      },
+      {
+       "lane": 7,
+       "name": "Epstein, Josie",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:04.80"
+      }
+     ],
+     "start": "09:36 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 409,
+   "name": "Girls 13 & Over 100 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Kistler, Shelby N",
+       "age": 16,
+       "team": "YBAC-NC",
+       "seed": "1:04.47L"
+      },
+      {
+       "lane": 4,
+       "name": "Hermsen, Emma J",
+       "age": 16,
+       "team": "GBY-WI",
+       "seed": "1:11.26"
+      },
+      {
+       "lane": 5,
+       "name": "Murray, Carys L",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:03.75L"
+      },
+      {
+       "lane": 6,
+       "name": "Jones, Lucy G",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:04.47L"
+      }
+     ],
+     "start": "09:38 AM"
+    },
+    {
+     "heat": 2,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Broache, Phoebe R",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:04.10"
+      },
+      {
+       "lane": 2,
+       "name": "Wiley, Rose",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:03.94"
+      },
+      {
+       "lane": 3,
+       "name": "Cope, Violet E",
+       "age": 13,
+       "team": "LOY-NC",
+       "seed": "1:03.37"
+      },
+      {
+       "lane": 4,
+       "name": "Chwastiak, Elise P",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "1:02.81"
+      },
+      {
+       "lane": 5,
+       "name": "Wetmore, Lauren G",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:03.05"
+      },
+      {
+       "lane": 6,
+       "name": "Allain, Hadley R",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "1:03.55"
+      },
+      {
+       "lane": 7,
+       "name": "Totaro, Natalie E",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:03.95"
+      },
+      {
+       "lane": 8,
+       "name": "Costa, Sadie R",
+       "age": 14,
+       "team": "SPY-MD",
+       "seed": "1:04.37"
+      }
+     ],
+     "start": "09:40 AM"
+    },
+    {
+     "heat": 3,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Liang, Joleen",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "1:02.64"
+      },
+      {
+       "lane": 2,
+       "name": "Donahue, Latham E",
+       "age": 13,
+       "team": "WNCY-NC",
+       "seed": "1:02.14"
+      },
+      {
+       "lane": 3,
+       "name": "Fleming, Violet E",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "1:01.96"
+      },
+      {
+       "lane": 4,
+       "name": "Kasa, Keira L",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:01.39"
+      },
+      {
+       "lane": 5,
+       "name": "Metzger, Hannah L",
+       "age": 14,
+       "team": "SPY-MD",
+       "seed": "1:01.69"
+      },
+      {
+       "lane": 6,
+       "name": "Eriksen, Alex",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:02.04"
+      },
+      {
+       "lane": 7,
+       "name": "West, Sophia A",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "1:02.50"
+      },
+      {
+       "lane": 8,
+       "name": "Romero, Maddie R",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:02.67"
+      }
+     ],
+     "start": "09:41 AM"
+    },
+    {
+     "heat": 4,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Chandler, Anna S",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:01.08"
+      },
+      {
+       "lane": 2,
+       "name": "Brown, Matilyn N",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "1:00.79"
+      },
+      {
+       "lane": 3,
+       "name": "Zimmer, Adah L",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "1:00.62"
+      },
+      {
+       "lane": 5,
+       "name": "Wang, Kaylee",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "1:00.59"
+      },
+      {
+       "lane": 6,
+       "name": "Palma, Emmie M",
+       "age": 14,
+       "team": "OSHY-WI",
+       "seed": "1:00.77"
+      },
+      {
+       "lane": 7,
+       "name": "McEndree, Teagan E",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:00.96"
+      }
+     ],
+     "start": "09:43 AM"
+    },
+    {
+     "heat": 5,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bernal, Avyannah G",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "1:00.24"
+      },
+      {
+       "lane": 2,
+       "name": "Whitehurst, Auburn",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:00.06"
+      },
+      {
+       "lane": 3,
+       "name": "Hoffman, Hailey M",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "59.99"
+      },
+      {
+       "lane": 4,
+       "name": "Christiansen, Mary",
+       "age": 1,
+       "team": "J4 LOY-NC",
+       "seed": "59.93"
+      },
+      {
+       "lane": 5,
+       "name": "Cinson, Evelyn S",
+       "age": 14,
+       "team": "YSST-NC",
+       "seed": "59.97"
+      },
+      {
+       "lane": 6,
+       "name": "Allen, Sasha G",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:00.06"
+      },
+      {
+       "lane": 7,
+       "name": "Feeley, Ashlyn G",
+       "age": 14,
+       "team": "YBAC-NC",
+       "seed": "1:00.08"
+      },
+      {
+       "lane": 8,
+       "name": "Soriano, Penny S",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:00.35"
+      }
+     ],
+     "start": "09:44 AM"
+    },
+    {
+     "heat": 6,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Maglente, Kaitlin A",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "59.85"
+      },
+      {
+       "lane": 2,
+       "name": "Supanich, Izzy J",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "59.62"
+      },
+      {
+       "lane": 3,
+       "name": "McMahon, Macy A",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "59.45"
+      },
+      {
+       "lane": 4,
+       "name": "Burke, Diana H",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "59.36"
+      },
+      {
+       "lane": 5,
+       "name": "Barlament, Ella C",
+       "age": 13,
+       "team": "LOY-NC",
+       "seed": "59.43"
+      },
+      {
+       "lane": 6,
+       "name": "Villareal, Maggie J",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "59.55"
+      },
+      {
+       "lane": 7,
+       "name": "Soliman, Laura A",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "59.70"
+      },
+      {
+       "lane": 8,
+       "name": "Barley, Jessica",
+       "age": 13,
+       "team": "CC-MA",
+       "seed": "59.90"
+      }
+     ],
+     "start": "09:46 AM"
+    },
+    {
+     "heat": 7,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mizell, Hailey L",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "59.32"
+      },
+      {
+       "lane": 2,
+       "name": "Ballard, Riley T",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "59.23"
+      },
+      {
+       "lane": 3,
+       "name": "Anderson, Evelyn",
+       "age": 13,
+       "team": "CA-Y-VA",
+       "seed": "59.13"
+      },
+      {
+       "lane": 4,
+       "name": "Cavill, Eva G",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "59.07"
+      },
+      {
+       "lane": 5,
+       "name": "Heit, Annie B",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "59.09"
+      },
+      {
+       "lane": 6,
+       "name": "Wheeler, Alyssa N",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "59.15"
+      },
+      {
+       "lane": 7,
+       "name": "Fuller, Anneliese V",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "59.29"
+      },
+      {
+       "lane": 8,
+       "name": "Hutchins, Landry C",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "59.32"
+      }
+     ],
+     "start": "09:47 AM"
+    },
+    {
+     "heat": 8,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wilmer, Hailey M",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "58.98"
+      },
+      {
+       "lane": 2,
+       "name": "Vitale, Saylor M",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "58.82"
+      },
+      {
+       "lane": 3,
+       "name": "Moran, Eleanor C",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "58.76"
+      },
+      {
+       "lane": 4,
+       "name": "Maley, Samantha C",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "58.61"
+      },
+      {
+       "lane": 5,
+       "name": "Mules, Libby A",
+       "age": 18,
+       "team": "SPY-MD",
+       "seed": "58.70"
+      },
+      {
+       "lane": 6,
+       "name": "von Berg, Evie M",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "58.82"
+      },
+      {
+       "lane": 8,
+       "name": "Eriksen, Gillian G",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "58.99"
+      }
+     ],
+     "start": "09:49 AM"
+    },
+    {
+     "heat": 9,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Henderson, Brooke",
+       "age": 1,
+       "team": "C5 GCY-NC",
+       "seed": "58.55"
+      },
+      {
+       "lane": 2,
+       "name": "Smith, Avery E",
+       "age": 17,
+       "team": "TYDE-NC",
+       "seed": "58.48"
+      },
+      {
+       "lane": 3,
+       "name": "Bolton, Jenna S",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "58.45"
+      },
+      {
+       "lane": 4,
+       "name": "Green, Brooklyn M",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "58.34"
+      },
+      {
+       "lane": 5,
+       "name": "Moore, Alana L",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "58.36"
+      },
+      {
+       "lane": 6,
+       "name": "Lowe, Michaela E",
+       "age": 15,
+       "team": "RACY-NC",
+       "seed": "58.46"
+      },
+      {
+       "lane": 7,
+       "name": "Kjar, Emma R",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "58.48"
+      },
+      {
+       "lane": 8,
+       "name": "Scales, Devyn N",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "58.58"
+      }
+     ],
+     "start": "09:50 AM"
+    },
+    {
+     "heat": 10,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bell, Makenzie A",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "58.29"
+      },
+      {
+       "lane": 2,
+       "name": "Butler, Emory Q",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "58.24"
+      },
+      {
+       "lane": 3,
+       "name": "Maynard, Addison F",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "58.21"
+      },
+      {
+       "lane": 4,
+       "name": "Kelty, Lucy K",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "58.15"
+      },
+      {
+       "lane": 5,
+       "name": "Hendrickson, Chloe",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "58.18"
+      },
+      {
+       "lane": 7,
+       "name": "Wasson, Hannah",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "58.26"
+      },
+      {
+       "lane": 8,
+       "name": "Ford, Mia R",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "58.34"
+      }
+     ],
+     "start": "09:52 AM"
+    },
+    {
+     "heat": 11,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hightower, Maci C",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "58.12"
+      },
+      {
+       "lane": 2,
+       "name": "Wise, Addison M",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "57.91"
+      },
+      {
+       "lane": 3,
+       "name": "Barber, Natalie M",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "57.88"
+      },
+      {
+       "lane": 4,
+       "name": "Melton, Eason R",
+       "age": 17,
+       "team": "RMY-NC",
+       "seed": "57.81"
+      },
+      {
+       "lane": 5,
+       "name": "Kooy, Ashton C",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "57.85"
+      },
+      {
+       "lane": 6,
+       "name": "Willis, Mary Elizabe",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "57.88"
+      },
+      {
+       "lane": 7,
+       "name": "Fryda, Kate L",
+       "age": 18,
+       "team": "OSHY-WI",
+       "seed": "57.92"
+      },
+      {
+       "lane": 8,
+       "name": "Schneider, Eloise",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "58.12"
+      }
+     ],
+     "start": "09:53 AM"
+    },
+    {
+     "heat": 12,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Sturgill, Reese E",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "57.71"
+      },
+      {
+       "lane": 2,
+       "name": "Jones, Scarlett",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "57.66"
+      },
+      {
+       "lane": 3,
+       "name": "Shives, Chloe L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "57.55"
+      },
+      {
+       "lane": 4,
+       "name": "Kelpin, Kate M",
+       "age": 18,
+       "team": "WNCY-NC",
+       "seed": "57.52"
+      },
+      {
+       "lane": 5,
+       "name": "Rhode, Stormy K",
+       "age": 16,
+       "team": "GOLD-NC",
+       "seed": "57.52"
+      },
+      {
+       "lane": 6,
+       "name": "Dimmick, Anna B",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "57.60"
+      },
+      {
+       "lane": 7,
+       "name": "Thompson, Tess",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "57.68"
+      },
+      {
+       "lane": 8,
+       "name": "Shang, Gracie W",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "57.78"
+      }
+     ],
+     "start": "09:55 AM"
+    },
+    {
+     "heat": 13,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Garner, Pilar A",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "57.42"
+      },
+      {
+       "lane": 2,
+       "name": "Peterson, Iris J",
+       "age": 17,
+       "team": "WNCY-NC",
+       "seed": "57.31"
+      },
+      {
+       "lane": 4,
+       "name": "MacMahon, Braelyn",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "57.14"
+      },
+      {
+       "lane": 5,
+       "name": "Emrich, Makenna M",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "57.18"
+      },
+      {
+       "lane": 6,
+       "name": "Gayzik, Isabel M",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "57.25"
+      },
+      {
+       "lane": 7,
+       "name": "Olson, Keenan A",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "57.35"
+      },
+      {
+       "lane": 8,
+       "name": "Yonke, Rosie M",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "57.46"
+      }
+     ],
+     "start": "09:56 AM"
+    },
+    {
+     "heat": 14,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Todd, Lilly K",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "57.04"
+      },
+      {
+       "lane": 2,
+       "name": "Dawson, Lola",
+       "age": 13,
+       "team": "CA-Y-VA",
+       "seed": "56.77"
+      },
+      {
+       "lane": 3,
+       "name": "Hyche, Blakely N",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "56.70"
+      },
+      {
+       "lane": 4,
+       "name": "Vanatta, Carmen J",
+       "age": 13,
+       "team": "YCM-MD",
+       "seed": "56.55"
+      },
+      {
+       "lane": 5,
+       "name": "McPhail, Sofia V",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "56.63"
+      },
+      {
+       "lane": 6,
+       "name": "Walker, Sophie A",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "56.73"
+      },
+      {
+       "lane": 7,
+       "name": "Mann, Emily L",
+       "age": 17,
+       "team": "RMY-NC",
+       "seed": "56.81"
+      },
+      {
+       "lane": 8,
+       "name": "Patterson, Greta",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "57.06"
+      }
+     ],
+     "start": "09:58 AM"
+    },
+    {
+     "heat": 15,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Ivashevich, Varvara",
+       "age": 15,
+       "team": "PSDY-CT",
+       "seed": "56.51"
+      },
+      {
+       "lane": 2,
+       "name": "Burkhart, Audrey M",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "56.40"
+      },
+      {
+       "lane": 3,
+       "name": "Fink, Brittany M",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "56.32"
+      },
+      {
+       "lane": 4,
+       "name": "Upton, Camryn M",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "56.17"
+      },
+      {
+       "lane": 5,
+       "name": "Miller, Riley M",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "56.25"
+      },
+      {
+       "lane": 6,
+       "name": "Morgan, Anna Beth",
+       "age": 1,
+       "team": "B3 RMY-NC",
+       "seed": "56.40"
+      },
+      {
+       "lane": 7,
+       "name": "Mitchell, Whitney M",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "56.42"
+      },
+      {
+       "lane": 8,
+       "name": "Whitty, Adele K",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "56.53"
+      }
+     ],
+     "start": "09:59 AM"
+    },
+    {
+     "heat": 16,
+     "of": 23,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "O'Brien, Reagan E",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "55.93"
+      },
+      {
+       "lane": 2,
+       "name": "Keller, Audrey E",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "55.87"
+      },
+      {
+       "lane": 3,
+       "name": "Ross, Sadie B",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "55.68"
+      },
+      {
+       "lane": 4,
+       "name": "Egan, Molly A",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "55.67"
+      },
+      {
+       "lane": 5,
+       "name": "Houtz, Haley G",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "55.68"
+      },
+      {
+       "lane": 6,
+       "name": "Chandgie, Reid R",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "55.72"
+      },
+      {
+       "lane": 7,
+       "name": "Lovati, Lauren",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "55.88"
+      }
+     ],
+     "start": "10:00 AM",
+     "start_between": [
+      "09:59 AM",
+      "10:02 AM"
+     ]
+    },
+    {
+     "heat": 17,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Garcia, Abby H",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "55.62"
+      },
+      {
+       "lane": 2,
+       "name": "Ghent, Lydia E",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "55.54"
+      },
+      {
+       "lane": 3,
+       "name": "Bernal, Nevaeh L",
+       "age": 17,
+       "team": "LOY-NC",
+       "seed": "55.48"
+      },
+      {
+       "lane": 4,
+       "name": "Schliepp, Anna G",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "55.37"
+      },
+      {
+       "lane": 5,
+       "name": "Williams, Isabella",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "55.43"
+      },
+      {
+       "lane": 6,
+       "name": "Millsaps, Katherine",
+       "age": 1,
+       "team": "G4 YSST-NC",
+       "seed": "55.54"
+      },
+      {
+       "lane": 7,
+       "name": "Wells, Emily M",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "55.56"
+      },
+      {
+       "lane": 8,
+       "name": "Bumbaugh, Avery L",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "55.67"
+      }
+     ],
+     "start": "10:02 AM"
+    },
+    {
+     "heat": 18,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hill, Liz A",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "55.35"
+      },
+      {
+       "lane": 3,
+       "name": "Holmes, Melynn C",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "55.08"
+      },
+      {
+       "lane": 4,
+       "name": "Newport, Olivia R",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "54.92"
+      },
+      {
+       "lane": 5,
+       "name": "Walker, Sadie S",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "55.05"
+      },
+      {
+       "lane": 6,
+       "name": "Tadd, Emma A",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "55.14"
+      },
+      {
+       "lane": 7,
+       "name": "Crutchfield, Lucy M",
+       "age": 13,
+       "team": "GCY-NC",
+       "seed": "55.34"
+      },
+      {
+       "lane": 8,
+       "name": "Barcia, Caroline E",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "55.35"
+      }
+     ],
+     "start": "10:03 AM"
+    },
+    {
+     "heat": 19,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Zgonc, Penny R",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "54.81"
+      },
+      {
+       "lane": 2,
+       "name": "Pacurar, Alexia A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "54.73"
+      },
+      {
+       "lane": 3,
+       "name": "Huang, Chloe J",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "54.44"
+      },
+      {
+       "lane": 4,
+       "name": "Zimmerly, Kenna M",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "54.42"
+      },
+      {
+       "lane": 5,
+       "name": "Sturek, Lily S",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "54.44"
+      },
+      {
+       "lane": 6,
+       "name": "Ghent, Miriam R",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "54.45"
+      },
+      {
+       "lane": 7,
+       "name": "Cvelic, Summer I",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "54.73"
+      }
+     ],
+     "start": "10:05 AM"
+    },
+    {
+     "heat": 20,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Thompson, Isabelle",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "54.31"
+      },
+      {
+       "lane": 2,
+       "name": "Livingston, Bea M",
+       "age": 16,
+       "team": "VABR-VA",
+       "seed": "54.26"
+      },
+      {
+       "lane": 3,
+       "name": "Perkins, Devon E",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "54.16"
+      },
+      {
+       "lane": 4,
+       "name": "Nolde, Anna E",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "53.90"
+      },
+      {
+       "lane": 5,
+       "name": "Mason, Mary Beth E",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "53.97"
+      },
+      {
+       "lane": 6,
+       "name": "Beekman, Eva L",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "54.23"
+      },
+      {
+       "lane": 7,
+       "name": "Garrett, Kira J",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "54.27"
+      },
+      {
+       "lane": 8,
+       "name": "Dawson, Clementin",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "54.33"
+      }
+     ],
+     "start": "10:06 AM"
+    },
+    {
+     "heat": 21,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Stephenson, Eva S",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "53.73"
+      },
+      {
+       "lane": 2,
+       "name": "Wang, Sophie W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "53.23"
+      },
+      {
+       "lane": 3,
+       "name": "Upton, Madisyn R",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "52.74"
+      },
+      {
+       "lane": 4,
+       "name": "Henderson, Cate G",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "52.25"
+      },
+      {
+       "lane": 5,
+       "name": "Nahass, Sadie K",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "52.61"
+      },
+      {
+       "lane": 6,
+       "name": "Brown, Grace S",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "53.00"
+      },
+      {
+       "lane": 7,
+       "name": "Lokits, Allayna F",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "53.34"
+      },
+      {
+       "lane": 8,
+       "name": "Overton, Rachel A",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "53.79"
+      }
+     ],
+     "start": "10:08 AM"
+    },
+    {
+     "heat": 22,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Karcz, Brooke A",
+       "age": 18,
+       "team": "GBY-WI",
+       "seed": "53.65"
+      },
+      {
+       "lane": 2,
+       "name": "Hollar, Caylee A",
+       "age": 18,
+       "team": "LOY-NC",
+       "seed": "53.22"
+      },
+      {
+       "lane": 3,
+       "name": "Bohannon, Lily M",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "52.71"
+      },
+      {
+       "lane": 4,
+       "name": "Yonke, Etta G",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "51.83"
+      },
+      {
+       "lane": 5,
+       "name": "Welsh, Zoe T",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "52.54"
+      },
+      {
+       "lane": 6,
+       "name": "Howes, Maddie K",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "52.95"
+      },
+      {
+       "lane": 7,
+       "name": "Pace, Clemmie S",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "53.32"
+      },
+      {
+       "lane": 8,
+       "name": "Gload, Belle E",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "53.78"
+      }
+     ],
+     "start": "10:09 AM"
+    },
+    {
+     "heat": 23,
+     "of": 23,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Martin, Caitlin G",
+       "age": 16,
+       "team": "PSDY-CT",
+       "seed": "53.43"
+      },
+      {
+       "lane": 2,
+       "name": "Purdy, Erin M",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "53.16"
+      },
+      {
+       "lane": 3,
+       "name": "Goforth, Molly R",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "52.68"
+      },
+      {
+       "lane": 4,
+       "name": "Brinkman, Ansley M",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "51.36"
+      },
+      {
+       "lane": 5,
+       "name": "Ziegler, Gracie N",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "52.49"
+      },
+      {
+       "lane": 6,
+       "name": "Palmer, Zoee Z",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "52.80"
+      },
+      {
+       "lane": 7,
+       "name": "Rosenbach, Bryn L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "53.32"
+      },
+      {
+       "lane": 8,
+       "name": "Hadley, Lila M",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "53.77"
+      }
+     ],
+     "start": "10:10 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 411,
+   "name": "Girls 12 & Under 50 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Dunsmore, Abigail",
+       "age": 11,
+       "team": "YCM-MD",
+       "seed": "51.04"
+      },
+      {
+       "lane": 4,
+       "name": "Reed, Carson E",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "44.86"
+      },
+      {
+       "lane": 5,
+       "name": "Davis, Gwen C",
+       "age": 11,
+       "team": "SPY-MD",
+       "seed": "46.04"
+      }
+     ],
+     "start": "10:12 AM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Brooke, Olivia A",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "43.17"
+      },
+      {
+       "lane": 2,
+       "name": "Pan, Clara S",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "39.43"
+      },
+      {
+       "lane": 3,
+       "name": "Epstein, Josie",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "37.23"
+      },
+      {
+       "lane": 4,
+       "name": "Bradshaw, Piper R",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "35.38"
+      },
+      {
+       "lane": 5,
+       "name": "With, Olivia T",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "36.43"
+      },
+      {
+       "lane": 6,
+       "name": "Hughes, Quinn",
+       "age": 11,
+       "team": "YCM-MD",
+       "seed": "37.94"
+      },
+      {
+       "lane": 7,
+       "name": "Siadaty, Jasmine",
+       "age": 11,
+       "team": "CA-Y-VA",
+       "seed": "40.08"
+      }
+     ],
+     "start": "10:13 AM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Lovati, Charlotte",
+       "age": 12,
+       "team": "GCY-NC",
+       "seed": "36.75"
+      },
+      {
+       "lane": 4,
+       "name": "Deshong, Claire",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "34.85"
+      },
+      {
+       "lane": 5,
+       "name": "Fulton, Eden J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "35.85"
+      },
+      {
+       "lane": 6,
+       "name": "Hartnett, Mia A",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "37.72"
+      },
+      {
+       "lane": 8,
+       "name": "Healy, Elle M",
+       "age": 12,
+       "team": "LOY-NC",
+       "seed": "44.30"
+      }
+     ],
+     "start": "10:14 AM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Sutphin, Emma",
+       "age": 12,
+       "team": "SVY-SC",
+       "seed": "40.64"
+      },
+      {
+       "lane": 2,
+       "name": "Mannina, Annie",
+       "age": 12,
+       "team": "FCY-MD",
+       "seed": "38.11"
+      },
+      {
+       "lane": 3,
+       "name": "Rutherford, Abigail",
+       "age": 1,
+       "team": "H2 CA-Y-VA",
+       "seed": "36.65"
+      },
+      {
+       "lane": 4,
+       "name": "Rubin, Ava O",
+       "age": 12,
+       "team": "OSHY-WI",
+       "seed": "34.67"
+      },
+      {
+       "lane": 5,
+       "name": "Forgione, Ivy L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "35.38"
+      },
+      {
+       "lane": 6,
+       "name": "Body, Hayden F",
+       "age": 12,
+       "team": "SPY-MD",
+       "seed": "37.65"
+      },
+      {
+       "lane": 7,
+       "name": "Forkin, Brynn",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "39.70"
+      },
+      {
+       "lane": 8,
+       "name": "Perry, Macie G",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "43.41"
+      }
+     ],
+     "start": "10:16 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 413,
+   "name": "Girls 13 & Over 200 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Zgonc, Penny R",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Gayzik, Isabel M",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "2:36.96L"
+      },
+      {
+       "lane": 4,
+       "name": "Palma, Emmie M",
+       "age": 14,
+       "team": "OSHY-WI",
+       "seed": "2:42.60"
+      },
+      {
+       "lane": 5,
+       "name": "Hoffman, Hailey M",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:42.90"
+      },
+      {
+       "lane": 6,
+       "name": "Bengard, Allie L",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      }
+     ],
+     "start": "10:17 AM"
+    },
+    {
+     "heat": 2,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Yonke, Rosie M",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "2:39.95"
+      },
+      {
+       "lane": 2,
+       "name": "Cepeda, Chloe",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:36.60"
+      },
+      {
+       "lane": 3,
+       "name": "Allain, Hadley R",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "2:36.07"
+      },
+      {
+       "lane": 4,
+       "name": "West, Sophia A",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "2:35.23"
+      },
+      {
+       "lane": 5,
+       "name": "Totaro, Natalie E",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "2:35.24"
+      },
+      {
+       "lane": 6,
+       "name": "Cope, Violet E",
+       "age": 13,
+       "team": "LOY-NC",
+       "seed": "2:36.13"
+      },
+      {
+       "lane": 7,
+       "name": "Broache, Phoebe R",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "2:38.85"
+      },
+      {
+       "lane": 8,
+       "name": "Costa, Sadie R",
+       "age": 14,
+       "team": "SPY-MD",
+       "seed": "2:41.84"
+      }
+     ],
+     "start": "10:20 AM"
+    },
+    {
+     "heat": 3,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mitchell, Whitney M",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "2:34.55"
+      },
+      {
+       "lane": 2,
+       "name": "von Berg, Evie M",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "2:33.59"
+      },
+      {
+       "lane": 3,
+       "name": "Fleming, Violet E",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:33.36"
+      },
+      {
+       "lane": 5,
+       "name": "Soriano, Penny S",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "2:33.30"
+      },
+      {
+       "lane": 7,
+       "name": "Muttillo, Anna M",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:33.96"
+      },
+      {
+       "lane": 8,
+       "name": "Wiley, Rose",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "2:34.75"
+      }
+     ],
+     "start": "10:23 AM"
+    },
+    {
+     "heat": 4,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Bates, London O",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:32.20"
+      },
+      {
+       "lane": 2,
+       "name": "Barlament, Ella C",
+       "age": 13,
+       "team": "LOY-NC",
+       "seed": "2:31.98"
+      },
+      {
+       "lane": 3,
+       "name": "McMahon, Macy A",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "2:31.73"
+      },
+      {
+       "lane": 4,
+       "name": "Dimmick, Anna B",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "2:31.09"
+      },
+      {
+       "lane": 5,
+       "name": "Karcz, Brooke A",
+       "age": 18,
+       "team": "GBY-WI",
+       "seed": "2:31.37"
+      },
+      {
+       "lane": 6,
+       "name": "Feeley, Ashlyn G",
+       "age": 14,
+       "team": "YBAC-NC",
+       "seed": "2:31.96"
+      },
+      {
+       "lane": 7,
+       "name": "Donahue, Latham E",
+       "age": 13,
+       "team": "WNCY-NC",
+       "seed": "2:32.15"
+      },
+      {
+       "lane": 8,
+       "name": "Metzger, Hannah L",
+       "age": 14,
+       "team": "SPY-MD",
+       "seed": "2:32.33"
+      }
+     ],
+     "start": "10:26 AM"
+    },
+    {
+     "heat": 5,
+     "of": 19,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Morgan, Anna Beth",
+       "age": 1,
+       "team": "B3 RMY-NC",
+       "seed": "2:29.83"
+      },
+      {
+       "lane": 2,
+       "name": "Cavill, Eva G",
+       "age": 15,
+       "team": "OSHY-WI",
+       "seed": "2:28.90"
+      },
+      {
+       "lane": 3,
+       "name": "Kasa, Keira L",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "2:28.65"
+      },
+      {
+       "lane": 4,
+       "name": "Bernal, Avyannah G",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "2:28.23"
+      },
+      {
+       "lane": 5,
+       "name": "Brown, Matilyn N",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "2:28.31"
+      },
+      {
+       "lane": 6,
+       "name": "Bolton, Jenna S",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:28.77"
+      },
+      {
+       "lane": 7,
+       "name": "Wetmore, Lauren G",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "2:29.64"
+      },
+      {
+       "lane": 8,
+       "name": "MacMahon, Braelyn",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "2:30.74"
+      }
+     ],
+     "start": "10:29 AM",
+     "start_between": [
+      "10:26 AM",
+      "10:33 AM"
+     ]
+    },
+    {
+     "heat": 6,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Supanich, Izzy J",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "2:28.06"
+      },
+      {
+       "lane": 3,
+       "name": "Villareal, Maggie J",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "2:27.35"
+      },
+      {
+       "lane": 4,
+       "name": "Emrich, Makenna M",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "2:26.57"
+      },
+      {
+       "lane": 5,
+       "name": "Green, Brooklyn M",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:27.07"
+      },
+      {
+       "lane": 6,
+       "name": "Walker, Sophie A",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "2:27.51"
+      },
+      {
+       "lane": 7,
+       "name": "Anderson, Evelyn",
+       "age": 13,
+       "team": "CA-Y-VA",
+       "seed": "2:27.61"
+      },
+      {
+       "lane": 8,
+       "name": "Allen, Sasha G",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "2:28.09"
+      }
+     ],
+     "start": "10:33 AM"
+    },
+    {
+     "heat": 7,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Vitale, Saylor M",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "2:25.81"
+      },
+      {
+       "lane": 2,
+       "name": "Wise, Addison M",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "2:25.47"
+      },
+      {
+       "lane": 3,
+       "name": "Carias, Gabby E",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "2:25.22"
+      },
+      {
+       "lane": 4,
+       "name": "Chwastiak, Elise P",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:25.02"
+      },
+      {
+       "lane": 5,
+       "name": "Kelpin, Kate M",
+       "age": 18,
+       "team": "WNCY-NC",
+       "seed": "2:25.04"
+      },
+      {
+       "lane": 6,
+       "name": "Mules, Libby A",
+       "age": 18,
+       "team": "SPY-MD",
+       "seed": "2:25.30"
+      },
+      {
+       "lane": 7,
+       "name": "Cinson, Alayna M",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "2:25.68"
+      },
+      {
+       "lane": 8,
+       "name": "Liang, Joleen",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "2:26.33"
+      }
+     ],
+     "start": "10:36 AM"
+    },
+    {
+     "heat": 8,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Sturgill, Reese E",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "2:24.51"
+      },
+      {
+       "lane": 2,
+       "name": "Maynard, Addison F",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:24.38"
+      },
+      {
+       "lane": 3,
+       "name": "Whitty, Adele K",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "2:24.30"
+      },
+      {
+       "lane": 4,
+       "name": "Peterson, Anna C",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:24.07"
+      },
+      {
+       "lane": 5,
+       "name": "Johnson, Ellie K",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "2:24.12"
+      },
+      {
+       "lane": 6,
+       "name": "Burkhart, Audrey M",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "2:24.36"
+      },
+      {
+       "lane": 7,
+       "name": "Hendrickson, Chloe",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "2:24.41"
+      },
+      {
+       "lane": 8,
+       "name": "Williams, Isabella",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "2:24.75"
+      }
+     ],
+     "start": "10:38 AM"
+    },
+    {
+     "heat": 9,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rhode, Stormy K",
+       "age": 16,
+       "team": "GOLD-NC",
+       "seed": "2:23.95"
+      },
+      {
+       "lane": 2,
+       "name": "Soliman, Laura A",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "2:23.84"
+      },
+      {
+       "lane": 3,
+       "name": "Fuller, Anneliese V",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:23.72"
+      },
+      {
+       "lane": 4,
+       "name": "Cinson, Evelyn S",
+       "age": 14,
+       "team": "YSST-NC",
+       "seed": "2:23.32"
+      },
+      {
+       "lane": 5,
+       "name": "Kistler, Shelby N",
+       "age": 16,
+       "team": "YBAC-NC",
+       "seed": "2:23.42"
+      },
+      {
+       "lane": 6,
+       "name": "Burke, Diana H",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:23.78"
+      },
+      {
+       "lane": 7,
+       "name": "O'Brien, Reagan E",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "2:23.92"
+      },
+      {
+       "lane": 8,
+       "name": "Barley, Jessica",
+       "age": 13,
+       "team": "CC-MA",
+       "seed": "2:24.06"
+      }
+     ],
+     "start": "10:41 AM"
+    },
+    {
+     "heat": 10,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Barber, Natalie M",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "2:22.96"
+      },
+      {
+       "lane": 3,
+       "name": "Shang, Gracie W",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:22.46"
+      },
+      {
+       "lane": 4,
+       "name": "Ford, Mia R",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:22.38"
+      },
+      {
+       "lane": 5,
+       "name": "Crosby, Ellie G",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:22.45"
+      },
+      {
+       "lane": 6,
+       "name": "McPhail, Sofia V",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:22.54"
+      },
+      {
+       "lane": 7,
+       "name": "Hermsen, Emma J",
+       "age": 16,
+       "team": "GBY-WI",
+       "seed": "2:23.00"
+      },
+      {
+       "lane": 8,
+       "name": "Fryda, Kate L",
+       "age": 18,
+       "team": "OSHY-WI",
+       "seed": "2:23.28"
+      }
+     ],
+     "start": "10:44 AM"
+    },
+    {
+     "heat": 11,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Garner, Pilar A",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:21.74"
+      },
+      {
+       "lane": 2,
+       "name": "Kelty, Lucy K",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "2:21.23"
+      },
+      {
+       "lane": 3,
+       "name": "Hightower, Maci C",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:21.08"
+      },
+      {
+       "lane": 4,
+       "name": "Mann, Emily L",
+       "age": 17,
+       "team": "RMY-NC",
+       "seed": "2:21.03"
+      },
+      {
+       "lane": 5,
+       "name": "Welker, Samantha",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "2:21.04"
+      },
+      {
+       "lane": 6,
+       "name": "Vanatta, Carmen J",
+       "age": 13,
+       "team": "YCM-MD",
+       "seed": "2:21.13"
+      },
+      {
+       "lane": 7,
+       "name": "Murray, Carys L",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:21.60"
+      },
+      {
+       "lane": 8,
+       "name": "Cegelis, Parker A",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:21.82"
+      }
+     ],
+     "start": "10:47 AM"
+    },
+    {
+     "heat": 12,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Moore, Abigail R",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:19.78"
+      },
+      {
+       "lane": 2,
+       "name": "Porter, MC C",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:19.66"
+      },
+      {
+       "lane": 3,
+       "name": "Hyche, Blakely N",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "2:19.59"
+      },
+      {
+       "lane": 4,
+       "name": "Queen, Mallory A",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "2:19.36"
+      },
+      {
+       "lane": 5,
+       "name": "Donahue, Catherine",
+       "age": 15,
+       "team": "WNCY-NC",
+       "seed": "2:19.52"
+      },
+      {
+       "lane": 6,
+       "name": "Moran, Eleanor C",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "2:19.64"
+      },
+      {
+       "lane": 7,
+       "name": "Pacurar, Alexia A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "2:19.71"
+      },
+      {
+       "lane": 8,
+       "name": "Ivashevich, Varvara",
+       "age": 15,
+       "team": "PSDY-CT",
+       "seed": "2:20.15"
+      }
+     ],
+     "start": "10:50 AM"
+    },
+    {
+     "heat": 13,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Smith, Avery E",
+       "age": 17,
+       "team": "TYDE-NC",
+       "seed": "2:18.68"
+      },
+      {
+       "lane": 2,
+       "name": "Smith, McKayla S",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "2:18.57"
+      },
+      {
+       "lane": 3,
+       "name": "Walker, Zoey A",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "2:18.36"
+      },
+      {
+       "lane": 4,
+       "name": "Chandgie, Reid R",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "2:18.21"
+      },
+      {
+       "lane": 5,
+       "name": "McNutt, Payton A",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "2:18.25"
+      },
+      {
+       "lane": 6,
+       "name": "Tadd, Emma A",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:18.45"
+      },
+      {
+       "lane": 8,
+       "name": "Wheeler, Alyssa N",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "2:18.89"
+      }
+     ],
+     "start": "10:53 AM"
+    },
+    {
+     "heat": 14,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Contiliano, Anna J",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:18.01"
+      },
+      {
+       "lane": 2,
+       "name": "Thompson, Tess",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:17.45"
+      },
+      {
+       "lane": 3,
+       "name": "Cordell, Callie J",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "2:16.83"
+      },
+      {
+       "lane": 4,
+       "name": "Tanis, Gwen M",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:16.51"
+      },
+      {
+       "lane": 5,
+       "name": "Wasson, Hannah",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "2:16.66"
+      },
+      {
+       "lane": 6,
+       "name": "Perkins, Devon E",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "2:17.05"
+      },
+      {
+       "lane": 7,
+       "name": "Miller, Riley M",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "2:17.71"
+      },
+      {
+       "lane": 8,
+       "name": "Livingston, Bea M",
+       "age": 16,
+       "team": "VABR-VA",
+       "seed": "2:18.15"
+      }
+     ],
+     "start": "10:56 AM"
+    },
+    {
+     "heat": 15,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Smith, Molly E",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "2:15.84"
+      },
+      {
+       "lane": 2,
+       "name": "Wang, Sophie W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "2:15.65"
+      },
+      {
+       "lane": 3,
+       "name": "Lokits, Allayna F",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:15.62"
+      },
+      {
+       "lane": 4,
+       "name": "Rosenbach, Bryn L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "2:15.19"
+      },
+      {
+       "lane": 5,
+       "name": "Thorpe, Livvy R",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:15.27"
+      },
+      {
+       "lane": 6,
+       "name": "Garcia, Abby H",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "2:15.63"
+      },
+      {
+       "lane": 7,
+       "name": "Keller, Laney M",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "2:15.77"
+      },
+      {
+       "lane": 8,
+       "name": "Wells, Emily M",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:16.49"
+      }
+     ],
+     "start": "10:59 AM"
+    },
+    {
+     "heat": 16,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Pace, Clemmie S",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:14.90"
+      },
+      {
+       "lane": 2,
+       "name": "Ziegler, Hadley J",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "2:14.35"
+      },
+      {
+       "lane": 3,
+       "name": "Cavill, Emalee N",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "2:14.10"
+      },
+      {
+       "lane": 4,
+       "name": "Ghent, Lydia E",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:13.75"
+      },
+      {
+       "lane": 5,
+       "name": "Millsaps, Katherine",
+       "age": 1,
+       "team": "G4 YSST-NC",
+       "seed": "2:14.01"
+      },
+      {
+       "lane": 6,
+       "name": "Penny, Harper Mae",
+       "age": 1,
+       "team": "M7 YSSC-SC",
+       "seed": "2:14.23"
+      },
+      {
+       "lane": 7,
+       "name": "Shives, Claire L",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "2:14.84"
+      },
+      {
+       "lane": 8,
+       "name": "Cvelic, Summer I",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:15.02"
+      }
+     ],
+     "start": "11:01 AM"
+    },
+    {
+     "heat": 17,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Phillips, Willow N",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "2:13.23"
+      },
+      {
+       "lane": 2,
+       "name": "Kondal, Jasmit O",
+       "age": 17,
+       "team": "WNCY-NC",
+       "seed": "2:12.63"
+      },
+      {
+       "lane": 3,
+       "name": "Detwiler, Alyssa",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "2:10.64"
+      },
+      {
+       "lane": 4,
+       "name": "Stalfort, Alison J",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "2:06.14"
+      },
+      {
+       "lane": 5,
+       "name": "Hadley, Lila M",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "2:07.80"
+      },
+      {
+       "lane": 6,
+       "name": "Nahass, Sadie K",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "2:11.86"
+      },
+      {
+       "lane": 7,
+       "name": "Kluttz, Leila A",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "2:12.87"
+      },
+      {
+       "lane": 8,
+       "name": "Barcia, Caroline E",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:13.74"
+      }
+     ],
+     "start": "11:04 AM"
+    },
+    {
+     "heat": 18,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Kjar, Emma R",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "2:13.20"
+      },
+      {
+       "lane": 2,
+       "name": "Sturek, Lily S",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "2:12.34"
+      },
+      {
+       "lane": 3,
+       "name": "Bohannon, Lily M",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "2:09.37"
+      },
+      {
+       "lane": 4,
+       "name": "Upton, Madisyn R",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "2:04.37"
+      },
+      {
+       "lane": 5,
+       "name": "Felts, Peyton",
+       "age": 18,
+       "team": "YSST-NC",
+       "seed": "2:07.48"
+      },
+      {
+       "lane": 6,
+       "name": "Brown, Grace S",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "2:11.52"
+      },
+      {
+       "lane": 7,
+       "name": "Henderson, Cate G",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "2:12.87"
+      },
+      {
+       "lane": 8,
+       "name": "Purdy, Erin M",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "2:13.45"
+      }
+     ],
+     "start": "11:07 AM"
+    },
+    {
+     "heat": 19,
+     "of": 19,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hollar, Caylee A",
+       "age": 18,
+       "team": "LOY-NC",
+       "seed": "2:13.13"
+      },
+      {
+       "lane": 2,
+       "name": "Hayes, Ellery M",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "2:11.93"
+      },
+      {
+       "lane": 3,
+       "name": "Stephenson, Eva S",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "2:08.71"
+      },
+      {
+       "lane": 4,
+       "name": "Burns, Claire S",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "2:01.27"
+      },
+      {
+       "lane": 5,
+       "name": "Stewart, Bella M",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "2:07.46"
+      },
+      {
+       "lane": 6,
+       "name": "Yonke, Etta G",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "2:10.67"
+      },
+      {
+       "lane": 7,
+       "name": "Beekman, Eva L",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "2:12.68"
+      },
+      {
+       "lane": 8,
+       "name": "Greene, Mary L",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "2:13.39"
+      }
+     ],
+     "start": "11:10 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 415,
+   "name": "Girls 12 & Under 200 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Deshong, Claire",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "2:52.76"
+      },
+      {
+       "lane": 2,
+       "name": "Otranto, Kassidy R",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "2:37.58"
+      },
+      {
+       "lane": 3,
+       "name": "Joseph, Vanessa",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "2:33.88"
+      },
+      {
+       "lane": 4,
+       "name": "Molten, Millie A",
+       "age": 12,
+       "team": "GOLD-NC",
+       "seed": "2:27.36"
+      },
+      {
+       "lane": 5,
+       "name": "Berryman, Langsto n1",
+       "age": 2,
+       "team": "O YOTA-NC",
+       "seed": "2:32.09"
+      },
+      {
+       "lane": 6,
+       "name": "Siadaty, Jasmine",
+       "age": 11,
+       "team": "CA-Y-VA",
+       "seed": "2:36.31"
+      },
+      {
+       "lane": 7,
+       "name": "Brefczynski, Gracie",
+       "age": 1,
+       "team": "R2 OSHY-WI",
+       "seed": "2:38.70"
+      }
+     ],
+     "start": "11:12 AM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mannina, Annie",
+       "age": 12,
+       "team": "FCY-MD",
+       "seed": "2:51.29"
+      },
+      {
+       "lane": 2,
+       "name": "Clague, Amelia",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "2:36.37"
+      },
+      {
+       "lane": 3,
+       "name": "Honaker, Shae E",
+       "age": 11,
+       "team": "VABR-VA",
+       "seed": "2:33.61"
+      },
+      {
+       "lane": 4,
+       "name": "Hadley, Flora J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "2:22.55"
+      },
+      {
+       "lane": 5,
+       "name": "Randar, Vienna R",
+       "age": 11,
+       "team": "RAYS-SC",
+       "seed": "2:30.49"
+      },
+      {
+       "lane": 6,
+       "name": "Fulton, Eden J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "2:35.22"
+      },
+      {
+       "lane": 7,
+       "name": "Malla, Parisha",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "2:37.60"
+      }
+     ],
+     "start": "11:16 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 417,
+   "name": "Girls 13 & Over 400 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "3:50.74",
+       "rank": 1
+      },
+      {
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "3:52.29",
+       "rank": 2
+      },
+      {
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "3:53.71",
+       "rank": 3
+      },
+      {
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "3:54.00",
+       "rank": 4
+      },
+      {
+       "team": "YSST-NC",
+       "relay": "A",
+       "seed": "3:54.40",
+       "rank": 5
+      },
+      {
+       "team": "YY-MA",
+       "relay": "B",
+       "seed": "3:54.52",
+       "rank": 6
+      },
+      {
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "3:55.43",
+       "rank": 7
+      },
+      {
+       "team": "TYDE-NC",
+       "relay": "A",
+       "seed": "3:59.01",
+       "rank": 8
+      },
+      {
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "3:59.34",
+       "rank": 9
+      },
+      {
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "3:59.48",
+       "rank": 10
+      },
+      {
+       "team": "RAYS-SC",
+       "relay": "C",
+       "seed": "4:02.14",
+       "rank": 11
+      },
+      {
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "4:03.80",
+       "rank": 12
+      },
+      {
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "4:04.06",
+       "rank": 13
+      },
+      {
+       "team": "CA-Y-VA",
+       "relay": "B",
+       "seed": "4:04.26",
+       "rank": 14
+      },
+      {
+       "team": "WNCY-NC",
+       "relay": "A",
+       "seed": "4:04.95",
+       "rank": 15
+      },
+      {
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "4:05.10",
+       "rank": 16
+      },
+      {
+       "team": "YSSC-SC",
+       "relay": "C",
+       "seed": "4:05.28",
+       "rank": 17
+      },
+      {
+       "team": "SPY-MD",
+       "relay": "A",
+       "seed": "4:05.41",
+       "rank": 18
+      },
+      {
+       "team": "YSST-NC",
+       "relay": "B",
+       "seed": "4:05.50",
+       "rank": 19
+      },
+      {
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "4:06.65",
+       "rank": 20
+      },
+      {
+       "team": "LOY-NC",
+       "relay": "A",
+       "seed": "4:07.66",
+       "rank": 21
+      },
+      {
+       "team": "CA-Y-VA",
+       "relay": "C",
+       "seed": "4:08.35",
+       "rank": 22
+      },
+      {
+       "team": "TYDE-NC",
+       "relay": "B",
+       "seed": "4:10.51",
+       "rank": 23
+      },
+      {
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "4:11.10",
+       "rank": 24
+      },
+      {
+       "team": "GCY-NC",
+       "relay": "C",
+       "seed": "4:12.46",
+       "rank": 25
+      },
+      {
+       "team": "YOTA-NC",
+       "relay": "C",
+       "seed": "4:16.11",
+       "rank": 26
+      },
+      {
+       "team": "YCM-MD",
+       "relay": "A",
+       "seed": "4:21.54",
+       "rank": 27
+      },
+      {
+       "team": "WNCY-NC",
+       "relay": "B",
+       "seed": "4:24.31",
+       "rank": 28
+      },
+      {
+       "team": "LOY-NC",
+       "relay": "B",
+       "seed": "4:32.49",
+       "rank": 29
+      },
+      {
+       "team": "VABR-VA",
+       "relay": "B",
+       "seed": "5:03.18",
+       "rank": 31
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 419,
+   "name": "Girls 12 & Under 400 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": null,
+     "of": null,
+     "round": "Unseeded",
+     "unseeded": true,
+     "entries": [
+      {
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "4:33.35",
+       "rank": 1
+      },
+      {
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "4:38.19",
+       "rank": 2
+      },
+      {
+       "team": "YCM-MD",
+       "relay": "A",
+       "seed": "4:39.64",
+       "rank": 3
+      },
+      {
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "4:47.68",
+       "rank": 4
+      },
+      {
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "4:57.27",
+       "rank": 5
+      },
+      {
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "5:17.50",
+       "rank": 6
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": [
+  "Record: 2:04.80 2022 Reina Liu",
+  "2:07.99 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "Record: 1:58.19 2014 Meghan Small",
+  "Record 13-14: 1:59.13 2012 Meghan Small",
+  "2:07.99 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "3 Davis, Katie Rhyan R14 YSSC-SC 2:17.46",
+  "3 Trovero, Valentina H16 YOTA-NC 2:12.83",
+  "Record: 53.75 2016 Kirsti McEnroe",
+  "53.79 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "5 Krasnoff, Cameron A12 YCM-MD 1:06.98",
+  "8 Netherton, Harper L1e2e LGCY-NC 1:10.05",
+  "8 Middleton, Emerso n12 YOTA-NC 1:06.18",
+  "Record: 49.38 2015 Ky-lee Perry",
+  "Record 13-14: 50.66 2012 Meghan Small",
+  "53.79 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "4 Pedersen, Mary He n1n4ingYOTA-NC 1:00.44",
+  "8 Vandenbossche, Ca r1a5 M YOTA-NC 1:01.09",
+  "7 Kalbaugh, Kathryn D15 GCY-NC 58.92",
+  "6 Trovero, Valentina H16 YOTA-NC 58.24",
+  "3 Gladfelter, Madelin e1 D7 RAYS-SC 57.23",
+  "8 Laurentino, Manoe l1a4 YOTA-NC 56.04",
+  "2 Hill-Brito, Anna Bec 1 R4 HYHH- 3 55.19",
+  "8 Davis, Katie Rhyan R14 YSSC-SC 54.82",
+  "Record: 31.00 2016 Avery Huang",
+  "LaneName Age Team Seed Time",
+  "1 Middleton, Emerso n12 YOTA-NC 41.46",
+  "2 Krasnoff, Cameron A12 YCM-MD 39.22",
+  "7 Netherton, Harper L1e2e LGCY-NC 39.70",
+  "Record: 2:00.97 2014 Rainey Rule",
+  "Record 13-14: 2:03.75 2012 Meghan Small",
+  "2:10.99 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "4 Laurentino, Manoe l1a4 YOTA-NC 2:32.48",
+  "6 Pedersen, Mary He n1n4ingYOTA-NC 2:33.54",
+  "2 Vandenbossche, Ca r1a5 M YOTA-NC 2:27.56",
+  "1 Gladfelter, Madelin e1 D7 RAYS-SC 2:23.12",
+  "7 Hill-Brito, Anna Bec 1 R4 HYHH- 3 2:18.62",
+  "Record: 2:10.12 2016 Katie Mohr",
+  "2:10.99 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "Record: 3:43.43 2021 York YMCA",
+  "C Leydig, M Harnish, E Way, C Oyerly",
+  "4:01.39 YNAT Y SC Nationals",
+  "Team Relay Seed Time",
+  "30 HYHH- 3 A 4:38.70",
+  "Record: 4:09.01 2013 Sarasota YMCA",
+  "L Lozano, O Graham, K Nutter, I Traba",
+  "4:01.39 YNAT Y SC Nationals",
+  "Team Relay Seed Time",
+  "Record:16:05.53 2016 Courtney Harnish",
+  "Record 13-14:16:08.57 2013 Courtney Harnish",
+  "18:04.59 YNAT Y SC Nationals"
+ ],
+ "printed": "2026-12-09T13:02",
+ "uploaded": "2026-12-11T01:23:52+00:00",
+ "label": "Sunday Prelims - Girls Pool",
+ "file": "sunday-girls-am.pdf"
+}

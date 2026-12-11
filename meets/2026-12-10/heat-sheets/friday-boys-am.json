@@ -1,0 +1,4737 @@
+{
+ "host": "YMCA of the Triangle Area",
+ "meet": "33rd Annual YOTA-Arena Capital Classic Meet",
+ "start": "12/10/2026",
+ "end": "12/13/2026",
+ "session": "Friday Prelims - Boys Pool",
+ "events": [
+  {
+   "event": 202,
+   "name": "Boys 12 & Under 200 Yard Freestyle Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 1,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 2,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "1:57.69"
+      },
+      {
+       "lane": 3,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "1:53.26"
+      },
+      {
+       "lane": 4,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "1:49.38"
+      },
+      {
+       "lane": 5,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "1:52.81"
+      },
+      {
+       "lane": 6,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "1:56.49"
+      }
+     ],
+     "start": "09:00 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 204,
+   "name": "Boys 13 & Over 200 Yard Freestyle Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 4,
+       "team": "SVY-SC",
+       "relay": "A",
+       "seed": "1:39.33"
+      },
+      {
+       "lane": 5,
+       "team": "LOY-NC",
+       "relay": "B",
+       "seed": "1:38.69"
+      },
+      {
+       "lane": 6,
+       "team": "YOTA-NC",
+       "relay": "C",
+       "seed": "1:38.94"
+      }
+     ],
+     "start": "09:03 AM"
+    },
+    {
+     "heat": 2,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "PSDY-CT",
+       "relay": "A",
+       "seed": "1:37.27"
+      },
+      {
+       "lane": 2,
+       "team": "SPY-MD",
+       "relay": "A",
+       "seed": "1:36.98"
+      },
+      {
+       "lane": 3,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "1:36.49"
+      },
+      {
+       "lane": 4,
+       "team": "GCY-NC",
+       "relay": "C",
+       "seed": "1:36.22"
+      },
+      {
+       "lane": 5,
+       "team": "MCY-OH",
+       "relay": "A",
+       "seed": "1:35.14"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "B",
+       "seed": "1:35.80"
+      },
+      {
+       "lane": 7,
+       "team": "YY-MA",
+       "relay": "B",
+       "seed": "1:36.30"
+      },
+      {
+       "lane": 8,
+       "team": "FCY-MD",
+       "relay": "B",
+       "seed": "1:36.58"
+      },
+      {
+       "lane": 9,
+       "team": "RAYS-SC",
+       "relay": "C",
+       "seed": "1:37.10"
+      }
+     ],
+     "start": "09:05 AM"
+    },
+    {
+     "heat": 3,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YCM-MD",
+       "relay": "B",
+       "seed": "1:33.74"
+      },
+      {
+       "lane": 2,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "1:33.51"
+      },
+      {
+       "lane": 3,
+       "team": "YBAC-NC",
+       "relay": "A",
+       "seed": "1:32.69"
+      },
+      {
+       "lane": 4,
+       "team": "CC-MA",
+       "relay": "B",
+       "seed": "1:32.42"
+      },
+      {
+       "lane": 5,
+       "team": "WNCY-NC",
+       "relay": "A",
+       "seed": "1:31.99"
+      },
+      {
+       "lane": 6,
+       "team": "LOY-NC",
+       "relay": "A",
+       "seed": "1:32.21"
+      },
+      {
+       "lane": 7,
+       "team": "TYDE-NC",
+       "relay": "B",
+       "seed": "1:32.51"
+      },
+      {
+       "lane": 8,
+       "team": "CA-Y-VA",
+       "relay": "C",
+       "seed": "1:32.82"
+      },
+      {
+       "lane": 9,
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "1:33.64"
+      },
+      {
+       "lane": 10,
+       "team": "RACY-NC",
+       "relay": "A",
+       "seed": "1:35.03"
+      }
+     ],
+     "start": "09:07 AM"
+    },
+    {
+     "heat": 4,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YSSC-SC",
+       "relay": "C",
+       "seed": "1:31.54"
+      },
+      {
+       "lane": 2,
+       "team": "YCM-MD",
+       "relay": "A",
+       "seed": "1:31.26"
+      },
+      {
+       "lane": 3,
+       "team": "FCY-MD",
+       "relay": "A",
+       "seed": "1:30.19"
+      },
+      {
+       "lane": 4,
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "1:29.33"
+      },
+      {
+       "lane": 5,
+       "team": "RMY-NC",
+       "relay": "A",
+       "seed": "1:29.58"
+      },
+      {
+       "lane": 6,
+       "team": "CA-Y-VA",
+       "relay": "B",
+       "seed": "1:30.74"
+      },
+      {
+       "lane": 7,
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "1:31.53"
+      },
+      {
+       "lane": 8,
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "1:31.96"
+      }
+     ],
+     "start": "09:08 AM",
+     "start_between": [
+      "09:07 AM",
+      "09:09 AM"
+     ]
+    },
+    {
+     "heat": 5,
+     "of": 5,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "1:28.99"
+      },
+      {
+       "lane": 2,
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "1:28.53"
+      },
+      {
+       "lane": 3,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "1:27.77"
+      },
+      {
+       "lane": 4,
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "1:26.34"
+      },
+      {
+       "lane": 5,
+       "team": "TYDE-NC",
+       "relay": "A",
+       "seed": "1:27.71"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "1:28.23"
+      },
+      {
+       "lane": 7,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "1:28.78"
+      },
+      {
+       "lane": 8,
+       "team": "YSST-NC",
+       "relay": "A",
+       "seed": "1:29.30"
+      }
+     ],
+     "start": "09:08 AM",
+     "start_between": [
+      "09:07 AM",
+      "09:09 AM"
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 206,
+   "name": "Boys 12 & Under 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Winchell, Finn M",
+       "age": 10,
+       "team": "LOY-NC",
+       "seed": "2:47.82"
+      },
+      {
+       "lane": 3,
+       "name": "Leaver, Caleb J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "2:20.79"
+      },
+      {
+       "lane": 4,
+       "name": "Zucca, Noah",
+       "age": 12,
+       "team": "CC-MA",
+       "seed": "2:11.93"
+      },
+      {
+       "lane": 5,
+       "name": "Dirito, Sawyer J",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "2:02.84"
+      },
+      {
+       "lane": 6,
+       "name": "Reynolds, Jack H",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "2:05.05"
+      },
+      {
+       "lane": 7,
+       "name": "Mabus, Andrew F",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "2:15.79"
+      },
+      {
+       "lane": 8,
+       "name": "Lo, Qurtis L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "2:24.08"
+      }
+     ],
+     "start": "09:09 AM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Zimmermann, Gran",
+       "age": 1,
+       "team": "t 0A YOTA-NC",
+       "seed": "2:25.66"
+      },
+      {
+       "lane": 3,
+       "name": "Xie, George C",
+       "age": 12,
+       "team": "GCY-NC",
+       "seed": "2:16.07"
+      },
+      {
+       "lane": 4,
+       "name": "Marince, Elias J",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "2:09.84"
+      },
+      {
+       "lane": 5,
+       "name": "Lee, Charlie J",
+       "age": 12,
+       "team": "TYDE-NC",
+       "seed": "2:00.49"
+      },
+      {
+       "lane": 6,
+       "name": "Crum, Sampson",
+       "age": 12,
+       "team": "TRY-NC",
+       "seed": "2:04.52"
+      },
+      {
+       "lane": 7,
+       "name": "Allen, Luke W",
+       "age": 12,
+       "team": "LOY-NC",
+       "seed": "2:14.37"
+      },
+      {
+       "lane": 8,
+       "name": "Detwiler, Nic E",
+       "age": 10,
+       "team": "CC-MA",
+       "seed": "2:22.89"
+      }
+     ],
+     "start": "09:13 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 208,
+   "name": "Boys 13 & Over 200 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Cerniski, Jacob M",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      },
+      {
+       "lane": 4,
+       "name": "Andrews, JP",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "2:30.93L"
+      },
+      {
+       "lane": 5,
+       "name": "Dalton, Max A",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "2:11.94"
+      },
+      {
+       "lane": 6,
+       "name": "Foster, Logan W",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:19.47"
+      },
+      {
+       "lane": 7,
+       "name": "McEntyre, Caleb W",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      }
+     ],
+     "start": "09:16 AM"
+    },
+    {
+     "heat": 2,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dunfee, Lyle T",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "2:09.48"
+      },
+      {
+       "lane": 2,
+       "name": "Atencio, Maddox",
+       "age": 14,
+       "team": "FCY-MD",
+       "seed": "2:06.66"
+      },
+      {
+       "lane": 3,
+       "name": "Boone, Nathan L",
+       "age": 14,
+       "team": "RMY-NC",
+       "seed": "2:06.41"
+      },
+      {
+       "lane": 4,
+       "name": "Sturgill, Beau M",
+       "age": 14,
+       "team": "VABR-VA",
+       "seed": "2:05.08"
+      },
+      {
+       "lane": 5,
+       "name": "Jordan, Nathan A",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "2:04.92"
+      },
+      {
+       "lane": 6,
+       "name": "Goff, Samir M",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "2:05.01"
+      },
+      {
+       "lane": 7,
+       "name": "Davis, Chris J",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "2:05.79"
+      },
+      {
+       "lane": 8,
+       "name": "Markovich, Liam Q",
+       "age": 15,
+       "team": "WNCY-NC",
+       "seed": "2:06.42"
+      },
+      {
+       "lane": 9,
+       "name": "Cui, Shao Han Ryan",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:07.59"
+      },
+      {
+       "lane": 10,
+       "name": "Beekman, Russ J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "2:09.90"
+      }
+     ],
+     "start": "09:18 AM"
+    },
+    {
+     "heat": 3,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Fragedakis, Isaac",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "2:04.69"
+      },
+      {
+       "lane": 2,
+       "name": "Klinefelter, Blake A",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:03.95"
+      },
+      {
+       "lane": 3,
+       "name": "Kukla, Micah",
+       "age": 16,
+       "team": "SVY-SC",
+       "seed": "2:03.27"
+      },
+      {
+       "lane": 4,
+       "name": "Keehn, Owen D",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "2:02.35"
+      },
+      {
+       "lane": 5,
+       "name": "Rodriguez, Elijah J",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "2:01.65"
+      },
+      {
+       "lane": 6,
+       "name": "James, Garrison H",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "2:01.68"
+      },
+      {
+       "lane": 7,
+       "name": "Cohn, Nolan J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "2:02.70"
+      },
+      {
+       "lane": 8,
+       "name": "Mabus, Nate B",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "2:03.50"
+      },
+      {
+       "lane": 10,
+       "name": "Stramenga, Caden V",
+       "age": 16,
+       "team": "LOY-NC",
+       "seed": "2:04.75"
+      }
+     ],
+     "start": "09:21 AM"
+    },
+    {
+     "heat": 4,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Queen, Oliver J",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "2:00.85"
+      },
+      {
+       "lane": 3,
+       "name": "Ma, Isaac",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "1:59.54"
+      },
+      {
+       "lane": 4,
+       "name": "Jennings, Shep L",
+       "age": 13,
+       "team": "PSDY-CT",
+       "seed": "1:58.45"
+      },
+      {
+       "lane": 5,
+       "name": "Hammer, Reese L",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "1:58.43"
+      },
+      {
+       "lane": 6,
+       "name": "Ritchie, Micah M",
+       "age": 13,
+       "team": "CC-MA",
+       "seed": "1:58.44"
+      },
+      {
+       "lane": 7,
+       "name": "Typa, Patrick A",
+       "age": 16,
+       "team": "PSDY-CT",
+       "seed": "1:58.89"
+      },
+      {
+       "lane": 8,
+       "name": "Zhong, Bryan",
+       "age": 15,
+       "team": "FCY-MD",
+       "seed": "1:59.62"
+      },
+      {
+       "lane": 9,
+       "name": "Rodriguez, Isaiah L",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "2:00.31"
+      },
+      {
+       "lane": 10,
+       "name": "Blakely, Charlie M",
+       "age": 15,
+       "team": "YBAC-NC",
+       "seed": "2:01.11"
+      }
+     ],
+     "start": "09:24 AM"
+    },
+    {
+     "heat": 5,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Harper, Chance A",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:58.40"
+      },
+      {
+       "lane": 2,
+       "name": "Shanahan, Trentyn",
+       "age": 1,
+       "team": "J7 LOY-NC",
+       "seed": "1:58.29"
+      },
+      {
+       "lane": 3,
+       "name": "Dalton, Lucas S",
+       "age": 18,
+       "team": "LOY-NC",
+       "seed": "1:58.00"
+      },
+      {
+       "lane": 4,
+       "name": "Geldard, Jackson",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "1:57.86"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, David H",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "1:57.28"
+      },
+      {
+       "lane": 6,
+       "name": "Borosage, Jackson H",
+       "age": 13,
+       "team": "PSDY-CT",
+       "seed": "1:57.34"
+      },
+      {
+       "lane": 7,
+       "name": "Baran, Hideaki L",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:57.96"
+      },
+      {
+       "lane": 8,
+       "name": "Stanley, Luke L",
+       "age": 16,
+       "team": "GOLD-NC",
+       "seed": "1:58.11"
+      },
+      {
+       "lane": 9,
+       "name": "Ludwig, Blake A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "1:58.29"
+      },
+      {
+       "lane": 10,
+       "name": "Young, Wilson W",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "1:58.40"
+      }
+     ],
+     "start": "09:26 AM"
+    },
+    {
+     "heat": 6,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Eberhardt, Noah P",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "1:57.21"
+      },
+      {
+       "lane": 2,
+       "name": "Krasnoff, Reece P",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "1:57.19"
+      },
+      {
+       "lane": 3,
+       "name": "Cao, Jason Y",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:56.86"
+      },
+      {
+       "lane": 4,
+       "name": "Cheney, Caleb",
+       "age": 15,
+       "team": "SVY-SC",
+       "seed": "1:56.66"
+      },
+      {
+       "lane": 5,
+       "name": "Smith, Abraham E",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "1:56.54"
+      },
+      {
+       "lane": 6,
+       "name": "Palmer, Louden P",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:56.57"
+      },
+      {
+       "lane": 7,
+       "name": "Cassella, Jaxson L",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "1:56.78"
+      },
+      {
+       "lane": 8,
+       "name": "Hong, Marcus J",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "1:57.16"
+      },
+      {
+       "lane": 9,
+       "name": "Crosby, Everett J",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:57.19"
+      },
+      {
+       "lane": 10,
+       "name": "Capolongo, Alex A",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "1:57.27"
+      }
+     ],
+     "start": "09:29 AM"
+    },
+    {
+     "heat": 7,
+     "of": 16,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cheng, Daniel",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "1:55.92"
+      },
+      {
+       "lane": 2,
+       "name": "Malone, Charlie D",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "1:55.54"
+      },
+      {
+       "lane": 3,
+       "name": "Slater, Camden",
+       "age": 18,
+       "team": "FCY-MD",
+       "seed": "1:55.27"
+      },
+      {
+       "lane": 4,
+       "name": "Fisher, Garrick G",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:55.22"
+      },
+      {
+       "lane": 5,
+       "name": "Rivera, Noah G",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "1:55.13"
+      },
+      {
+       "lane": 6,
+       "name": "Gallagher, Jedd A",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "1:55.21"
+      },
+      {
+       "lane": 7,
+       "name": "Hoerschgens-Ham,",
+       "age": 1,
+       "team": "L5ukasR AAYS-SC",
+       "seed": "1:55.24"
+      },
+      {
+       "lane": 8,
+       "name": "Saslow, Ben S",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:55.30"
+      },
+      {
+       "lane": 9,
+       "name": "Dinev, Veli A",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:55.56"
+      },
+      {
+       "lane": 10,
+       "name": "Abrego Sanchez, Aa",
+       "age": 1,
+       "team": "ro5n GOLD-NC",
+       "seed": "1:56.03"
+      }
+     ],
+     "start": "09:31 AM",
+     "start_between": [
+      "09:29 AM",
+      "09:34 AM"
+     ]
+    },
+    {
+     "heat": 8,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Watson, Coleman G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "1:54.92"
+      },
+      {
+       "lane": 2,
+       "name": "Noll, Colby W",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:54.79"
+      },
+      {
+       "lane": 3,
+       "name": "Glaser, Becker W",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "1:54.65"
+      },
+      {
+       "lane": 4,
+       "name": "Dedow, Jonas D",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:54.57"
+      },
+      {
+       "lane": 5,
+       "name": "Altman, Zane J",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:54.56"
+      },
+      {
+       "lane": 6,
+       "name": "Joseph, Derrick",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:54.57"
+      },
+      {
+       "lane": 7,
+       "name": "Johnson, Owen",
+       "age": 17,
+       "team": "WNCY-NC",
+       "seed": "1:54.60"
+      },
+      {
+       "lane": 8,
+       "name": "Miller, Max",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "1:54.77"
+      },
+      {
+       "lane": 9,
+       "name": "Hawkins, Rodney D",
+       "age": 18,
+       "team": "RACY-NC",
+       "seed": "1:54.81"
+      },
+      {
+       "lane": 10,
+       "name": "Milsom, Henry G",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:55.06"
+      }
+     ],
+     "start": "09:34 AM"
+    },
+    {
+     "heat": 9,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Boyer, Brett",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "1:54.34"
+      },
+      {
+       "lane": 2,
+       "name": "Leaver, Carter D",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:54.10"
+      },
+      {
+       "lane": 3,
+       "name": "Ritchie, Luke",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "1:54.04"
+      },
+      {
+       "lane": 4,
+       "name": "Altman, Caige R",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "1:53.87"
+      },
+      {
+       "lane": 5,
+       "name": "Jewett, Tate T",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "1:53.67"
+      },
+      {
+       "lane": 6,
+       "name": "Jaskot, Sutton C",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:53.86"
+      },
+      {
+       "lane": 7,
+       "name": "Rodwell, Clayton A",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "1:53.89"
+      },
+      {
+       "lane": 8,
+       "name": "Bumgarner, Caleb T",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:54.10"
+      },
+      {
+       "lane": 9,
+       "name": "Lawrence, Jack O",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:54.11"
+      },
+      {
+       "lane": 10,
+       "name": "Simon, Caleb J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:54.50"
+      }
+     ],
+     "start": "09:36 AM"
+    },
+    {
+     "heat": 10,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Devereaux, Frank W",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:53.41"
+      },
+      {
+       "lane": 2,
+       "name": "Lehman, Jonah L",
+       "age": 14,
+       "team": "WNCY-NC",
+       "seed": "1:53.23"
+      },
+      {
+       "lane": 3,
+       "name": "Kimple, Brake",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "1:52.87"
+      },
+      {
+       "lane": 4,
+       "name": "Kolacki, Austyn Q",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "1:52.69"
+      },
+      {
+       "lane": 5,
+       "name": "Pollock, Ayden W",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "1:52.62"
+      },
+      {
+       "lane": 6,
+       "name": "Leonardo, Grayden",
+       "age": 1,
+       "team": "C7 RAYS-SC",
+       "seed": "1:52.67"
+      },
+      {
+       "lane": 7,
+       "name": "Lovati, Jake L",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "1:52.78"
+      },
+      {
+       "lane": 8,
+       "name": "Doss, Daniel M",
+       "age": 17,
+       "team": "YBAC-NC",
+       "seed": "1:52.97"
+      },
+      {
+       "lane": 9,
+       "name": "Carruthers, Brewer",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:53.34"
+      },
+      {
+       "lane": 10,
+       "name": "Fisher, Aidan T",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:53.50"
+      }
+     ],
+     "start": "09:38 AM"
+    },
+    {
+     "heat": 11,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Simmons, Roman S",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "1:52.26"
+      },
+      {
+       "lane": 2,
+       "name": "Chilton, Josiah G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "1:52.22"
+      },
+      {
+       "lane": 3,
+       "name": "Brown, Drew C",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:52.12"
+      },
+      {
+       "lane": 4,
+       "name": "Shives, Connor B",
+       "age": 18,
+       "team": "YY-MA",
+       "seed": "1:51.62"
+      },
+      {
+       "lane": 5,
+       "name": "Hamon, Gabe W",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "1:51.58"
+      },
+      {
+       "lane": 6,
+       "name": "Moore, Emery B",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "1:51.60"
+      },
+      {
+       "lane": 7,
+       "name": "Shaw, Taurean W",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "1:51.69"
+      },
+      {
+       "lane": 8,
+       "name": "Netherton, William",
+       "age": 1,
+       "team": "M4 GCY-NC",
+       "seed": "1:52.19"
+      },
+      {
+       "lane": 9,
+       "name": "Ismailov, Yusuf",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:52.23"
+      },
+      {
+       "lane": 10,
+       "name": "Solari-Spradlin, Tao",
+       "age": 1,
+       "team": "g5h L CA-Y-VA",
+       "seed": "1:52.48"
+      }
+     ],
+     "start": "09:41 AM"
+    },
+    {
+     "heat": 12,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Benson, Will N",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "1:51.38"
+      },
+      {
+       "lane": 2,
+       "name": "Anderson, Wyatt",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:50.89"
+      },
+      {
+       "lane": 3,
+       "name": "Ferroni, Max G",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "1:49.71"
+      },
+      {
+       "lane": 4,
+       "name": "DeWald, Caleb",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "1:49.51"
+      },
+      {
+       "lane": 5,
+       "name": "Morris, Quinn F",
+       "age": 16,
+       "team": "LOY-NC",
+       "seed": "1:49.39"
+      },
+      {
+       "lane": 6,
+       "name": "Wright, Tristan B",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "1:49.42"
+      },
+      {
+       "lane": 7,
+       "name": "Blackwell, Jack T",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "1:49.61"
+      },
+      {
+       "lane": 8,
+       "name": "Diehl, Sean M",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "1:50.77"
+      },
+      {
+       "lane": 9,
+       "name": "Mejias, Keegan S",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:51.16"
+      },
+      {
+       "lane": 10,
+       "name": "Medlin, Ashton H",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:51.49"
+      }
+     ],
+     "start": "09:43 AM"
+    },
+    {
+     "heat": 13,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "McBride, Josh J",
+       "age": 16,
+       "team": "RACY-NC",
+       "seed": "1:48.56"
+      },
+      {
+       "lane": 3,
+       "name": "Rodriguez, Ryan C",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "1:48.28"
+      },
+      {
+       "lane": 4,
+       "name": "Tungate, Max L",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:48.19"
+      },
+      {
+       "lane": 5,
+       "name": "Schultheis, Matthew",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:48.18"
+      },
+      {
+       "lane": 6,
+       "name": "McDowell, Elijah E",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "1:48.19"
+      },
+      {
+       "lane": 7,
+       "name": "Cross, Jude A",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "1:48.26"
+      },
+      {
+       "lane": 8,
+       "name": "Durgee, Jackson L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "1:48.43"
+      },
+      {
+       "lane": 9,
+       "name": "Harris, Noah A",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "1:49.14"
+      },
+      {
+       "lane": 10,
+       "name": "Medina, Juaquin",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "1:49.29"
+      }
+     ],
+     "start": "09:46 AM"
+    },
+    {
+     "heat": 14,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Britt, Garrett W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:47.56"
+      },
+      {
+       "lane": 2,
+       "name": "Worthan, Liam S",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "1:46.54"
+      },
+      {
+       "lane": 3,
+       "name": "Mizuba, Max D",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:45.78"
+      },
+      {
+       "lane": 4,
+       "name": "Tate, Hawken B",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:43.95"
+      },
+      {
+       "lane": 5,
+       "name": "White, Ethan A",
+       "age": 18,
+       "team": "CC-MA",
+       "seed": "1:42.56"
+      },
+      {
+       "lane": 6,
+       "name": "Suggs DeSorbo, Jac k1",
+       "age": 7,
+       "team": "J CA-Y-VA",
+       "seed": "1:43.25"
+      },
+      {
+       "lane": 7,
+       "name": "Bilodeau, Will J",
+       "age": 15,
+       "team": "PSDY-CT",
+       "seed": "1:45.55"
+      },
+      {
+       "lane": 8,
+       "name": "Frank, Micah D",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "1:46.40"
+      },
+      {
+       "lane": 10,
+       "name": "Hutton, Henry T",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "1:48.00"
+      }
+     ],
+     "start": "09:48 AM"
+    },
+    {
+     "heat": 15,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Byrne, Jack K",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:47.12"
+      },
+      {
+       "lane": 2,
+       "name": "Osborn, Quinn Q",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "1:46.54"
+      },
+      {
+       "lane": 3,
+       "name": "Quinn, Aidan P",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:45.69"
+      },
+      {
+       "lane": 4,
+       "name": "Haff, Thompson J",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "1:43.83"
+      },
+      {
+       "lane": 5,
+       "name": "Hirata, Zach S",
+       "age": 18,
+       "team": "TYDE-NC",
+       "seed": "1:41.22"
+      },
+      {
+       "lane": 6,
+       "name": "Syms, Jake",
+       "age": 18,
+       "team": "CA-Y-VA",
+       "seed": "1:43.01"
+      },
+      {
+       "lane": 7,
+       "name": "Rockwell, Tommy D",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:45.34"
+      },
+      {
+       "lane": 8,
+       "name": "Kelty, Max C",
+       "age": 18,
+       "team": "YSST-NC",
+       "seed": "1:46.39"
+      },
+      {
+       "lane": 9,
+       "name": "Mogan, Michael L",
+       "age": 15,
+       "team": "TCY-MD",
+       "seed": "1:46.97"
+      },
+      {
+       "lane": 10,
+       "name": "Nicolay, Colin L",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "1:47.86"
+      }
+     ],
+     "start": "09:50 AM"
+    },
+    {
+     "heat": 16,
+     "of": 16,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "DuBose, Owen R",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "1:47.07"
+      },
+      {
+       "lane": 2,
+       "name": "Smith, Joseph V",
+       "age": 16,
+       "team": "YBAC-NC",
+       "seed": "1:46.43"
+      },
+      {
+       "lane": 3,
+       "name": "Pendergraph, Josia h1",
+       "age": 7,
+       "team": "J YSSC-SC",
+       "seed": "1:45.59"
+      },
+      {
+       "lane": 4,
+       "name": "Weaver, Ty",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "1:43.43"
+      },
+      {
+       "lane": 5,
+       "name": "Kelly, Logan",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "1:40.92"
+      },
+      {
+       "lane": 6,
+       "name": "McEnroe, Finn M",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "1:42.69"
+      },
+      {
+       "lane": 7,
+       "name": "Dudley, Max M",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "1:44.88"
+      },
+      {
+       "lane": 8,
+       "name": "Morgan, Joel M",
+       "age": 16,
+       "team": "RMY-NC",
+       "seed": "1:45.86"
+      },
+      {
+       "lane": 9,
+       "name": "Thompson, Aspen C",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:46.69"
+      },
+      {
+       "lane": 10,
+       "name": "Shirey, Jackson",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "1:47.85"
+      }
+     ],
+     "start": "09:53 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 210,
+   "name": "Boys 12 & Under 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 4,
+       "name": "Kasa, Kaveen N",
+       "age": 11,
+       "team": "GCY-NC",
+       "seed": "1:22.46"
+      },
+      {
+       "lane": 5,
+       "name": "Lo, Qurtis L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:17.20"
+      },
+      {
+       "lane": 6,
+       "name": "Wiggins, Kellen",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "1:20.94"
+      },
+      {
+       "lane": 7,
+       "name": "Pawlak, Dominick N",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:26.11"
+      }
+     ],
+     "start": "09:55 AM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Kimple, Leland",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:32.34"
+      },
+      {
+       "lane": 4,
+       "name": "Kozadayev, Luka",
+       "age": 12,
+       "team": "TYDE-NC",
+       "seed": "1:21.32"
+      },
+      {
+       "lane": 5,
+       "name": "Breslin, Patrick",
+       "age": 12,
+       "team": "CC-MA",
+       "seed": "1:15.75"
+      },
+      {
+       "lane": 6,
+       "name": "Stevens, Leo B",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:19.58"
+      },
+      {
+       "lane": 7,
+       "name": "Boyer, Reid",
+       "age": 10,
+       "team": "CC-MA",
+       "seed": "1:24.16"
+      },
+      {
+       "lane": 8,
+       "name": "Keenan, Quinn E",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:33.84"
+      }
+     ],
+     "start": "09:57 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 212,
+   "name": "Boys 13 & Over 100 Yard Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 4,
+       "name": "Noll, Colby W",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:19.35L"
+      },
+      {
+       "lane": 5,
+       "name": "Milsom, Henry G",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:14.86"
+      },
+      {
+       "lane": 6,
+       "name": "Cheney, Caleb",
+       "age": 15,
+       "team": "SVY-SC",
+       "seed": "1:15.24"
+      }
+     ],
+     "start": "09:59 AM"
+    },
+    {
+     "heat": 2,
+     "of": 13,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Atencio, Maddox",
+       "age": 14,
+       "team": "FCY-MD",
+       "seed": "1:14.68"
+      },
+      {
+       "lane": 2,
+       "name": "Lange, Colby R",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:13.80"
+      },
+      {
+       "lane": 3,
+       "name": "Klinefelter, Blake A",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:13.46"
+      },
+      {
+       "lane": 4,
+       "name": "Paul, Ayushman",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:12.24"
+      },
+      {
+       "lane": 5,
+       "name": "Stramenga, Caden V",
+       "age": 16,
+       "team": "LOY-NC",
+       "seed": "1:11.49"
+      },
+      {
+       "lane": 6,
+       "name": "Guess, Pax N",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:12.16"
+      },
+      {
+       "lane": 7,
+       "name": "Purdy, Adam M",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "1:12.47"
+      },
+      {
+       "lane": 8,
+       "name": "Dunkle, Liam E",
+       "age": 16,
+       "team": "MCY-OH",
+       "seed": "1:13.76"
+      },
+      {
+       "lane": 9,
+       "name": "Neal, Kyler B",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:14.60"
+      }
+     ],
+     "start": "10:00 AM",
+     "start_between": [
+      "09:59 AM",
+      "10:02 AM"
+     ]
+    },
+    {
+     "heat": 3,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Andrews, JP",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "1:11.39"
+      },
+      {
+       "lane": 2,
+       "name": "Martin, Isaac S",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "1:11.09"
+      },
+      {
+       "lane": 3,
+       "name": "Rinn, Jackson P",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "1:10.97"
+      },
+      {
+       "lane": 4,
+       "name": "Todd, Luke D",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "1:10.86"
+      },
+      {
+       "lane": 5,
+       "name": "Ma, Isaac",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "1:10.54"
+      },
+      {
+       "lane": 6,
+       "name": "Cohn, Nolan J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:10.61"
+      },
+      {
+       "lane": 7,
+       "name": "Zhou, Sunny T",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "1:10.88"
+      },
+      {
+       "lane": 8,
+       "name": "Zhong, Bryan",
+       "age": 15,
+       "team": "FCY-MD",
+       "seed": "1:10.99"
+      },
+      {
+       "lane": 9,
+       "name": "Hirata, Alex R",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:11.34"
+      },
+      {
+       "lane": 10,
+       "name": "Sauer, Nate M",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:11.41"
+      }
+     ],
+     "start": "10:02 AM"
+    },
+    {
+     "heat": 4,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Azevedo, Kole J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:10.26"
+      },
+      {
+       "lane": 2,
+       "name": "Hammer, Reese L",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "1:10.03"
+      },
+      {
+       "lane": 3,
+       "name": "Paul, Coover C",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:09.95"
+      },
+      {
+       "lane": 4,
+       "name": "Dalton, Max A",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "1:09.82"
+      },
+      {
+       "lane": 5,
+       "name": "Beekman, Russ J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:09.45"
+      },
+      {
+       "lane": 6,
+       "name": "Hicks, Gray C",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:09.63"
+      },
+      {
+       "lane": 7,
+       "name": "Allen, Parker G",
+       "age": 14,
+       "team": "VABR-VA",
+       "seed": "1:09.89"
+      },
+      {
+       "lane": 8,
+       "name": "Meehan, Owen",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "1:10.00"
+      },
+      {
+       "lane": 9,
+       "name": "Kafitz, Brandon J",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "1:10.16"
+      },
+      {
+       "lane": 10,
+       "name": "Dunfee, Lyle T",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:10.34"
+      }
+     ],
+     "start": "10:04 AM"
+    },
+    {
+     "heat": 5,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Tucker, Reid H",
+       "age": 16,
+       "team": "LOY-NC",
+       "seed": "1:09.25"
+      },
+      {
+       "lane": 2,
+       "name": "Stanley, Luke L",
+       "age": 16,
+       "team": "GOLD-NC",
+       "seed": "1:09.16"
+      },
+      {
+       "lane": 3,
+       "name": "Dalton, Lucas S",
+       "age": 18,
+       "team": "LOY-NC",
+       "seed": "1:09.01"
+      },
+      {
+       "lane": 5,
+       "name": "Kees, Dylan T",
+       "age": 13,
+       "team": "TYDE-NC",
+       "seed": "1:08.31"
+      },
+      {
+       "lane": 6,
+       "name": "Shi, Jacob J",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:08.45"
+      },
+      {
+       "lane": 7,
+       "name": "Miller, Ian",
+       "age": 17,
+       "team": "LOY-NC",
+       "seed": "1:08.87"
+      },
+      {
+       "lane": 8,
+       "name": "Sokolov, Artem",
+       "age": 17,
+       "team": "SVY-SC",
+       "seed": "1:09.02"
+      },
+      {
+       "lane": 9,
+       "name": "Typa, Patrick A",
+       "age": 16,
+       "team": "PSDY-CT",
+       "seed": "1:09.23"
+      },
+      {
+       "lane": 10,
+       "name": "Hain, Mason M",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "1:09.29"
+      }
+     ],
+     "start": "10:06 AM"
+    },
+    {
+     "heat": 6,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Stratmann, Andrew",
+       "age": 13,
+       "team": "TYDE-NC",
+       "seed": "1:07.99"
+      },
+      {
+       "lane": 2,
+       "name": "Dotson, Adam L",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:07.67"
+      },
+      {
+       "lane": 3,
+       "name": "Watson, Coleman G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "1:07.56"
+      },
+      {
+       "lane": 4,
+       "name": "Dreyer, Brody D",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "1:07.39"
+      },
+      {
+       "lane": 5,
+       "name": "Brown, Drew C",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:07.26"
+      },
+      {
+       "lane": 6,
+       "name": "Kukla, Micah",
+       "age": 16,
+       "team": "SVY-SC",
+       "seed": "1:07.36"
+      },
+      {
+       "lane": 7,
+       "name": "Ray, Lucas J",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "1:07.49"
+      },
+      {
+       "lane": 8,
+       "name": "Fisher, Garrick G",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:07.65"
+      },
+      {
+       "lane": 9,
+       "name": "Hepburn, Quinn E",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:07.85"
+      },
+      {
+       "lane": 10,
+       "name": "Cao, Jason Y",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:08.27"
+      }
+     ],
+     "start": "10:08 AM"
+    },
+    {
+     "heat": 7,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cheng, Daniel",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "1:07.01"
+      },
+      {
+       "lane": 2,
+       "name": "Markovich, Liam Q",
+       "age": 15,
+       "team": "WNCY-NC",
+       "seed": "1:06.90"
+      },
+      {
+       "lane": 3,
+       "name": "Xie, Edward C",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "1:06.84"
+      },
+      {
+       "lane": 4,
+       "name": "Simon, Caleb J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:06.68"
+      },
+      {
+       "lane": 5,
+       "name": "Austria, Elijah S",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "1:06.39"
+      },
+      {
+       "lane": 6,
+       "name": "Nguyen, Andy T",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "1:06.41"
+      },
+      {
+       "lane": 7,
+       "name": "Krasnoff, Jude P",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:06.82"
+      },
+      {
+       "lane": 8,
+       "name": "O'Brien, Liam C",
+       "age": 14,
+       "team": "SPY-MD",
+       "seed": "1:06.85"
+      },
+      {
+       "lane": 9,
+       "name": "Seigler, Caleb J",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "1:06.94"
+      }
+     ],
+     "start": "10:09 AM"
+    },
+    {
+     "heat": 8,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "King, Lucas S",
+       "age": 16,
+       "team": "VABR-VA",
+       "seed": "1:06.33"
+      },
+      {
+       "lane": 2,
+       "name": "Quinn, Aidan P",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:06.23"
+      },
+      {
+       "lane": 3,
+       "name": "Crutchfield, Wes W",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "1:05.83"
+      },
+      {
+       "lane": 4,
+       "name": "Krech, Owen R",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "1:05.61"
+      },
+      {
+       "lane": 5,
+       "name": "Carruthers, Holden",
+       "age": 1,
+       "team": "A4 TYDE-NC",
+       "seed": "1:05.38"
+      },
+      {
+       "lane": 6,
+       "name": "Linehan, Foster L",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "1:05.40"
+      },
+      {
+       "lane": 7,
+       "name": "Rose, Brendan E",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "1:05.66"
+      },
+      {
+       "lane": 9,
+       "name": "Glaser, Becker W",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "1:06.26"
+      },
+      {
+       "lane": 10,
+       "name": "Windham, Maddox",
+       "age": 1,
+       "team": "L7 LOY-NC",
+       "seed": "1:06.35"
+      }
+     ],
+     "start": "10:11 AM"
+    },
+    {
+     "heat": 9,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Cassella, Jaxson L",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "1:05.31"
+      },
+      {
+       "lane": 2,
+       "name": "Medina, Juaquin",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "1:05.07"
+      },
+      {
+       "lane": 3,
+       "name": "Busacca, Jack C",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:04.81"
+      },
+      {
+       "lane": 4,
+       "name": "Capolongo, Alex A",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "1:04.81"
+      },
+      {
+       "lane": 5,
+       "name": "Wells, Walker M",
+       "age": 19,
+       "team": "RMY-NC",
+       "seed": "1:04.53"
+      },
+      {
+       "lane": 6,
+       "name": "Houtz, Brady S",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:04.60"
+      },
+      {
+       "lane": 7,
+       "name": "Sybblis, Amari G",
+       "age": 18,
+       "team": "SPY-MD",
+       "seed": "1:04.81"
+      },
+      {
+       "lane": 8,
+       "name": "Young, Wilson W",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "1:04.94"
+      },
+      {
+       "lane": 9,
+       "name": "Powell, Josh A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "1:05.28"
+      },
+      {
+       "lane": 10,
+       "name": "Tenpas, Tripp D",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:05.32"
+      }
+     ],
+     "start": "10:12 AM"
+    },
+    {
+     "heat": 10,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Lee, Brian",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:04.46"
+      },
+      {
+       "lane": 2,
+       "name": "Litton, William",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:04.34"
+      },
+      {
+       "lane": 3,
+       "name": "Lin, Kingston",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "1:04.00"
+      },
+      {
+       "lane": 4,
+       "name": "Dudley, Max M",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "1:03.76"
+      },
+      {
+       "lane": 5,
+       "name": "Handy, Riley J",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:03.05"
+      },
+      {
+       "lane": 6,
+       "name": "Sauer, Kevin",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:03.37"
+      },
+      {
+       "lane": 7,
+       "name": "Pollock, Ayden W",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "1:03.79"
+      },
+      {
+       "lane": 8,
+       "name": "Jia, George",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "1:04.30"
+      },
+      {
+       "lane": 9,
+       "name": "Strait, River",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "1:04.38"
+      },
+      {
+       "lane": 10,
+       "name": "Miller, Liam L",
+       "age": 17,
+       "team": "YBAC-NC",
+       "seed": "1:04.48"
+      }
+     ],
+     "start": "10:14 AM"
+    },
+    {
+     "heat": 11,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Mejias, Keegan S",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:02.69"
+      },
+      {
+       "lane": 2,
+       "name": "Clay, Blake A",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "1:01.68"
+      },
+      {
+       "lane": 3,
+       "name": "Sawyer, Tucker L",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:00.82"
+      },
+      {
+       "lane": 4,
+       "name": "Wu, Allen H",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "59.54"
+      },
+      {
+       "lane": 5,
+       "name": "Sammons, Camp S",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "57.72"
+      },
+      {
+       "lane": 6,
+       "name": "Bancroft, John W",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "58.83"
+      },
+      {
+       "lane": 7,
+       "name": "Fisher, Aidan T",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "59.78"
+      },
+      {
+       "lane": 8,
+       "name": "Gaines, Bryson B",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "1:01.15"
+      },
+      {
+       "lane": 9,
+       "name": "Shirey, Jackson",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "1:02.04"
+      },
+      {
+       "lane": 10,
+       "name": "Starner, Evan A",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "1:03.02"
+      }
+     ],
+     "start": "10:16 AM"
+    },
+    {
+     "heat": 12,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Reimer, Griffin E",
+       "age": 17,
+       "team": "MCY-OH",
+       "seed": "1:02.37"
+      },
+      {
+       "lane": 2,
+       "name": "Devereaux, Frank W",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:01.59"
+      },
+      {
+       "lane": 3,
+       "name": "Ritter, Beckett D",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "1:00.53"
+      },
+      {
+       "lane": 4,
+       "name": "Masneri, Ryan M",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "59.04"
+      },
+      {
+       "lane": 5,
+       "name": "Davidson, Chase S",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "56.79"
+      },
+      {
+       "lane": 7,
+       "name": "May, JR",
+       "age": 19,
+       "team": "FCY-MD",
+       "seed": "59.65"
+      },
+      {
+       "lane": 8,
+       "name": "Woodford, Bryce B",
+       "age": 18,
+       "team": "VABR-VA",
+       "seed": "1:01.07"
+      },
+      {
+       "lane": 9,
+       "name": "Baker, Liam O",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "1:02.01"
+      },
+      {
+       "lane": 10,
+       "name": "Obst, Grayson F",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "1:02.88"
+      }
+     ],
+     "start": "10:17 AM"
+    },
+    {
+     "heat": 13,
+     "of": 13,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Dinev, Veli A",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:02.13"
+      },
+      {
+       "lane": 2,
+       "name": "Morgan, Cole",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "1:01.31"
+      },
+      {
+       "lane": 3,
+       "name": "Romero, Alexander",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "1:00.48"
+      },
+      {
+       "lane": 4,
+       "name": "Nasiatka, Logan A",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "58.93"
+      },
+      {
+       "lane": 5,
+       "name": "Lancaster, Will W",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "55.22"
+      },
+      {
+       "lane": 6,
+       "name": "McEnroe, Finn M",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "58.60"
+      },
+      {
+       "lane": 7,
+       "name": "Ng, Wanglok O",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "59.57"
+      },
+      {
+       "lane": 8,
+       "name": "Kerrigan, Tyler W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "1:01.02"
+      },
+      {
+       "lane": 9,
+       "name": "Biscotte, Carter N",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:01.73"
+      },
+      {
+       "lane": 10,
+       "name": "Byrne, Jack K",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "1:02.76"
+      }
+     ],
+     "start": "10:19 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 214,
+   "name": "Boys 12 & Under 50 Yard Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Kimple, Leland",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "37.15"
+      },
+      {
+       "lane": 2,
+       "name": "Detwiler, Nic E",
+       "age": 10,
+       "team": "CC-MA",
+       "seed": "34.81"
+      },
+      {
+       "lane": 3,
+       "name": "Zimmermann, Gran",
+       "age": 1,
+       "team": "t 0A YOTA-NC",
+       "seed": "34.20"
+      },
+      {
+       "lane": 4,
+       "name": "Bansen, Jack L",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "33.36"
+      },
+      {
+       "lane": 5,
+       "name": "Lowther, Lee L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "32.08"
+      },
+      {
+       "lane": 6,
+       "name": "Xie, George C",
+       "age": 12,
+       "team": "GCY-NC",
+       "seed": "32.16"
+      },
+      {
+       "lane": 8,
+       "name": "Allen, Luke W",
+       "age": 12,
+       "team": "LOY-NC",
+       "seed": "34.38"
+      },
+      {
+       "lane": 9,
+       "name": "Winchell, Finn M",
+       "age": 10,
+       "team": "LOY-NC",
+       "seed": "35.58"
+      }
+     ],
+     "start": "10:20 AM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Kozadayev, Luka",
+       "age": 12,
+       "team": "TYDE-NC",
+       "seed": "37.07"
+      },
+      {
+       "lane": 2,
+       "name": "Wetmore, Mason R",
+       "age": 11,
+       "team": "RAYS-SC",
+       "seed": "34.49"
+      },
+      {
+       "lane": 3,
+       "name": "Mabus, Andrew F",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "34.20"
+      },
+      {
+       "lane": 4,
+       "name": "Hunt, Grayson P",
+       "age": 12,
+       "team": "SPY-MD",
+       "seed": "32.65"
+      },
+      {
+       "lane": 5,
+       "name": "Feldman, Zeke",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "31.92"
+      },
+      {
+       "lane": 6,
+       "name": "Domzalski, Davey",
+       "age": 11,
+       "team": "CC-MA",
+       "seed": "32.11"
+      },
+      {
+       "lane": 7,
+       "name": "Grish, Aidan D",
+       "age": 11,
+       "team": "VABR-VA",
+       "seed": "33.48"
+      },
+      {
+       "lane": 8,
+       "name": "Mogan, Jack L",
+       "age": 12,
+       "team": "TCY-MD",
+       "seed": "34.26"
+      },
+      {
+       "lane": 9,
+       "name": "Lo, Qurtis L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "35.46"
+      },
+      {
+       "lane": 10,
+       "name": "Von Der Lippe, Gab e1",
+       "age": 2,
+       "team": "W GCY-NC",
+       "seed": "44.63"
+      }
+     ],
+     "start": "10:21 AM",
+     "start_between": [
+      "10:20 AM",
+      "10:23 AM"
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 216,
+   "name": "Boys 13 & Over 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Baker, Liam O",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      },
+      {
+       "lane": 3,
+       "name": "Stratmann, Andrew",
+       "age": 13,
+       "team": "TYDE-NC",
+       "seed": "1:08.13L"
+      },
+      {
+       "lane": 4,
+       "name": "Bumgarner, Caleb T",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:06.55L"
+      },
+      {
+       "lane": 5,
+       "name": "Davis, Chris J",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "1:14.62"
+      },
+      {
+       "lane": 6,
+       "name": "Cui, Shao Han Ryan",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "1:18.15"
+      },
+      {
+       "lane": 8,
+       "name": "Geldard, Jackson",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "1:16.57L"
+      },
+      {
+       "lane": 9,
+       "name": "Tenpas, Tripp D",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      }
+     ],
+     "start": "10:23 AM"
+    },
+    {
+     "heat": 2,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Paul, Coover C",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:11.19"
+      },
+      {
+       "lane": 3,
+       "name": "Zhou, Sunny T",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "1:09.64"
+      },
+      {
+       "lane": 4,
+       "name": "Foster, Logan W",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "1:07.34"
+      },
+      {
+       "lane": 5,
+       "name": "Chilton, Josiah G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "1:05.82"
+      },
+      {
+       "lane": 6,
+       "name": "Sokolov, Artem",
+       "age": 17,
+       "team": "SVY-SC",
+       "seed": "1:06.94"
+      },
+      {
+       "lane": 7,
+       "name": "Sauer, Nate M",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "1:08.77"
+      },
+      {
+       "lane": 8,
+       "name": "Kafitz, Brandon J",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "1:09.77"
+      },
+      {
+       "lane": 9,
+       "name": "Hepburn, Quinn E",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:11.10"
+      },
+      {
+       "lane": 10,
+       "name": "Mabus, Nate B",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "1:14.28"
+      }
+     ],
+     "start": "10:25 AM"
+    },
+    {
+     "heat": 3,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Baran, Hideaki L",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:04.93"
+      },
+      {
+       "lane": 2,
+       "name": "Cheney, Caleb",
+       "age": 15,
+       "team": "SVY-SC",
+       "seed": "1:04.39"
+      },
+      {
+       "lane": 3,
+       "name": "Paul, Ayushman",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:04.10"
+      },
+      {
+       "lane": 4,
+       "name": "Crosby, Everett J",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:04.07"
+      },
+      {
+       "lane": 5,
+       "name": "Azevedo, Kole J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "1:03.37"
+      },
+      {
+       "lane": 6,
+       "name": "Shi, Jacob J",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:03.48"
+      },
+      {
+       "lane": 7,
+       "name": "Purdy, Adam M",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "1:04.10"
+      },
+      {
+       "lane": 8,
+       "name": "Jia, George",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "1:04.13"
+      },
+      {
+       "lane": 9,
+       "name": "Rinn, Jackson P",
+       "age": 14,
+       "team": "LOY-NC",
+       "seed": "1:04.79"
+      },
+      {
+       "lane": 10,
+       "name": "Milsom, Henry G",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:05.08"
+      }
+     ],
+     "start": "10:27 AM"
+    },
+    {
+     "heat": 4,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Leaver, Carter D",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "1:02.70"
+      },
+      {
+       "lane": 2,
+       "name": "Houtz, Brady S",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:02.42"
+      },
+      {
+       "lane": 3,
+       "name": "Lange, Colby R",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "1:02.29"
+      },
+      {
+       "lane": 4,
+       "name": "Neal, Kyler B",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "1:02.16"
+      },
+      {
+       "lane": 5,
+       "name": "Obst, Grayson F",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "1:02.02"
+      },
+      {
+       "lane": 6,
+       "name": "Rose, Brendan E",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "1:02.12"
+      },
+      {
+       "lane": 7,
+       "name": "Ludwig, Blake A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "1:02.24"
+      },
+      {
+       "lane": 8,
+       "name": "Guess, Pax N",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "1:02.39"
+      },
+      {
+       "lane": 9,
+       "name": "Miller, Liam L",
+       "age": 17,
+       "team": "YBAC-NC",
+       "seed": "1:02.54"
+      },
+      {
+       "lane": 10,
+       "name": "Boone, Nathan L",
+       "age": 14,
+       "team": "RMY-NC",
+       "seed": "1:03.22"
+      }
+     ],
+     "start": "10:28 AM"
+    },
+    {
+     "heat": 5,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Powell, Josh A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "1:01.81"
+      },
+      {
+       "lane": 2,
+       "name": "Atencio, Maddox",
+       "age": 14,
+       "team": "FCY-MD",
+       "seed": "1:01.53"
+      },
+      {
+       "lane": 3,
+       "name": "Hirata, Alex R",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "1:01.30"
+      },
+      {
+       "lane": 4,
+       "name": "Fragedakis, Isaac",
+       "age": 13,
+       "team": "YOTA-NC",
+       "seed": "1:01.17"
+      },
+      {
+       "lane": 5,
+       "name": "Starner, Evan A",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "1:00.66"
+      },
+      {
+       "lane": 6,
+       "name": "Allen, Parker G",
+       "age": 14,
+       "team": "VABR-VA",
+       "seed": "1:00.97"
+      },
+      {
+       "lane": 7,
+       "name": "Lehman, Jonah L",
+       "age": 14,
+       "team": "WNCY-NC",
+       "seed": "1:01.18"
+      },
+      {
+       "lane": 8,
+       "name": "James, Garrison H",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "1:01.38"
+      },
+      {
+       "lane": 9,
+       "name": "Ray, Lucas J",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "1:01.73"
+      },
+      {
+       "lane": 10,
+       "name": "Zhong, Bryan",
+       "age": 15,
+       "team": "FCY-MD",
+       "seed": "1:01.85"
+      }
+     ],
+     "start": "10:30 AM"
+    },
+    {
+     "heat": 6,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Rodriguez, Elijah J",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "1:00.13"
+      },
+      {
+       "lane": 2,
+       "name": "Saslow, Ben S",
+       "age": 14,
+       "team": "GCY-NC",
+       "seed": "59.96"
+      },
+      {
+       "lane": 3,
+       "name": "Krasnoff, Reece P",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "59.84"
+      },
+      {
+       "lane": 4,
+       "name": "Watson, Coleman G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "59.59"
+      },
+      {
+       "lane": 5,
+       "name": "Seigler, Caleb J",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "59.49"
+      },
+      {
+       "lane": 6,
+       "name": "Wells, Walker M",
+       "age": 19,
+       "team": "RMY-NC",
+       "seed": "59.58"
+      },
+      {
+       "lane": 7,
+       "name": "Todd, Luke D",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "59.81"
+      },
+      {
+       "lane": 8,
+       "name": "Kees, Dylan T",
+       "age": 13,
+       "team": "TYDE-NC",
+       "seed": "59.86"
+      },
+      {
+       "lane": 9,
+       "name": "Jaskot, Sutton C",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "59.99"
+      },
+      {
+       "lane": 10,
+       "name": "Rodriguez, Isaiah L",
+       "age": 14,
+       "team": "YCM-MD",
+       "seed": "1:00.41"
+      }
+     ],
+     "start": "10:31 AM"
+    },
+    {
+     "heat": 7,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Eberhardt, Noah P",
+       "age": 15,
+       "team": "LOY-NC",
+       "seed": "59.43"
+      },
+      {
+       "lane": 2,
+       "name": "Kimple, Brake",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "59.28"
+      },
+      {
+       "lane": 3,
+       "name": "Devereaux, Frank W",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "59.24"
+      },
+      {
+       "lane": 4,
+       "name": "Sawyer, Tucker L",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "59.21"
+      },
+      {
+       "lane": 5,
+       "name": "Heath, Garrett T",
+       "age": 19,
+       "team": "GCY-NC",
+       "seed": "59.09"
+      },
+      {
+       "lane": 6,
+       "name": "Hawkins, Rodney D",
+       "age": 18,
+       "team": "RACY-NC",
+       "seed": "59.19"
+      },
+      {
+       "lane": 7,
+       "name": "Reimer, Griffin E",
+       "age": 17,
+       "team": "MCY-OH",
+       "seed": "59.21"
+      },
+      {
+       "lane": 8,
+       "name": "Blakely, Charlie M",
+       "age": 15,
+       "team": "YBAC-NC",
+       "seed": "59.26"
+      },
+      {
+       "lane": 9,
+       "name": "Jordan, Nathan A",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "59.42"
+      },
+      {
+       "lane": 10,
+       "name": "Kidd, Thatcher B",
+       "age": 14,
+       "team": "VABR-VA",
+       "seed": "59.48"
+      }
+     ],
+     "start": "10:33 AM"
+    },
+    {
+     "heat": 8,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Nguyen, Andy T",
+       "age": 17,
+       "team": "RACY-NC",
+       "seed": "58.94"
+      },
+      {
+       "lane": 2,
+       "name": "Gallagher, Jedd A",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "58.73"
+      },
+      {
+       "lane": 3,
+       "name": "Ritchie, Luke",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "58.65"
+      },
+      {
+       "lane": 4,
+       "name": "Jewett, Tate T",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "58.59"
+      },
+      {
+       "lane": 5,
+       "name": "Goff, Samir M",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "58.47"
+      },
+      {
+       "lane": 6,
+       "name": "Xie, Edward C",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "58.57"
+      },
+      {
+       "lane": 7,
+       "name": "Keehn, Owen D",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "58.59"
+      },
+      {
+       "lane": 8,
+       "name": "Joseph, Derrick",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "58.67"
+      },
+      {
+       "lane": 9,
+       "name": "Shaw, Taurean W",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "58.88"
+      },
+      {
+       "lane": 10,
+       "name": "Borosage, Jackson H",
+       "age": 13,
+       "team": "PSDY-CT",
+       "seed": "58.95"
+      }
+     ],
+     "start": "10:34 AM"
+    },
+    {
+     "heat": 9,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Osborn, Quinn Q",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "58.30"
+      },
+      {
+       "lane": 2,
+       "name": "Dedow, Jonas D",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "58.18"
+      },
+      {
+       "lane": 3,
+       "name": "Krech, Owen R",
+       "age": 15,
+       "team": "YSST-NC",
+       "seed": "58.11"
+      },
+      {
+       "lane": 4,
+       "name": "Harper, Chance A",
+       "age": 14,
+       "team": "YOTA-NC",
+       "seed": "57.87"
+      },
+      {
+       "lane": 5,
+       "name": "Abrego Sanchez, Aa",
+       "age": 1,
+       "team": "ro5n GOLD-NC",
+       "seed": "57.81"
+      },
+      {
+       "lane": 6,
+       "name": "Ritchie, Micah M",
+       "age": 13,
+       "team": "CC-MA",
+       "seed": "57.86"
+      },
+      {
+       "lane": 7,
+       "name": "Hain, Mason M",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "57.96"
+      },
+      {
+       "lane": 8,
+       "name": "McEntyre, Caleb W",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "58.13"
+      },
+      {
+       "lane": 9,
+       "name": "Sturgill, Beau M",
+       "age": 14,
+       "team": "VABR-VA",
+       "seed": "58.29"
+      },
+      {
+       "lane": 10,
+       "name": "Hong, Marcus J",
+       "age": 15,
+       "team": "YCM-MD",
+       "seed": "58.36"
+      }
+     ],
+     "start": "10:36 AM"
+    },
+    {
+     "heat": 10,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wright, Tristan B",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "57.74"
+      },
+      {
+       "lane": 2,
+       "name": "Mihov, Niko",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "57.66"
+      },
+      {
+       "lane": 3,
+       "name": "Sauer, Kevin",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "57.57"
+      },
+      {
+       "lane": 4,
+       "name": "Shives, Connor B",
+       "age": 18,
+       "team": "YY-MA",
+       "seed": "57.50"
+      },
+      {
+       "lane": 5,
+       "name": "Pollock, Ayden W",
+       "age": 16,
+       "team": "SPY-MD",
+       "seed": "57.37"
+      },
+      {
+       "lane": 6,
+       "name": "Queen, Oliver J",
+       "age": 13,
+       "team": "VABR-VA",
+       "seed": "57.39"
+      },
+      {
+       "lane": 7,
+       "name": "Smith, Abraham E",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "57.56"
+      },
+      {
+       "lane": 8,
+       "name": "Brenner, Ridley S",
+       "age": 16,
+       "team": "MCY-OH",
+       "seed": "57.61"
+      },
+      {
+       "lane": 9,
+       "name": "Bell, Tanner N",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "57.67"
+      },
+      {
+       "lane": 10,
+       "name": "Busacca, Jack C",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "57.78"
+      }
+     ],
+     "start": "10:37 AM"
+    },
+    {
+     "heat": 11,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Netherton, William",
+       "age": 1,
+       "team": "M4 GCY-NC",
+       "seed": "57.18"
+      },
+      {
+       "lane": 2,
+       "name": "Brown, Drew C",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "57.13"
+      },
+      {
+       "lane": 3,
+       "name": "Crutchfield, Wes W",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "57.06"
+      },
+      {
+       "lane": 4,
+       "name": "Cross, Jude A",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "57.03"
+      },
+      {
+       "lane": 5,
+       "name": "Rodwell, Clayton A",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "56.75"
+      },
+      {
+       "lane": 6,
+       "name": "Glaser, Becker W",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "56.93"
+      },
+      {
+       "lane": 7,
+       "name": "Hoerschgens-Ham,",
+       "age": 1,
+       "team": "L5ukasR AAYS-SC",
+       "seed": "57.04"
+      },
+      {
+       "lane": 8,
+       "name": "Altman, Caige R",
+       "age": 16,
+       "team": "YCM-MD",
+       "seed": "57.08"
+      },
+      {
+       "lane": 9,
+       "name": "Rivera, Noah G",
+       "age": 16,
+       "team": "TYDE-NC",
+       "seed": "57.13"
+      },
+      {
+       "lane": 10,
+       "name": "Rodriguez, Ryan C",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "57.37"
+      }
+     ],
+     "start": "10:39 AM"
+    },
+    {
+     "heat": 12,
+     "of": 17,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Carruthers, Brewer",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "56.72"
+      },
+      {
+       "lane": 2,
+       "name": "Lee, Brian",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "56.60"
+      },
+      {
+       "lane": 3,
+       "name": "Dunkle, Liam E",
+       "age": 16,
+       "team": "MCY-OH",
+       "seed": "56.47"
+      },
+      {
+       "lane": 4,
+       "name": "King, Lucas S",
+       "age": 16,
+       "team": "VABR-VA",
+       "seed": "56.30"
+      },
+      {
+       "lane": 5,
+       "name": "McBride, Josh J",
+       "age": 16,
+       "team": "RACY-NC",
+       "seed": "56.21"
+      },
+      {
+       "lane": 6,
+       "name": "Lovati, Jake L",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "56.28"
+      },
+      {
+       "lane": 7,
+       "name": "Ismailov, Yusuf",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "56.44"
+      },
+      {
+       "lane": 8,
+       "name": "Anderson, Wyatt",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "56.55"
+      },
+      {
+       "lane": 9,
+       "name": "Slater, Camden",
+       "age": 18,
+       "team": "FCY-MD",
+       "seed": "56.69"
+      },
+      {
+       "lane": 10,
+       "name": "Ferroni, Max G",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "56.75"
+      }
+     ],
+     "start": "10:40 AM",
+     "start_between": [
+      "10:39 AM",
+      "10:42 AM"
+     ]
+    },
+    {
+     "heat": 13,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hicks, Gray C",
+       "age": 14,
+       "team": "TYDE-NC",
+       "seed": "55.88"
+      },
+      {
+       "lane": 2,
+       "name": "Malone, Charlie D",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "55.67"
+      },
+      {
+       "lane": 3,
+       "name": "Miller, Max",
+       "age": 16,
+       "team": "YSST-NC",
+       "seed": "55.55"
+      },
+      {
+       "lane": 4,
+       "name": "Dotson, Adam L",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "55.43"
+      },
+      {
+       "lane": 5,
+       "name": "Palmer, Louden P",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "55.38"
+      },
+      {
+       "lane": 6,
+       "name": "Blackwell, Jack T",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "55.39"
+      },
+      {
+       "lane": 7,
+       "name": "Britt, Garrett W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "55.48"
+      },
+      {
+       "lane": 8,
+       "name": "Ng, Wanglok O",
+       "age": 17,
+       "team": "FCY-MD",
+       "seed": "55.58"
+      },
+      {
+       "lane": 9,
+       "name": "Windham, Maddox",
+       "age": 1,
+       "team": "L7 LOY-NC",
+       "seed": "55.78"
+      },
+      {
+       "lane": 10,
+       "name": "Bancroft, John W",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "56.15"
+      }
+     ],
+     "start": "10:42 AM"
+    },
+    {
+     "heat": 14,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Shanahan, Trentyn",
+       "age": 1,
+       "team": "J7 LOY-NC",
+       "seed": "55.15"
+      },
+      {
+       "lane": 2,
+       "name": "Leck, Jasper M",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "54.98"
+      },
+      {
+       "lane": 3,
+       "name": "Moore, Emery B",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "54.74"
+      },
+      {
+       "lane": 4,
+       "name": "DeWald, Caleb",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "54.56"
+      },
+      {
+       "lane": 5,
+       "name": "Wu, Allen H",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "54.50"
+      },
+      {
+       "lane": 6,
+       "name": "Lawrence, Jack O",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "54.53"
+      },
+      {
+       "lane": 7,
+       "name": "McDowell, Elijah E",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "54.59"
+      },
+      {
+       "lane": 8,
+       "name": "Morgan, Joel M",
+       "age": 16,
+       "team": "RMY-NC",
+       "seed": "54.77"
+      },
+      {
+       "lane": 9,
+       "name": "Smith, Brady",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "55.13"
+      },
+      {
+       "lane": 10,
+       "name": "Altman, Zane J",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "55.28"
+      }
+     ],
+     "start": "10:43 AM"
+    },
+    {
+     "heat": 15,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Syms, Jake",
+       "age": 18,
+       "team": "CA-Y-VA",
+       "seed": "53.26"
+      },
+      {
+       "lane": 2,
+       "name": "Masneri, Ryan M",
+       "age": 18,
+       "team": "GCY-NC",
+       "seed": "52.74"
+      },
+      {
+       "lane": 3,
+       "name": "Krasnoff, Jude P",
+       "age": 17,
+       "team": "YCM-MD",
+       "seed": "52.28"
+      },
+      {
+       "lane": 4,
+       "name": "Shirey, Jackson",
+       "age": 17,
+       "team": "YY-MA",
+       "seed": "52.04"
+      },
+      {
+       "lane": 5,
+       "name": "Ezzell, Conner P",
+       "age": 19,
+       "team": "RMY-NC",
+       "seed": "51.12"
+      },
+      {
+       "lane": 6,
+       "name": "Weaver, Ty",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "51.45"
+      },
+      {
+       "lane": 7,
+       "name": "Galloway, Ryan J",
+       "age": 15,
+       "team": "TYDE-NC",
+       "seed": "52.19"
+      },
+      {
+       "lane": 8,
+       "name": "May, JR",
+       "age": 19,
+       "team": "FCY-MD",
+       "seed": "52.62"
+      },
+      {
+       "lane": 9,
+       "name": "Rockwell, Tommy D",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "52.97"
+      },
+      {
+       "lane": 10,
+       "name": "Kim, PK K",
+       "age": 16,
+       "team": "CC-MA",
+       "seed": "54.48"
+      }
+     ],
+     "start": "10:45 AM"
+    },
+    {
+     "heat": 16,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Harris, Noah A",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "53.25"
+      },
+      {
+       "lane": 2,
+       "name": "Kelly, Logan",
+       "age": 17,
+       "team": "YSST-NC",
+       "seed": "52.74"
+      },
+      {
+       "lane": 3,
+       "name": "Schultheis, Matthew",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "52.26"
+      },
+      {
+       "lane": 4,
+       "name": "Worthan, Liam S",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "51.90"
+      },
+      {
+       "lane": 5,
+       "name": "Mitcham, Avery J",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "51.01"
+      },
+      {
+       "lane": 6,
+       "name": "Romero, Alexander",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "51.22"
+      },
+      {
+       "lane": 7,
+       "name": "Austria, Elijah S",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "52.17"
+      },
+      {
+       "lane": 8,
+       "name": "Lancaster, Will W",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "52.60"
+      },
+      {
+       "lane": 9,
+       "name": "Rowan, Teo E",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "52.91"
+      },
+      {
+       "lane": 10,
+       "name": "Mogan, Michael L",
+       "age": 15,
+       "team": "TCY-MD",
+       "seed": "54.18"
+      }
+     ],
+     "start": "10:46 AM"
+    },
+    {
+     "heat": 17,
+     "of": 17,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Gaines, Bryson B",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "53.20"
+      },
+      {
+       "lane": 2,
+       "name": "Smith, Joseph V",
+       "age": 16,
+       "team": "YBAC-NC",
+       "seed": "52.68"
+      },
+      {
+       "lane": 3,
+       "name": "Doss, Daniel M",
+       "age": 17,
+       "team": "YBAC-NC",
+       "seed": "52.22"
+      },
+      {
+       "lane": 4,
+       "name": "Gaillard, Parker J",
+       "age": 18,
+       "team": "TYDE-NC",
+       "seed": "51.47"
+      },
+      {
+       "lane": 5,
+       "name": "Hirata, Zach S",
+       "age": 18,
+       "team": "TYDE-NC",
+       "seed": "50.20"
+      },
+      {
+       "lane": 6,
+       "name": "Frank, Micah D",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "51.20"
+      },
+      {
+       "lane": 7,
+       "name": "Biscotte, Carter N",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "52.14"
+      },
+      {
+       "lane": 8,
+       "name": "Morris, Quinn F",
+       "age": 16,
+       "team": "LOY-NC",
+       "seed": "52.53"
+      },
+      {
+       "lane": 9,
+       "name": "Mizuba, Max D",
+       "age": 17,
+       "team": "VABR-VA",
+       "seed": "52.84"
+      },
+      {
+       "lane": 10,
+       "name": "Hutton, Henry T",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "53.37"
+      }
+     ],
+     "start": "10:48 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 218,
+   "name": "Boys 12 & Under 100 Yard Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wetmore, Mason R",
+       "age": 11,
+       "team": "RAYS-SC",
+       "seed": "1:19.53L"
+      },
+      {
+       "lane": 2,
+       "name": "Leaver, Caleb J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "1:15.97"
+      },
+      {
+       "lane": 3,
+       "name": "Zucca, Noah",
+       "age": 12,
+       "team": "CC-MA",
+       "seed": "1:09.80"
+      },
+      {
+       "lane": 4,
+       "name": "Kasa, Kaveen N",
+       "age": 11,
+       "team": "GCY-NC",
+       "seed": "1:08.52"
+      },
+      {
+       "lane": 5,
+       "name": "Barnett, Norbu T",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "1:03.64"
+      },
+      {
+       "lane": 6,
+       "name": "Grish, Aidan D",
+       "age": 11,
+       "team": "VABR-VA",
+       "seed": "1:06.05"
+      },
+      {
+       "lane": 7,
+       "name": "Crum, Sampson",
+       "age": 12,
+       "team": "TRY-NC",
+       "seed": "1:08.90"
+      },
+      {
+       "lane": 8,
+       "name": "Wiggins, Kellen",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "1:11.22"
+      },
+      {
+       "lane": 9,
+       "name": "Boyer, Reid",
+       "age": 10,
+       "team": "CC-MA",
+       "seed": "1:18.89"
+      }
+     ],
+     "start": "10:49 AM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Kimple, Leland",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "1:20.49"
+      },
+      {
+       "lane": 2,
+       "name": "Heath, Sawyer M",
+       "age": 10,
+       "team": "GCY-NC",
+       "seed": "1:11.86"
+      },
+      {
+       "lane": 3,
+       "name": "Von Der Lippe, Gab e1",
+       "age": 2,
+       "team": "W GCY-NC",
+       "seed": "1:09.21"
+      },
+      {
+       "lane": 4,
+       "name": "Lowther, Lee L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "1:06.86"
+      },
+      {
+       "lane": 5,
+       "name": "Dirito, Sawyer J",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "1:01.90"
+      },
+      {
+       "lane": 6,
+       "name": "Hunt, Grayson P",
+       "age": 12,
+       "team": "SPY-MD",
+       "seed": "1:05.42"
+      },
+      {
+       "lane": 7,
+       "name": "Marince, Elias J",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "1:08.58"
+      },
+      {
+       "lane": 8,
+       "name": "Winchell, Finn M",
+       "age": 10,
+       "team": "LOY-NC",
+       "seed": "1:10.98"
+      },
+      {
+       "lane": 9,
+       "name": "Bansen, Jack L",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "1:16.74"
+      },
+      {
+       "lane": 10,
+       "name": "Pawlak, Dominick N",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "NT"
+      }
+     ],
+     "start": "10:51 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 220,
+   "name": "Boys 12 & Under 400 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 1,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Domzalski, Davey",
+       "age": 11,
+       "team": "CC-MA",
+       "seed": "6:10.95L"
+      },
+      {
+       "lane": 2,
+       "name": "Stevens, Leo B",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "5:31.70"
+      },
+      {
+       "lane": 3,
+       "name": "Breslin, Patrick",
+       "age": 12,
+       "team": "CC-MA",
+       "seed": "5:29.36"
+      },
+      {
+       "lane": 4,
+       "name": "Reynolds, Jack H",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "5:03.90"
+      },
+      {
+       "lane": 5,
+       "name": "Lee, Charlie J",
+       "age": 12,
+       "team": "TYDE-NC",
+       "seed": "4:50.62"
+      },
+      {
+       "lane": 6,
+       "name": "Barnett, Norbu T",
+       "age": 12,
+       "team": "CA-Y-VA",
+       "seed": "5:00.84"
+      },
+      {
+       "lane": 7,
+       "name": "Feldman, Zeke",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "5:11.12"
+      },
+      {
+       "lane": 8,
+       "name": "Mabus, Andrew F",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "5:31.62"
+      },
+      {
+       "lane": 9,
+       "name": "Keenan, Quinn E",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "5:32.59"
+      }
+     ],
+     "start": "10:53 AM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 222,
+   "name": "Boys 13 & Over 400 Yard IM",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Tungate, Max L",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "4:23.70"
+      },
+      {
+       "lane": 3,
+       "name": "Ritter, Beckett D",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "4:11.01"
+      },
+      {
+       "lane": 5,
+       "name": "Suggs DeSorbo, Jac k1",
+       "age": 7,
+       "team": "J CA-Y-VA",
+       "seed": "4:03.25"
+      },
+      {
+       "lane": 6,
+       "name": "Kelty, Max C",
+       "age": 18,
+       "team": "YSST-NC",
+       "seed": "4:03.72"
+      },
+      {
+       "lane": 7,
+       "name": "Rowan, Teo E",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "4:09.59"
+      },
+      {
+       "lane": 8,
+       "name": "Diehl, Sean M",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "4:18.06"
+      },
+      {
+       "lane": 9,
+       "name": "Hamon, Gabe W",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "4:22.27"
+      },
+      {
+       "lane": 10,
+       "name": "Wu, David H",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "4:25.14"
+      }
+     ],
+     "start": "10:59 AM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Carruthers, Holden",
+       "age": 1,
+       "team": "A4 TYDE-NC",
+       "seed": "4:24.67"
+      },
+      {
+       "lane": 2,
+       "name": "Simmons, Roman S",
+       "age": 16,
+       "team": "GCY-NC",
+       "seed": "4:22.22"
+      },
+      {
+       "lane": 3,
+       "name": "Lin, Kingston",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "4:16.97"
+      },
+      {
+       "lane": 4,
+       "name": "White, Ethan A",
+       "age": 18,
+       "team": "CC-MA",
+       "seed": "4:07.82"
+      },
+      {
+       "lane": 5,
+       "name": "Davidson, Chase S",
+       "age": 17,
+       "team": "CA-Y-VA",
+       "seed": "4:03.69"
+      },
+      {
+       "lane": 7,
+       "name": "Reiger, Gray P",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "4:10.52"
+      },
+      {
+       "lane": 8,
+       "name": "Kerrigan, Tyler W",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "4:18.76"
+      },
+      {
+       "lane": 9,
+       "name": "Durgee, Jackson L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "4:22.41"
+      },
+      {
+       "lane": 10,
+       "name": "Morgan, Cole",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "4:25.26"
+      }
+     ],
+     "start": "11:04 AM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Prelims",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Medlin, Ashton H",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "4:29.14"
+      },
+      {
+       "lane": 2,
+       "name": "Linehan, Foster L",
+       "age": 17,
+       "team": "SPY-MD",
+       "seed": "4:27.92"
+      },
+      {
+       "lane": 3,
+       "name": "Leonardo, Grayden",
+       "age": 1,
+       "team": "C7 RAYS-SC",
+       "seed": "4:27.78"
+      },
+      {
+       "lane": 4,
+       "name": "Pendergraph, Josia h1",
+       "age": 7,
+       "team": "J YSSC-SC",
+       "seed": "4:26.50"
+      },
+      {
+       "lane": 5,
+       "name": "Hernik-Bar, Gal",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "4:25.32"
+      },
+      {
+       "lane": 6,
+       "name": "Dinev, Veli A",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "4:25.44"
+      },
+      {
+       "lane": 7,
+       "name": "Leck, Jasper M",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "4:26.51"
+      },
+      {
+       "lane": 8,
+       "name": "Sammons, Camp S",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "4:27.87"
+      },
+      {
+       "lane": 9,
+       "name": "Nasiatka, Logan A",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "4:28.61"
+      },
+      {
+       "lane": 10,
+       "name": "Litton, William",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "4:30.20"
+      }
+     ],
+     "start": "11:08 AM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 2,
+       "name": "Solari-Spradlin, Tao",
+       "age": 1,
+       "team": "g5h L CA-Y-VA",
+       "seed": "4:56.56"
+      },
+      {
+       "lane": 3,
+       "name": "Jennings, Shep L",
+       "age": 13,
+       "team": "PSDY-CT",
+       "seed": "4:36.54"
+      },
+      {
+       "lane": 4,
+       "name": "Dreyer, Brody D",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "4:36.05"
+      },
+      {
+       "lane": 5,
+       "name": "Boyer, Brett",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "4:33.61"
+      },
+      {
+       "lane": 6,
+       "name": "Bell, Tanner N",
+       "age": 15,
+       "team": "RAYS-SC",
+       "seed": "4:35.33"
+      },
+      {
+       "lane": 7,
+       "name": "Strait, River",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "4:36.40"
+      },
+      {
+       "lane": 8,
+       "name": "Kolacki, Austyn Q",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "4:38.21"
+      },
+      {
+       "lane": 9,
+       "name": "Cassella, Jaxson L",
+       "age": 13,
+       "team": "YSSC-SC",
+       "seed": "NT"
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": [
+  "Record: 1:37.77 2019 Piedmont YMCA",
+  "W Brown, B Sawyer, T Heilman, T Kidd",
+  "1:29.29 YNAT Y SC Nationals",
+  "LaneTeam Relay Seed Time",
+  "Record: 1:22.13 2021 York YMCA",
+  "D Gordon, J Wade, C Hidalgo, T Smolinski",
+  "1:29.29 YNAT Y SC Nationals",
+  "LaneTeam Relay Seed Time",
+  "Record: 1:44.28 2019 Thomas Heilman",
+  "1:45.19 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "Record: 1:38.35 2021 Daniel Gordon",
+  "Record 13-14: 1:40.65 2021 Will Browne",
+  "1:45.19 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "9 Ferrario, Cristiano A15 TYDE-NC 2:04.18",
+  "2 Harriman, Braxton K16 RAYS-SC 1:59.63",
+  "1 Childers, Cameron S18 YSSC-SC 1:49.21",
+  "9 Orfanoudakis, Dam i1e5n MYY-MA 1:46.98",
+  "Record: 1:05.51 2019 Will Browne",
+  "1:00.69 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "3 Bronneck, Andrew J11 YOTA-NC 1:32.79",
+  "Record: 53.04 2023 John Reese Taylor",
+  "Record 13-14: 58.79 2019 Erik Petruzzi",
+  "1:00.69 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "4 Windham, Beckett J15 LOY-NC 1:08.76",
+  "10 Childers, Cameron S18 YSSC-SC 1:07.23",
+  "8 Harriman, Braxton K16 RAYS-SC 1:05.91",
+  "6 Hinckley, Marshall B16 TRY-NC 58.72 YNAT",
+  "Record: 26.34 2025 Michael White",
+  "LaneName Age Team Seed Time",
+  "7 Bronneck, Andrew J11 YOTA-NC 34.14",
+  "Record: 47.35 2025 Jimmy Beeson",
+  "Record 13-14: 50.73 2021 Will Browne",
+  "52.79 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "7 Ferrario, Cristiano A15 TYDE-NC 1:07.14L",
+  "2 Windham, Beckett J15 LOY-NC 1:11.00",
+  "Record: 56.19 2025 Max Leuchtmann",
+  "52.79 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "Record: 4:14.68 2019 Thomas Heilman",
+  "4:15.59 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "Record: 3:52.91 2022 Thomas Heilman",
+  "Record 13-14: 4:03.54 2015 Ross Dant",
+  "4:15.59 YNAT Y SC Nationals",
+  "LaneName Age Team Seed Time",
+  "2 Childers, Cameron S18 YSSC-SC 4:21.78",
+  "4 Hinckley, Marshall B16 TRY-NC 4:07.27 YNAT",
+  "6 Orfanoudakis, Dam i1e5n MYY-MA 4:06.65 YNAT"
+ ],
+ "printed": "2026-12-09T13:00",
+ "uploaded": "2026-12-11T01:23:45+00:00",
+ "label": "Friday Prelims - Boys Pool",
+ "file": "friday-boys-am.pdf"
+}

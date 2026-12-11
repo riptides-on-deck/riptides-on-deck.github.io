@@ -1,0 +1,1344 @@
+{
+ "host": "YMCA of the Triangle Area",
+ "meet": "33rd Annual YOTA-Arena Capital Classic Meet",
+ "start": "12/10/2026",
+ "end": "12/13/2026",
+ "session": "Thursday PM",
+ "events": [
+  {
+   "event": 101,
+   "name": "Girls 13 & Over 200 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 3,
+       "team": "YSST-NC",
+       "relay": "B",
+       "seed": "2:01.59"
+      },
+      {
+       "lane": 4,
+       "team": "WNCY-NC",
+       "relay": "A",
+       "seed": "2:00.83"
+      },
+      {
+       "lane": 5,
+       "team": "LOY-NC",
+       "relay": "B",
+       "seed": "2:00.94"
+      },
+      {
+       "lane": 6,
+       "team": "OSHY-WI",
+       "relay": "B",
+       "seed": "2:04.62"
+      }
+     ],
+     "start": "05:30 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YOTA-NC",
+       "relay": "C",
+       "seed": "1:58.11"
+      },
+      {
+       "lane": 2,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "1:56.37"
+      },
+      {
+       "lane": 3,
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "1:55.66"
+      },
+      {
+       "lane": 4,
+       "team": "GCY-NC",
+       "relay": "C",
+       "seed": "1:54.57"
+      },
+      {
+       "lane": 5,
+       "team": "LOY-NC",
+       "relay": "A",
+       "seed": "1:54.69"
+      },
+      {
+       "lane": 6,
+       "team": "YCM-MD",
+       "relay": "A",
+       "seed": "1:56.08"
+      },
+      {
+       "lane": 7,
+       "team": "VABR-VA",
+       "relay": "B",
+       "seed": "1:56.47"
+      },
+      {
+       "lane": 8,
+       "team": "YSSC-SC",
+       "relay": "C",
+       "seed": "1:59.00"
+      }
+     ],
+     "start": "05:33 PM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "OSHY-WI",
+       "relay": "A",
+       "seed": "1:53.88"
+      },
+      {
+       "lane": 2,
+       "team": "YSST-NC",
+       "relay": "A",
+       "seed": "1:53.06"
+      },
+      {
+       "lane": 3,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "1:52.29"
+      },
+      {
+       "lane": 4,
+       "team": "SPY-MD",
+       "relay": "A",
+       "seed": "1:51.99"
+      },
+      {
+       "lane": 5,
+       "team": "CA-Y-VA",
+       "relay": "B",
+       "seed": "1:52.09"
+      },
+      {
+       "lane": 6,
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "1:52.37"
+      },
+      {
+       "lane": 7,
+       "team": "RAYS-SC",
+       "relay": "C",
+       "seed": "1:53.31"
+      },
+      {
+       "lane": 8,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "1:54.36"
+      }
+     ],
+     "start": "05:36 PM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "1:51.54"
+      },
+      {
+       "lane": 2,
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "1:51.31"
+      },
+      {
+       "lane": 3,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "1:49.68"
+      },
+      {
+       "lane": 4,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "1:47.77"
+      },
+      {
+       "lane": 5,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "1:49.14"
+      },
+      {
+       "lane": 6,
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "1:50.30"
+      },
+      {
+       "lane": 7,
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "1:51.36"
+      },
+      {
+       "lane": 8,
+       "team": "YY-MA",
+       "relay": "B",
+       "seed": "1:51.97"
+      }
+     ],
+     "start": "05:38 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 102,
+   "name": "Boys 13 & Over 200 Yard Medley Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 2,
+       "team": "LOY-NC",
+       "relay": "B",
+       "seed": "1:55.92"
+      },
+      {
+       "lane": 3,
+       "team": "RAYS-SC",
+       "relay": "C",
+       "seed": "1:50.30"
+      },
+      {
+       "lane": 4,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "1:49.00"
+      },
+      {
+       "lane": 5,
+       "team": "YCM-MD",
+       "relay": "B",
+       "seed": "1:50.30"
+      },
+      {
+       "lane": 6,
+       "team": "YOTA-NC",
+       "relay": "C",
+       "seed": "1:53.19"
+      }
+     ],
+     "start": "05:40 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "1:47.58"
+      },
+      {
+       "lane": 2,
+       "team": "GCY-NC",
+       "relay": "C",
+       "seed": "1:46.33"
+      },
+      {
+       "lane": 3,
+       "team": "YY-MA",
+       "relay": "B",
+       "seed": "1:44.11"
+      },
+      {
+       "lane": 4,
+       "team": "VABR-VA",
+       "relay": "B",
+       "seed": "1:43.93"
+      },
+      {
+       "lane": 5,
+       "team": "FAY-SC",
+       "relay": "A",
+       "seed": "1:44.01"
+      },
+      {
+       "lane": 6,
+       "team": "YSSC-SC",
+       "relay": "C",
+       "seed": "1:44.86"
+      },
+      {
+       "lane": 7,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "1:47.06"
+      },
+      {
+       "lane": 8,
+       "team": "SPY-MD",
+       "relay": "A",
+       "seed": "1:47.89"
+      }
+     ],
+     "start": "05:43 PM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "LOY-NC",
+       "relay": "A",
+       "seed": "1:43.91"
+      },
+      {
+       "lane": 2,
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "1:41.92"
+      },
+      {
+       "lane": 3,
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "1:41.42"
+      },
+      {
+       "lane": 4,
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "1:39.86"
+      },
+      {
+       "lane": 5,
+       "team": "Tidal Force-MD",
+       "relay": "A",
+       "seed": "1:40.07"
+      },
+      {
+       "lane": 6,
+       "team": "YSST-NC",
+       "relay": "A",
+       "seed": "1:41.60"
+      },
+      {
+       "lane": 7,
+       "team": "CC-MA",
+       "relay": "B",
+       "seed": "1:42.92"
+      }
+     ],
+     "start": "05:45 PM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "team": "CA-Y-VA",
+       "relay": "B",
+       "seed": "1:38.62"
+      },
+      {
+       "lane": 2,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "1:37.36"
+      },
+      {
+       "lane": 3,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "1:36.34"
+      },
+      {
+       "lane": 4,
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "1:35.00"
+      },
+      {
+       "lane": 5,
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "1:35.97"
+      },
+      {
+       "lane": 6,
+       "team": "VABR-VA",
+       "relay": "A",
+       "seed": "1:37.34"
+      },
+      {
+       "lane": 7,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "1:38.48"
+      },
+      {
+       "lane": 8,
+       "team": "YCM-MD",
+       "relay": "A",
+       "seed": "1:38.63"
+      }
+     ],
+     "start": "05:47 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 103,
+   "name": "Girls 13 & Over 1000 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Detwiler, Alyssa",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "10:38.16"
+      },
+      {
+       "lane": 2,
+       "name": "Shives, Chloe L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "10:36.41"
+      },
+      {
+       "lane": 3,
+       "name": "Burkhart, Audrey M",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "10:30.73"
+      },
+      {
+       "lane": 4,
+       "name": "Greene, Mary L",
+       "age": 16,
+       "team": "FAY-SC",
+       "seed": "10:17.52"
+      },
+      {
+       "lane": 5,
+       "name": "Yonke, Etta G",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "10:25.02"
+      },
+      {
+       "lane": 6,
+       "name": "Goforth, Molly R",
+       "age": 16,
+       "team": "WNCY-NC",
+       "seed": "10:34.30"
+      },
+      {
+       "lane": 7,
+       "name": "McNutt, Payton A",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "10:37.07"
+      },
+      {
+       "lane": 8,
+       "name": "Shives, Claire L",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "10:41.62"
+      }
+     ],
+     "start": "05:49 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Donahue, Catherine E",
+       "age": 15,
+       "team": "WNCY-NC",
+       "seed": "10:57.87"
+      },
+      {
+       "lane": 2,
+       "name": "Kluttz, Leila A",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "10:53.29"
+      },
+      {
+       "lane": 3,
+       "name": "Moore, Alana L",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "10:52.67"
+      },
+      {
+       "lane": 4,
+       "name": "Cavill, Emalee N",
+       "age": 17,
+       "team": "OSHY-WI",
+       "seed": "10:42.17"
+      },
+      {
+       "lane": 5,
+       "name": "Sturek, Lily S",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "10:43.84"
+      },
+      {
+       "lane": 6,
+       "name": "Schliepp, Anna G",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "10:53.09"
+      },
+      {
+       "lane": 7,
+       "name": "Peterson, Iris J",
+       "age": 17,
+       "team": "WNCY-NC",
+       "seed": "10:55.06"
+      },
+      {
+       "lane": 8,
+       "name": "Walker, Zoey A",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "11:01.63"
+      }
+     ],
+     "start": "06:01 PM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Olson, Keenan A",
+       "age": 15,
+       "team": "YOTA-NC",
+       "seed": "11:32.48"
+      },
+      {
+       "lane": 2,
+       "name": "Garrett, Kira J",
+       "age": 15,
+       "team": "YSSC-SC",
+       "seed": "11:16.18"
+      },
+      {
+       "lane": 3,
+       "name": "Ross, Sadie B",
+       "age": 15,
+       "team": "GCY-NC",
+       "seed": "11:07.31"
+      },
+      {
+       "lane": 4,
+       "name": "Hayes, Ellery M",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "11:02.93"
+      },
+      {
+       "lane": 5,
+       "name": "Perkins, Devon E",
+       "age": 15,
+       "team": "VABR-VA",
+       "seed": "11:04.91"
+      },
+      {
+       "lane": 6,
+       "name": "Wells, Emily M",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "11:12.54"
+      },
+      {
+       "lane": 7,
+       "name": "Maley, Samantha C",
+       "age": 17,
+       "team": "GCY-NC",
+       "seed": "11:17.79"
+      }
+     ],
+     "start": "06:12 PM",
+     "start_between": [
+      "06:01 PM",
+      "06:24 PM"
+     ]
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Nahass, Sadie K",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "10:04.06L"
+      },
+      {
+       "lane": 4,
+       "name": "Muttillo, Anna M",
+       "age": 17,
+       "team": "YOTA-NC",
+       "seed": "11:47.89"
+      },
+      {
+       "lane": 5,
+       "name": "Hightower, Maci C",
+       "age": 13,
+       "team": "RAYS-SC",
+       "seed": "10:03.17L"
+      }
+     ],
+     "start": "06:24 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 104,
+   "name": "Boys 13 & Over 1000 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Pendergraph, Josiah J",
+       "age": 17,
+       "team": "YSSC-SC",
+       "seed": "9:47.61"
+      },
+      {
+       "lane": 2,
+       "name": "Kelty, Max C",
+       "age": 18,
+       "team": "YSST-NC",
+       "seed": "9:41.13"
+      },
+      {
+       "lane": 3,
+       "name": "Morgan, Joel M",
+       "age": 16,
+       "team": "RMY-NC",
+       "seed": "9:36.52"
+      },
+      {
+       "lane": 4,
+       "name": "Orfanoudakis, Damien M",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "9:23.70"
+      },
+      {
+       "lane": 5,
+       "name": "Tungate, Max L",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "9:35.20"
+      },
+      {
+       "lane": 6,
+       "name": "White, Ethan A",
+       "age": 18,
+       "team": "CC-MA",
+       "seed": "9:38.00"
+      },
+      {
+       "lane": 7,
+       "name": "Reiger, Gray P",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "9:42.04"
+      },
+      {
+       "lane": 8,
+       "name": "Haff, Thompson J",
+       "age": 16,
+       "team": "YSSC-SC",
+       "seed": "9:49.18"
+      }
+     ],
+     "start": "06:37 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Wright, Tristan B",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "10:09.87"
+      },
+      {
+       "lane": 2,
+       "name": "Diehl, Sean M",
+       "age": 15,
+       "team": "YY-MA",
+       "seed": "10:08.69"
+      },
+      {
+       "lane": 3,
+       "name": "Shives, Connor B",
+       "age": 18,
+       "team": "YY-MA",
+       "seed": "10:04.79"
+      },
+      {
+       "lane": 4,
+       "name": "Rockwell, Tommy D",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "9:53.45"
+      },
+      {
+       "lane": 5,
+       "name": "Lin, Kingston",
+       "age": 13,
+       "team": "YY-MA",
+       "seed": "10:03.49"
+      },
+      {
+       "lane": 6,
+       "name": "Leonardo, Grayden C",
+       "age": 17,
+       "team": "RAYS-SC",
+       "seed": "10:06.10"
+      },
+      {
+       "lane": 7,
+       "name": "Boyer, Brett",
+       "age": 14,
+       "team": "CC-MA",
+       "seed": "10:09.11"
+      },
+      {
+       "lane": 8,
+       "name": "Mejias, Keegan S",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "10:11.17"
+      }
+     ],
+     "start": "06:47 PM"
+    },
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Hernik-Bar, Gal",
+       "age": 16,
+       "team": "YOTA-NC",
+       "seed": "10:35.23"
+      },
+      {
+       "lane": 2,
+       "name": "Cross, Jude A",
+       "age": 18,
+       "team": "RAYS-SC",
+       "seed": "10:30.20"
+      },
+      {
+       "lane": 3,
+       "name": "Blackwell, Jack T",
+       "age": 16,
+       "team": "RAYS-SC",
+       "seed": "10:22.15"
+      },
+      {
+       "lane": 4,
+       "name": "Childers, Cameron S",
+       "age": 18,
+       "team": "YSSC-SC",
+       "seed": "10:12.51"
+      },
+      {
+       "lane": 5,
+       "name": "Hamon, Gabe W",
+       "age": 15,
+       "team": "FAY-SC",
+       "seed": "10:15.01"
+      },
+      {
+       "lane": 6,
+       "name": "DeWald, Caleb",
+       "age": 15,
+       "team": "CC-MA",
+       "seed": "10:23.77"
+      },
+      {
+       "lane": 7,
+       "name": "Gallagher, Jedd A",
+       "age": 14,
+       "team": "PSDY-CT",
+       "seed": "10:30.42"
+      },
+      {
+       "lane": 8,
+       "name": "Medlin, Ashton H",
+       "age": 14,
+       "team": "RAYS-SC",
+       "seed": "10:36.31"
+      }
+     ],
+     "start": "06:58 PM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Anderson, Wyatt",
+       "age": 16,
+       "team": "CA-Y-VA",
+       "seed": "9:46.80L"
+      },
+      {
+       "lane": 2,
+       "name": "Wu, David H",
+       "age": 14,
+       "team": "YY-MA",
+       "seed": "9:32.06L"
+      },
+      {
+       "lane": 3,
+       "name": "Solari-Spradlin, Taogh L",
+       "age": 15,
+       "team": "CA-Y-VA",
+       "seed": "10:47.34"
+      },
+      {
+       "lane": 4,
+       "name": "Jaskot, Sutton C",
+       "age": 14,
+       "team": "CA-Y-VA",
+       "seed": "10:39.96"
+      },
+      {
+       "lane": 5,
+       "name": "Ludwig, Blake A",
+       "age": 16,
+       "team": "OSHY-WI",
+       "seed": "10:46.72"
+      },
+      {
+       "lane": 6,
+       "name": "Durgee, Jackson L",
+       "age": 16,
+       "team": "YY-MA",
+       "seed": "9:19.80L"
+      },
+      {
+       "lane": 7,
+       "name": "Chilton, Josiah G",
+       "age": 14,
+       "team": "YSSC-SC",
+       "seed": "9:43.01L"
+      }
+     ],
+     "start": "07:09 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 105,
+   "name": "Girls 12 & Under 500 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 1,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Honaker, Shae E",
+       "age": 11,
+       "team": "VABR-VA",
+       "seed": "6:05.12"
+      },
+      {
+       "lane": 2,
+       "name": "Brefczynski, Gracie R",
+       "age": 12,
+       "team": "OSHY-WI",
+       "seed": "6:00.12"
+      },
+      {
+       "lane": 3,
+       "name": "Clague, Amelia",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "5:59.83"
+      },
+      {
+       "lane": 4,
+       "name": "Molten, Millie A",
+       "age": 12,
+       "team": "GOLD-NC",
+       "seed": "5:47.68"
+      },
+      {
+       "lane": 5,
+       "name": "Pisano, Norah M",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "5:53.16"
+      },
+      {
+       "lane": 6,
+       "name": "Otranto, Kassidy R",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "5:59.86"
+      },
+      {
+       "lane": 7,
+       "name": "Rubin, Ava O",
+       "age": 12,
+       "team": "OSHY-WI",
+       "seed": "6:00.18"
+      },
+      {
+       "lane": 8,
+       "name": "Cope, Ivy R",
+       "age": 11,
+       "team": "LOY-NC",
+       "seed": "6:05.30"
+      }
+     ],
+     "start": "07:20 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 106,
+   "name": "Boys 12 & Under 500 Yard Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 2,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 1,
+       "name": "Heath, Sawyer M",
+       "age": 10,
+       "team": "GCY-NC",
+       "seed": "6:06.34"
+      },
+      {
+       "lane": 2,
+       "name": "Mabus, Andrew F",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "6:00.43"
+      },
+      {
+       "lane": 3,
+       "name": "Marince, Elias J",
+       "age": 12,
+       "team": "YCM-MD",
+       "seed": "5:41.09"
+      },
+      {
+       "lane": 4,
+       "name": "Lee, Charlie J",
+       "age": 12,
+       "team": "TYDE-NC",
+       "seed": "5:25.03"
+      },
+      {
+       "lane": 5,
+       "name": "Dirito, Sawyer J",
+       "age": 12,
+       "team": "YY-MA",
+       "seed": "5:39.19"
+      },
+      {
+       "lane": 6,
+       "name": "Zucca, Noah",
+       "age": 12,
+       "team": "CC-MA",
+       "seed": "5:52.99"
+      },
+      {
+       "lane": 7,
+       "name": "Lo, Qurtis L",
+       "age": 11,
+       "team": "YOTA-NC",
+       "seed": "6:02.18"
+      },
+      {
+       "lane": 8,
+       "name": "Keenan, Quinn E",
+       "age": 12,
+       "team": "YOTA-NC",
+       "seed": "6:06.97"
+      }
+     ],
+     "start": "07:27 PM"
+    },
+    {
+     "heat": 2,
+     "of": 2,
+     "round": "Finals",
+     "entries": [
+      {
+       "lane": 3,
+       "name": "Leaver, Caleb J",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "5:26.22L"
+      },
+      {
+       "lane": 4,
+       "name": "Feldman, Zeke",
+       "age": 12,
+       "team": "RAYS-SC",
+       "seed": "5:10.36L"
+      },
+      {
+       "lane": 5,
+       "name": "Domzalski, Davey",
+       "age": 11,
+       "team": "CC-MA",
+       "seed": "5:23.21L"
+      },
+      {
+       "lane": 6,
+       "name": "Detwiler, Nic E",
+       "age": 10,
+       "team": "CC-MA",
+       "seed": "5:27.12L"
+      }
+     ],
+     "start": "07:33 PM"
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 107,
+   "name": "Girls 13&O 800 Free Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 1,
+     "of": 4,
+     "round": "Finals",
+     "sex_heat": 1,
+     "entries": [
+      {
+       "lane": 1,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "7:59.25"
+      },
+      {
+       "lane": 2,
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "7:51.43"
+      },
+      {
+       "lane": 3,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "7:44.73"
+      },
+      {
+       "lane": 4,
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "7:36.03"
+      },
+      {
+       "lane": 5,
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "7:37.12"
+      },
+      {
+       "lane": 6,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "7:50.11"
+      },
+      {
+       "lane": 7,
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "7:54.31"
+      },
+      {
+       "lane": 8,
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "8:02.71"
+      }
+     ],
+     "start": "07:40 PM"
+    },
+    {
+     "heat": 2,
+     "of": 4,
+     "round": "Finals",
+     "sex_heat": 2,
+     "entries": [
+      {
+       "lane": 1,
+       "team": "OSHY-WI",
+       "relay": "A",
+       "seed": "8:20.33"
+      },
+      {
+       "lane": 2,
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "8:17.50"
+      },
+      {
+       "lane": 3,
+       "team": "YSSC-SC",
+       "relay": "C",
+       "seed": "8:10.00"
+      },
+      {
+       "lane": 4,
+       "team": "WNCY-NC",
+       "relay": "A",
+       "seed": "8:05.43"
+      },
+      {
+       "lane": 5,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "8:08.68"
+      },
+      {
+       "lane": 6,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "8:12.60"
+      },
+      {
+       "lane": 7,
+       "team": "YSST-NC",
+       "relay": "A",
+       "seed": "8:17.58"
+      }
+     ],
+     "start": "07:49 PM"
+    }
+   ],
+   "alternates": [],
+   "paired": [
+    107,
+    108
+   ]
+  },
+  {
+   "event": 108,
+   "name": "Boys 13&O 800 Free Relay",
+   "relay": true,
+   "heats": [
+    {
+     "heat": 3,
+     "of": 4,
+     "round": "Finals",
+     "sex_heat": 1,
+     "entries": [
+      {
+       "lane": 1,
+       "team": "CC-MA",
+       "relay": "A",
+       "seed": "7:14.36"
+      },
+      {
+       "lane": 2,
+       "team": "RAYS-SC",
+       "relay": "A",
+       "seed": "7:11.44"
+      },
+      {
+       "lane": 3,
+       "team": "YY-MA",
+       "relay": "A",
+       "seed": "7:09.96"
+      },
+      {
+       "lane": 4,
+       "team": "CA-Y-VA",
+       "relay": "A",
+       "seed": "7:00.94"
+      },
+      {
+       "lane": 5,
+       "team": "YSSC-SC",
+       "relay": "A",
+       "seed": "7:03.43"
+      },
+      {
+       "lane": 6,
+       "team": "YSSC-SC",
+       "relay": "B",
+       "seed": "7:11.01"
+      },
+      {
+       "lane": 7,
+       "team": "GCY-NC",
+       "relay": "A",
+       "seed": "7:11.59"
+      },
+      {
+       "lane": 8,
+       "team": "RAYS-SC",
+       "relay": "B",
+       "seed": "7:24.16"
+      }
+     ],
+     "start": "07:57 PM"
+    },
+    {
+     "heat": 4,
+     "of": 4,
+     "round": "Finals",
+     "sex_heat": 2,
+     "entries": [
+      {
+       "lane": 2,
+       "team": "YOTA-NC",
+       "relay": "B",
+       "seed": "7:46.74"
+      },
+      {
+       "lane": 3,
+       "team": "YOTA-NC",
+       "relay": "A",
+       "seed": "7:31.33"
+      },
+      {
+       "lane": 4,
+       "team": "YY-MA",
+       "relay": "B",
+       "seed": "7:27.38"
+      },
+      {
+       "lane": 5,
+       "team": "GCY-NC",
+       "relay": "B",
+       "seed": "7:29.82"
+      },
+      {
+       "lane": 6,
+       "team": "CC-MA",
+       "relay": "B",
+       "seed": "7:41.98"
+      }
+     ],
+     "start": "08:05 PM"
+    }
+   ],
+   "alternates": [],
+   "paired": [
+    107,
+    108
+   ]
+  }
+ ],
+ "_unparsed": [
+  "Record: 1:42.37 2023 Lowe's YMCA",
+  "A Claborn, A Betancourt, S Bush, S Bellissimo",
+  "1:50.99 YNAT Y SC Nationals",
+  "Record: 1:30.22 2021 York YMCA",
+  "N Welker, L Smith, D Gordon, J White",
+  "1:39.39 YNAT Y SC Nationals",
+  "Record: 10:06.49 2022 Zoe Schneider",
+  "Record 13-14: 10:22.21 2024 Broughton Webb",
+  "10:42.19 YNAT Y SC Nationals",
+  "Record: 9:19.27 12/11/2025 Cullen McGraw",
+  "Record 13-14: 9:37.27 2022 Jack McCrae",
+  "9:58.29 YNAT Y SC Nationals",
+  "Record: 5:13.01 2013 Olivia Graham",
+  "5:10.99 YNAT Y SC Nationals",
+  "Record: 4:49.76 2019 Thomas Heilman",
+  "4:46.99 YNAT Y SC Nationals",
+  "G Record: 7:19.46 2013 Sarasota YMCA",
+  "E Berdusco, S Atkins, S Cattermole, G DiMeo",
+  "B Record: 6:42.79 2010 Sarasota YMCA",
+  "R Turner, D Pridemore, N Caldwell, A Katz",
+  "7:48.99 Girls YNAT Y SC Nationals",
+  "7:04.09 Boys YNAT Y SC Nationals"
+ ],
+ "printed": "2026-12-10T12:15",
+ "uploaded": "2026-12-11T01:23:52+00:00",
+ "label": "Thursday PM",
+ "file": "thursday.pdf"
+}
