@@ -1516,14 +1516,228 @@
    "alternates": {},
    "sheet": "Photo: Fri finals (East pool scan)",
    "partial": true
+  },
+  "303": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 2,
+     "lane": 1,
+     "prelim": "2:18.08",
+     "final": "C",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "304": {
+   "of": null,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 2,
+     "lane": 3,
+     "prelim": "2:06.78",
+     "final": "C",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "307": {
+   "of": null,
+   "entries": {
+    "VABR|howes|maddie|17": {
+     "heat": 2,
+     "lane": 4,
+     "prelim": "24.90",
+     "final": "C",
+     "group": null
+    },
+    "VABR|sturgill|kennedy|17": {
+     "heat": 3,
+     "lane": 3,
+     "prelim": "24.76",
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "308": {
+   "of": null,
+   "entries": {
+    "VABR|sturgill|beau|14": {
+     "heat": 1,
+     "lane": 6,
+     "prelim": "23.30",
+     "final": "D",
+     "group": null
+    },
+    "VABR|mizuba|max|17": {
+     "heat": 2,
+     "lane": 2,
+     "prelim": "22.08",
+     "final": "C",
+     "group": null
+    },
+    "VABR|biscotte|carter|17": {
+     "heat": 4,
+     "lane": 7,
+     "prelim": "21.52",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "310": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 3,
+     "prelim": "25.96"
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "311": {
+   "of": null,
+   "entries": {
+    "VABR|sturgill|kennedy|17": {
+     "heat": 2,
+     "lane": 5,
+     "prelim": "2:33.95",
+     "final": "C",
+     "group": null
+    },
+    "VABR|howes|maddie|17": {
+     "heat": 4,
+     "lane": 1,
+     "prelim": "2:26.27",
+     "final": "A",
+     "group": null
+    },
+    "VABR|stephenson|eva|15": {
+     "heat": 4,
+     "lane": 4,
+     "prelim": "2:22.95",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "315": {
+   "of": null,
+   "entries": {
+    "VABR|honaker|shae|11": {
+     "heat": 1,
+     "lane": 1,
+     "prelim": "30.71"
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "316": {
+   "of": null,
+   "entries": {
+    "VABR|grish|aidan|11": {
+     "heat": 1,
+     "lane": 5,
+     "prelim": "28.51"
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "317": {
+   "of": null,
+   "entries": {
+    "VABR|queen|mallory|13": {
+     "heat": 1,
+     "lane": 7,
+     "prelim": "1:01.34",
+     "final": "D",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "318": {
+   "of": null,
+   "entries": {
+    "VABR|queen|oliver|13": {
+     "heat": 1,
+     "lane": 4,
+     "prelim": "56.13",
+     "final": "D",
+     "group": null
+    },
+    "VABR|thompson|aspen|17": {
+     "heat": 2,
+     "lane": 7,
+     "prelim": "53.84",
+     "final": "C",
+     "group": null
+    },
+    "VABR|mizuba|max|17": {
+     "heat": 4,
+     "lane": 1,
+     "prelim": "51.86",
+     "final": "A",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
+  },
+  "321": {
+   "of": null,
+   "entries": {
+    "VABR|perkins|devon|15": {
+     "heat": 3,
+     "lane": 6,
+     "prelim": "5:15.19",
+     "final": "B",
+     "group": null
+    }
+   },
+   "alternates": {},
+   "sheet": "Photo: Sat finals (East pool scan)",
+   "partial": true
   }
  },
- "updated": "2026-12-11T21:15:15+00:00",
+ "updated": "2026-12-12T20:05:39+00:00",
  "sheets": [
   {
    "file": "photo-20261211-161515.json",
    "label": "Photo: Fri finals (East pool scan)",
    "uploaded": "2026-12-11T21:15:15+00:00",
+   "printed": null
+  },
+  {
+   "file": "photo-20261212-150539.json",
+   "label": "Photo: Sat finals (East pool scan)",
+   "uploaded": "2026-12-12T20:05:39+00:00",
    "printed": null
   },
   {
