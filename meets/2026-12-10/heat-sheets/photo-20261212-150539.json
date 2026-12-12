@@ -1,0 +1,372 @@
+{
+ "source": "photo",
+ "session": "Photo \u00b7 Finals",
+ "label": "Photo: Sat finals (East pool scan)",
+ "printed": null,
+ "uploaded": "2026-12-12T20:05:39+00:00",
+ "file": "photo-20261212-150539.json",
+ "events": [
+  {
+   "event": 303,
+   "name": "Girls 13 & Over 200 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Mallory",
+       "age": 13,
+       "lane": 1,
+       "prelim": "2:18.08"
+      }
+     ],
+     "final": "C",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 304,
+   "name": "Boys 13 & Over 200 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Oliver",
+       "age": 13,
+       "lane": 3,
+       "prelim": "2:06.78"
+      }
+     ],
+     "final": "C",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 307,
+   "name": "Girls 13 & Over 50 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Howes, Maddie",
+       "age": 17,
+       "lane": 4,
+       "prelim": "24.90"
+      }
+     ],
+     "final": "C",
+     "group": null
+    },
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Sturgill, Kennedy",
+       "age": 17,
+       "lane": 3,
+       "prelim": "24.76"
+      }
+     ],
+     "final": "B",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 308,
+   "name": "Boys 13 & Over 50 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Sturgill, Beau",
+       "age": 14,
+       "lane": 6,
+       "prelim": "23.30"
+      }
+     ],
+     "final": "D",
+     "group": null
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Mizuba, Max",
+       "age": 17,
+       "lane": 2,
+       "prelim": "22.08"
+      }
+     ],
+     "final": "C",
+     "group": null
+    },
+    {
+     "heat": 4,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Biscotte, Carter",
+       "age": 17,
+       "lane": 7,
+       "prelim": "21.52"
+      }
+     ],
+     "final": "A",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 310,
+   "name": "Boys 12 & Under 50 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Grish, Aidan",
+       "age": 11,
+       "lane": 3,
+       "prelim": "25.96"
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 311,
+   "name": "Girls 13 & Over 200 Breaststroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Sturgill, Kennedy",
+       "age": 17,
+       "lane": 5,
+       "prelim": "2:33.95"
+      }
+     ],
+     "final": "C",
+     "group": null
+    },
+    {
+     "heat": 4,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Howes, Maddie",
+       "age": 17,
+       "lane": 1,
+       "prelim": "2:26.27"
+      },
+      {
+       "team": "VABR",
+       "name": "Stephenson, Eva",
+       "age": 15,
+       "lane": 4,
+       "prelim": "2:22.95"
+      }
+     ],
+     "final": "A",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 315,
+   "name": "Girls 12 & Under 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Honaker, Shae",
+       "age": 11,
+       "lane": 1,
+       "prelim": "30.71"
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 316,
+   "name": "Boys 12 & Under 50 Butterfly",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Grish, Aidan",
+       "age": 11,
+       "lane": 5,
+       "prelim": "28.51"
+      }
+     ]
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 317,
+   "name": "Girls 13 & Over 100 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Mallory",
+       "age": 13,
+       "lane": 7,
+       "prelim": "1:01.34"
+      }
+     ],
+     "final": "D",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 318,
+   "name": "Boys 13 & Over 100 Backstroke",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 1,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Queen, Oliver",
+       "age": 13,
+       "lane": 4,
+       "prelim": "56.13"
+      }
+     ],
+     "final": "D",
+     "group": null
+    },
+    {
+     "heat": 2,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Thompson, Aspen",
+       "age": 17,
+       "lane": 7,
+       "prelim": "53.84"
+      }
+     ],
+     "final": "C",
+     "group": null
+    },
+    {
+     "heat": 4,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Mizuba, Max",
+       "age": 17,
+       "lane": 1,
+       "prelim": "51.86"
+      }
+     ],
+     "final": "A",
+     "group": null
+    }
+   ],
+   "alternates": []
+  },
+  {
+   "event": 321,
+   "name": "Girls 13 & Over 500 Freestyle",
+   "relay": false,
+   "heats": [
+    {
+     "heat": 3,
+     "of": null,
+     "round": "Finals",
+     "entries": [
+      {
+       "team": "VABR",
+       "name": "Perkins, Devon",
+       "age": 15,
+       "lane": 6,
+       "prelim": "5:15.19"
+      }
+     ],
+     "final": "B",
+     "group": null
+    }
+   ],
+   "alternates": []
+  }
+ ],
+ "_unparsed": []
+}
