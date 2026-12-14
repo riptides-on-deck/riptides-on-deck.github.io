@@ -147,6 +147,10 @@ Unofficial — the host's results win. Team-wide recap tab: not built yet (coach
 **Session results (2026-12-10):** every results PDF is kept in `meets/<slug>/results/` (older meets: the single
 `source/results.pdf`) and merged by HY-TEK print stamp — a newer PDF replaces only the event+round sections it
 prints, so one session's results never wipe another's. Byte-identical re-sends are ignored.
+**Capital Classic 2026 results are a ONE-OFF (2026-12-14):** the host posted no HY-TEK results; the coach pulled the
+live-results "Smart Heat Sheet" export (`meets/2026-12-10/source/live-results-smart-heat-sheet.pdf`), converted once
+by `scripts/oneoff_capital_classic_results.py` and committed as results.json. Not wired into the pipeline (the coach
+is sure no other meet uses that format); the pipeline leaves results.json alone until a HY-TEK results PDF arrives.
 
 ## Heat sheet photos from the deck (`scripts/photo_heats.py`, added 2026-12-02)
 The coach sends phone photos of heat sheets in THIS chat. A photo has no text layer, so Claude reads it.

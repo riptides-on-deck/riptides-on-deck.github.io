@@ -1,0 +1,3990 @@
+{
+ "swims": [
+  {
+   "event": 103,
+   "event_name": "Girls 13 & Over 1000 Freestyle",
+   "round": "timed",
+   "final": null,
+   "place": 14,
+   "tie": false,
+   "time": "10:58.11",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "11:04.91",
+   "drop": -6.8,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 105,
+   "event_name": "Girls 12 & Under 500 Freestyle",
+   "round": "timed",
+   "final": null,
+   "place": 2,
+   "tie": false,
+   "time": "5:47.97",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "6:05.12",
+   "drop": -17.15,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "5:48.49",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 22,
+   "tie": false,
+   "time": "1:57.84",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "1:57.36",
+   "drop": 0.48,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 42,
+   "tie": false,
+   "time": "2:00.32",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:02.61",
+   "drop": -2.29,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "2:01.39",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 28,
+   "tie": false,
+   "time": "1:58.69",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "2:00.85",
+   "drop": -2.16,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "2:20.17",
+   "drop": null
+  },
+  {
+   "event": 209,
+   "event_name": "Girls 12 & Under 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 11,
+   "tie": false,
+   "time": "1:22.71",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "1:25.25",
+   "drop": -2.54,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": [
+    {
+     "label": "YOTA",
+     "name": "2026 YOTA Capital Classic",
+     "cut": "1:22.99",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 3,
+   "tie": false,
+   "time": "1:05.12",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "1:04.33",
+   "drop": 0.79,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 8,
+   "tie": false,
+   "time": "1:06.09",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "1:05.17",
+   "drop": 0.92,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 12,
+   "tie": false,
+   "time": "1:08.19",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "1:07.84",
+   "drop": 0.35,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 37,
+   "tie": false,
+   "time": "1:11.68",
+   "status": null,
+   "key": "VABR|miller|riley|15",
+   "seed": "1:14.93",
+   "drop": -3.25,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 66,
+   "tie": false,
+   "time": "1:14.13",
+   "status": null,
+   "key": "VABR|supanich|izzy|13",
+   "seed": "1:15.04",
+   "drop": -0.91,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 92,
+   "tie": false,
+   "time": "1:16.61",
+   "status": null,
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "1:14.42",
+   "drop": 2.19,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 6,
+   "tie": false,
+   "time": "57.88",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "58.38",
+   "drop": -0.5,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "58.48",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "58.15",
+   "drop": 0.33,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 21,
+   "tie": false,
+   "time": "1:00.08",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "1:01.45",
+   "drop": -1.37,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "1:00.19",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 27,
+   "tie": false,
+   "time": "1:00.68",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "1:00.66",
+   "drop": 0.02,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 219,
+   "event_name": "Girls 12 & Under 400 IM",
+   "round": "timed",
+   "final": null,
+   "place": 2,
+   "tie": false,
+   "time": "5:24.75",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "5:45.96",
+   "drop": -21.21,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 14,
+   "tie": false,
+   "time": "1:45.29",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "1:46.69",
+   "drop": -1.4,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 26,
+   "tie": false,
+   "time": "1:47.28",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "1:45.78",
+   "drop": 1.5,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 80,
+   "tie": false,
+   "time": "1:53.58",
+   "status": null,
+   "key": "VABR|lawrence|jack|17",
+   "seed": "1:54.11",
+   "drop": -0.53,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 113,
+   "tie": false,
+   "time": "1:56.93",
+   "status": null,
+   "key": "VABR|james|garrison|17",
+   "seed": "2:01.68",
+   "drop": -4.75,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": [
+    {
+     "label": "USRY",
+     "name": "Upper Southeast Regional YMCA (2026 cuts)",
+     "cut": "1:59.39",
+     "provisional": true
+    }
+   ]
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 119,
+   "tie": false,
+   "time": "1:57.32",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:00.85",
+   "drop": -3.53,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 122,
+   "tie": false,
+   "time": "1:58.27",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "2:05.08",
+   "drop": -6.81,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 13,
+   "tie": false,
+   "time": "59.95",
+   "status": null,
+   "key": "VABR|woodford|bryce|18",
+   "seed": "1:01.07",
+   "drop": -1.12,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "1:00.69",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 17,
+   "tie": false,
+   "time": "1:00.49",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "1:00.82",
+   "drop": -0.33,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "1:00.69",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 20,
+   "tie": false,
+   "time": "1:00.81",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "1:01.73",
+   "drop": -0.92,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 58,
+   "tie": false,
+   "time": "1:05.79",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "1:09.89",
+   "drop": -4.1,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "1:08.59",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 36,
+   "tie": false,
+   "time": "1:03.89",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "1:03.05",
+   "drop": 0.84,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 68,
+   "tie": false,
+   "time": "1:06.37",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "1:06.33",
+   "drop": 0.04,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 214,
+   "event_name": "Boys 12 & Under 50 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 2,
+   "tie": false,
+   "time": "31.26",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "33.48",
+   "drop": -2.22,
+   "cuts_met": [
+    "USRY",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "31.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "51.40",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "52.14",
+   "drop": -0.74,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 22,
+   "tie": false,
+   "time": "53.25",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "52.84",
+   "drop": 0.41,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 55,
+   "tie": false,
+   "time": "56.13",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "58.29",
+   "drop": -2.16,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 61,
+   "tie": false,
+   "time": "56.53",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "57.39",
+   "drop": -0.86,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 34,
+   "tie": false,
+   "time": "54.32",
+   "status": null,
+   "key": "VABR|lawrence|jack|17",
+   "seed": "54.53",
+   "drop": -0.21,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "54.39",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 101,
+   "tie": false,
+   "time": "58.65",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "56.30",
+   "drop": 2.35,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 115,
+   "tie": false,
+   "time": "59.73",
+   "status": null,
+   "key": "VABR|james|garrison|17",
+   "seed": "1:01.38",
+   "drop": -1.65,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": [
+    {
+     "label": "USRY",
+     "name": "Upper Southeast Regional YMCA (2026 cuts)",
+     "cut": "1:01.09",
+     "provisional": true
+    }
+   ]
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 119,
+   "tie": false,
+   "time": "59.91",
+   "status": null,
+   "key": "VABR|kidd|thatcher|14",
+   "seed": "59.48",
+   "drop": 0.43,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 122,
+   "tie": false,
+   "time": "1:00.37",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "1:00.97",
+   "drop": -0.6,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": [
+    {
+     "label": "YOTA",
+     "name": "2026 YOTA Capital Classic",
+     "cut": "1:00.69",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "59.21",
+   "drop": null
+  },
+  {
+   "event": 218,
+   "event_name": "Boys 12 & Under 100 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 9,
+   "tie": false,
+   "time": "1:07.61",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "1:06.05",
+   "drop": 1.56,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 20,
+   "tie": false,
+   "time": "1:57.25",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "1:57.36",
+   "drop": -0.11,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 207,
+   "event_name": "Girls 13 & Over 200 Freestyle",
+   "round": "finals",
+   "final": "D",
+   "place": 29,
+   "tie": false,
+   "time": "1:59.89",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:02.61",
+   "drop": -2.72,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "2:01.39",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "finals",
+   "final": "B",
+   "place": 16,
+   "tie": false,
+   "time": "1:46.27",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "1:46.69",
+   "drop": -0.42,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 208,
+   "event_name": "Boys 13 & Over 200 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 18,
+   "tie": false,
+   "time": "1:44.82",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "1:45.78",
+   "drop": -0.96,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "1:45.19",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "finals",
+   "final": "A",
+   "place": 4,
+   "tie": false,
+   "time": "1:04.96",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "1:05.17",
+   "drop": -0.21,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "finals",
+   "final": "A",
+   "place": 5,
+   "tie": false,
+   "time": "1:05.05",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "1:04.33",
+   "drop": 0.72,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 211,
+   "event_name": "Girls 13 & Over 100 Breaststroke",
+   "round": "finals",
+   "final": "B",
+   "place": 11,
+   "tie": false,
+   "time": "1:07.60",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "1:07.84",
+   "drop": -0.24,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "finals",
+   "final": "B",
+   "place": 11,
+   "tie": false,
+   "time": "1:00.01",
+   "status": null,
+   "key": "VABR|woodford|bryce|18",
+   "seed": "1:01.07",
+   "drop": -1.06,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "1:00.69",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 212,
+   "event_name": "Boys 13 & Over 100 Breaststroke",
+   "round": "finals",
+   "final": "C",
+   "place": 21,
+   "tie": false,
+   "time": "1:01.81",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "1:00.82",
+   "drop": 0.99,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 214,
+   "event_name": "Boys 12 & Under 50 Backstroke",
+   "round": "finals",
+   "final": null,
+   "place": 4,
+   "tie": false,
+   "time": "31.40",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "33.48",
+   "drop": -2.08,
+   "cuts_met": [
+    "USRY",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "31.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "A",
+   "place": 6,
+   "tie": false,
+   "time": "57.18",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "58.15",
+   "drop": -0.97,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "A",
+   "place": 7,
+   "tie": false,
+   "time": "58.16",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "58.38",
+   "drop": -0.22,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "C",
+   "place": 17,
+   "tie": false,
+   "time": "59.51",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "1:01.45",
+   "drop": -1.94,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "1:00.19",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 215,
+   "event_name": "Girls 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "D",
+   "place": 29,
+   "tie": false,
+   "time": "1:00.08",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "1:00.66",
+   "drop": -0.58,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "1:00.19",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "A",
+   "place": 4,
+   "tie": false,
+   "time": "50.85",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "52.14",
+   "drop": -1.29,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "C",
+   "place": 24,
+   "tie": false,
+   "time": "54.57",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "52.84",
+   "drop": 1.73,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "D",
+   "place": 28,
+   "tie": false,
+   "time": "55.18",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "57.39",
+   "drop": -2.21,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 216,
+   "event_name": "Boys 13 & Over 100 Butterfly",
+   "round": "finals",
+   "final": "D",
+   "place": 30,
+   "tie": false,
+   "time": "55.78",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "58.29",
+   "drop": -2.51,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 218,
+   "event_name": "Boys 12 & Under 100 Butterfly",
+   "round": "finals",
+   "final": null,
+   "place": 4,
+   "tie": false,
+   "time": "1:04.83",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "1:06.05",
+   "drop": -1.22,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 303,
+   "event_name": "Girls 13 & Over 200 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 23,
+   "tie": false,
+   "time": "2:18.08",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:17.43",
+   "drop": 0.65,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 11,
+   "tie": false,
+   "time": "24.76",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "25.07",
+   "drop": -0.31,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "24.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 17,
+   "tie": false,
+   "time": "24.90",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "24.80",
+   "drop": 0.1,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 33,
+   "tie": false,
+   "time": "25.35",
+   "status": null,
+   "key": "VABR|miller|riley|15",
+   "seed": "25.57",
+   "drop": -0.22,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 48,
+   "tie": false,
+   "time": "25.60",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "25.33",
+   "drop": 0.27,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 81,
+   "tie": true,
+   "time": "26.51",
+   "status": null,
+   "key": "VABR|scales|devyn|15",
+   "seed": "26.63",
+   "drop": -0.12,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 85,
+   "tie": false,
+   "time": "26.53",
+   "status": null,
+   "key": "VABR|supanich|izzy|13",
+   "seed": "27.17",
+   "drop": -0.64,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": [
+    {
+     "label": "YOTA",
+     "name": "2026 YOTA Capital Classic",
+     "cut": "26.69",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 108,
+   "tie": true,
+   "time": "26.98",
+   "status": null,
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "26.75",
+   "drop": 0.23,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|livingston|bea|16",
+   "seed": "24.89",
+   "drop": null
+  },
+  {
+   "event": 309,
+   "event_name": "Girls 12 & Under 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 15,
+   "tie": false,
+   "time": "28.38",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "29.39",
+   "drop": -1.01,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 1,
+   "tie": false,
+   "time": "2:22.95",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "2:21.22",
+   "drop": 1.73,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "2:26.27",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "2:21.29",
+   "drop": 4.98,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 19,
+   "tie": false,
+   "time": "2:33.95",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "2:36.98",
+   "drop": -3.03,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "2:36.29",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 48,
+   "tie": false,
+   "time": "2:41.60",
+   "status": null,
+   "key": "VABR|supanich|izzy|13",
+   "seed": "2:40.31",
+   "drop": 1.29,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 72,
+   "tie": false,
+   "time": "2:46.93",
+   "status": null,
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "2:46.01",
+   "drop": 0.92,
+   "cuts_met": [],
+   "new_cuts": []
+  },
+  {
+   "event": 315,
+   "event_name": "Girls 12 & Under 50 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "30.71",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "30.54",
+   "drop": 0.17,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 317,
+   "event_name": "Girls 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 34,
+   "tie": true,
+   "time": "1:01.34",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "1:00.75",
+   "drop": 0.59,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 317,
+   "event_name": "Girls 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 32,
+   "tie": false,
+   "time": "1:01.23",
+   "status": null,
+   "key": "VABR|miller|riley|15",
+   "seed": "1:01.85",
+   "drop": -0.62,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 317,
+   "event_name": "Girls 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 65,
+   "tie": false,
+   "time": "1:04.74",
+   "status": null,
+   "key": "VABR|scales|devyn|15",
+   "seed": "1:03.48",
+   "drop": 1.26,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 321,
+   "event_name": "Girls 13 & Over 500 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 12,
+   "tie": false,
+   "time": "5:15.19",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "5:16.78",
+   "drop": -1.59,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 304,
+   "event_name": "Boys 13 & Over 200 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 11,
+   "tie": false,
+   "time": "2:00.71",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "2:03.20",
+   "drop": -2.49,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "2:02.59",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 304,
+   "event_name": "Boys 13 & Over 200 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 20,
+   "tie": false,
+   "time": "2:06.78",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:14.08",
+   "drop": -7.3,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 304,
+   "event_name": "Boys 13 & Over 200 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 36,
+   "tie": false,
+   "time": "2:10.30",
+   "status": null,
+   "key": "VABR|lawrence|jack|17",
+   "seed": "2:04.10",
+   "drop": 6.2,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 6,
+   "tie": false,
+   "time": "21.52",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "21.44",
+   "drop": 0.08,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 24,
+   "tie": false,
+   "time": "22.08",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "21.55",
+   "drop": 0.53,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 78,
+   "tie": true,
+   "time": "23.30",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "23.54",
+   "drop": -0.24,
+   "cuts_met": [
+    "USRY",
+    "VA AG",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 34,
+   "tie": false,
+   "time": "22.27",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "22.24",
+   "drop": 0.03,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 65,
+   "tie": true,
+   "time": "23.06",
+   "status": null,
+   "key": "VABR|james|garrison|17",
+   "seed": "23.58",
+   "drop": -0.52,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 72,
+   "tie": true,
+   "time": "23.12",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "23.00",
+   "drop": 0.12,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 85,
+   "tie": false,
+   "time": "23.39",
+   "status": null,
+   "key": "VABR|woodford|bryce|18",
+   "seed": "23.54",
+   "drop": -0.15,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 120,
+   "tie": false,
+   "time": "24.12",
+   "status": null,
+   "key": "VABR|lawrence|jack|17",
+   "seed": "23.20",
+   "drop": 0.92,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 121,
+   "tie": false,
+   "time": "24.13",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "24.45",
+   "drop": -0.32,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 122,
+   "tie": false,
+   "time": "24.15",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "24.00",
+   "drop": 0.15,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 176,
+   "tie": true,
+   "time": "26.08",
+   "status": null,
+   "key": "VABR|kidd|thatcher|14",
+   "seed": "26.32",
+   "drop": -0.24,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 178,
+   "tie": false,
+   "time": "26.14",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "26.27",
+   "drop": -0.13,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|huffman|remington|13",
+   "seed": "27.37",
+   "drop": null
+  },
+  {
+   "event": 310,
+   "event_name": "Boys 12 & Under 50 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 3,
+   "tie": false,
+   "time": "25.96",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "26.00",
+   "drop": -0.04,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 312,
+   "event_name": "Boys 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 32,
+   "tie": false,
+   "time": "2:20.58",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "2:16.26",
+   "drop": 4.32,
+   "cuts_met": [
+    "YOTA",
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 312,
+   "event_name": "Boys 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 54,
+   "tie": false,
+   "time": "2:26.73",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "2:22.27",
+   "drop": 4.46,
+   "cuts_met": [
+    "YOTA",
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 312,
+   "event_name": "Boys 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 57,
+   "tie": false,
+   "time": "2:27.50",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "2:39.65",
+   "drop": -12.15,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "YOTA",
+     "name": "2026 YOTA Capital Classic",
+     "cut": "2:37.59",
+     "provisional": false
+    },
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "2:30.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 312,
+   "event_name": "Boys 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 65,
+   "tie": false,
+   "time": "2:29.46",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "2:24.39",
+   "drop": 5.07,
+   "cuts_met": [
+    "YOTA",
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 312,
+   "event_name": "Boys 13 & Over 200 Breaststroke",
+   "round": "prelims",
+   "final": null,
+   "place": 77,
+   "tie": false,
+   "time": "2:30.64",
+   "status": null,
+   "key": "VABR|huffman|remington|13",
+   "seed": "2:31.95",
+   "drop": -1.31,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "2:30.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 316,
+   "event_name": "Boys 12 & Under 50 Butterfly",
+   "round": "prelims",
+   "final": null,
+   "place": 2,
+   "tie": false,
+   "time": "28.51",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "28.63",
+   "drop": -0.12,
+   "cuts_met": [
+    "USRY",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "51.86",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "50.33",
+   "drop": 1.53,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 22,
+   "tie": false,
+   "time": "53.84",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "53.79",
+   "drop": 0.05,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 39,
+   "tie": false,
+   "time": "56.13",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "57.29",
+   "drop": -1.16,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 95,
+   "tie": false,
+   "time": "59.82",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "1:01.25",
+   "drop": -1.43,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "1:00.39",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 124,
+   "tie": false,
+   "time": "1:04.49",
+   "status": null,
+   "key": "VABR|kidd|thatcher|14",
+   "seed": "1:05.85",
+   "drop": -1.36,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 125,
+   "tie": false,
+   "time": "1:04.91",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "1:03.01",
+   "drop": 1.9,
+   "cuts_met": [],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 130,
+   "tie": false,
+   "time": "1:07.16",
+   "status": null,
+   "key": "VABR|huffman|remington|13",
+   "seed": "1:07.28",
+   "drop": -0.12,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 303,
+   "event_name": "Girls 13 & Over 200 Butterfly",
+   "round": "finals",
+   "final": "C",
+   "place": 21,
+   "tie": false,
+   "time": "2:14.28",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:17.43",
+   "drop": -3.15,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 304,
+   "event_name": "Boys 13 & Over 200 Butterfly",
+   "round": "finals",
+   "final": "C",
+   "place": 23,
+   "tie": false,
+   "time": "2:07.07",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:14.08",
+   "drop": -7.01,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "finals",
+   "final": "B",
+   "place": 15,
+   "tie": false,
+   "time": "24.96",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "25.07",
+   "drop": -0.11,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 307,
+   "event_name": "Girls 13 & Over 50 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 17,
+   "tie": false,
+   "time": "24.46",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "24.80",
+   "drop": -0.34,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "24.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "finals",
+   "final": "A",
+   "place": 5,
+   "tie": false,
+   "time": "20.98",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "21.44",
+   "drop": -0.46,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 18,
+   "tie": false,
+   "time": "21.92",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "21.55",
+   "drop": 0.37,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 308,
+   "event_name": "Boys 13 & Over 50 Freestyle",
+   "round": "finals",
+   "final": "D",
+   "place": 29,
+   "tie": false,
+   "time": "23.24",
+   "status": null,
+   "key": "VABR|sturgill|beau|14",
+   "seed": "23.54",
+   "drop": -0.3,
+   "cuts_met": [
+    "USRY",
+    "VA AG",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 310,
+   "event_name": "Boys 12 & Under 50 Freestyle",
+   "round": "finals",
+   "final": null,
+   "place": 3,
+   "tie": false,
+   "time": "25.76",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "26.00",
+   "drop": -0.24,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "finals",
+   "final": "A",
+   "place": 1,
+   "tie": false,
+   "time": "2:19.51",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "2:21.22",
+   "drop": -1.71,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "finals",
+   "final": "C",
+   "place": 20,
+   "tie": false,
+   "time": "2:32.55",
+   "status": null,
+   "key": "VABR|sturgill|kennedy|17",
+   "seed": "2:36.98",
+   "drop": -4.43,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "2:36.29",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 311,
+   "event_name": "Girls 13 & Over 200 Breaststroke",
+   "round": "finals",
+   "final": "A",
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|howes|maddie|17",
+   "seed": "2:21.29",
+   "drop": null
+  },
+  {
+   "event": 315,
+   "event_name": "Girls 12 & Under 50 Butterfly",
+   "round": "finals",
+   "final": null,
+   "place": 6,
+   "tie": false,
+   "time": "30.24",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "30.54",
+   "drop": -0.3,
+   "cuts_met": [
+    "USRY",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "30.29",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 316,
+   "event_name": "Boys 12 & Under 50 Butterfly",
+   "round": "finals",
+   "final": null,
+   "place": 3,
+   "tie": false,
+   "time": "28.10",
+   "status": null,
+   "key": "VABR|grish|aidan|11",
+   "seed": "28.63",
+   "drop": -0.53,
+   "cuts_met": [
+    "USRY",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 317,
+   "event_name": "Girls 13 & Over 100 Backstroke",
+   "round": "finals",
+   "final": "D",
+   "place": 27,
+   "tie": false,
+   "time": "59.76",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "1:00.75",
+   "drop": -0.99,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "finals",
+   "final": "A",
+   "place": 7,
+   "tie": false,
+   "time": "51.24",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "50.33",
+   "drop": 0.91,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "finals",
+   "final": "C",
+   "place": 23,
+   "tie": false,
+   "time": "54.28",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "53.79",
+   "drop": 0.49,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 318,
+   "event_name": "Boys 13 & Over 100 Backstroke",
+   "round": "finals",
+   "final": "D",
+   "place": 25,
+   "tie": false,
+   "time": "55.52",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "57.29",
+   "drop": -1.77,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "55.59",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 321,
+   "event_name": "Girls 13 & Over 500 Freestyle",
+   "round": "finals",
+   "final": "B",
+   "place": 16,
+   "tie": false,
+   "time": "5:18.71",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "5:16.78",
+   "drop": 1.93,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 405,
+   "event_name": "Girls 13 & Over 200 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 15,
+   "tie": false,
+   "time": "2:11.05",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:11.43",
+   "drop": -0.38,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 407,
+   "event_name": "Girls 12 & Under 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 8,
+   "tie": false,
+   "time": "1:00.99",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "1:02.15",
+   "drop": -1.16,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 17,
+   "tie": false,
+   "time": "53.93",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "53.73",
+   "drop": 0.2,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 19,
+   "tie": false,
+   "time": "54.07",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "54.26",
+   "drop": -0.19,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 20,
+   "tie": false,
+   "time": "54.08",
+   "status": null,
+   "key": "VABR|howes|maddie|17",
+   "seed": "52.95",
+   "drop": 1.13,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 37,
+   "tie": false,
+   "time": "55.30",
+   "status": null,
+   "key": "VABR|perkins|devon|15",
+   "seed": "54.16",
+   "drop": 1.14,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 69,
+   "tie": false,
+   "time": "56.79",
+   "status": null,
+   "key": "VABR|miller|riley|15",
+   "seed": "56.25",
+   "drop": 0.54,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 108,
+   "tie": false,
+   "time": "58.46",
+   "status": null,
+   "key": "VABR|supanich|izzy|13",
+   "seed": "59.62",
+   "drop": -1.16,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 118,
+   "tie": false,
+   "time": "58.90",
+   "status": null,
+   "key": "VABR|scales|devyn|15",
+   "seed": "58.58",
+   "drop": 0.32,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 153,
+   "tie": false,
+   "time": "1:01.25",
+   "status": null,
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "59.45",
+   "drop": 1.8,
+   "cuts_met": [],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 5,
+   "tie": false,
+   "time": "2:10.16",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "2:08.71",
+   "drop": 1.45,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 34,
+   "tie": false,
+   "time": "2:17.73",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:19.36",
+   "drop": -1.63,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 33,
+   "tie": false,
+   "time": "2:17.50",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "2:18.15",
+   "drop": -0.65,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 61,
+   "tie": false,
+   "time": "2:22.56",
+   "status": null,
+   "key": "VABR|miller|riley|15",
+   "seed": "2:17.71",
+   "drop": 4.85,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 93,
+   "tie": true,
+   "time": "2:25.68",
+   "status": null,
+   "key": "VABR|supanich|izzy|13",
+   "seed": "2:28.06",
+   "drop": -2.38,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|mcmahon|macy|17",
+   "seed": "2:31.73",
+   "drop": null
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": null,
+   "tie": false,
+   "time": null,
+   "status": "NS",
+   "key": "VABR|perkins|devon|15",
+   "seed": "2:17.05",
+   "drop": null
+  },
+  {
+   "event": 415,
+   "event_name": "Girls 12 & Under 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 6,
+   "tie": false,
+   "time": "2:31.67",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "2:33.61",
+   "drop": -1.94,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "1:54.61",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "1:52.00",
+   "drop": 2.61,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 14,
+   "tie": false,
+   "time": "1:57.92",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "1:57.52",
+   "drop": 0.4,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "prelims",
+   "final": null,
+   "place": 38,
+   "tie": false,
+   "time": "2:04.83",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:04.60",
+   "drop": 0.23,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "47.81",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "47.72",
+   "drop": 0.09,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 14,
+   "tie": false,
+   "time": "48.35",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "48.35",
+   "drop": 0.0,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 65,
+   "tie": false,
+   "time": "50.80",
+   "status": null,
+   "key": "VABR|james|garrison|17",
+   "seed": "52.90",
+   "drop": -2.1,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": [
+    {
+     "label": "YOTA",
+     "name": "2026 YOTA Capital Classic",
+     "cut": "51.89",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 74,
+   "tie": false,
+   "time": "51.13",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "51.38",
+   "drop": -0.25,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 91,
+   "tie": false,
+   "time": "51.71",
+   "status": null,
+   "key": "VABR|lawrence|jack|17",
+   "seed": "50.68",
+   "drop": 1.03,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 109,
+   "tie": false,
+   "time": "52.63",
+   "status": null,
+   "key": "VABR|woodford|bryce|18",
+   "seed": "53.92",
+   "drop": -1.29,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 153,
+   "tie": false,
+   "time": "54.43",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "53.77",
+   "drop": 0.66,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 154,
+   "tie": false,
+   "time": "54.46",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "55.51",
+   "drop": -1.05,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": [
+    {
+     "label": "USRY",
+     "name": "Upper Southeast Regional YMCA (2026 cuts)",
+     "cut": "54.49",
+     "provisional": true
+    }
+   ]
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 172,
+   "tie": false,
+   "time": "55.95",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "56.52",
+   "drop": -0.57,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "prelims",
+   "final": null,
+   "place": 183,
+   "tie": false,
+   "time": "57.20",
+   "status": null,
+   "key": "VABR|huffman|remington|13",
+   "seed": "58.50",
+   "drop": -1.3,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 20,
+   "tie": false,
+   "time": "2:02.28",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "1:54.90",
+   "drop": 7.38,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 46,
+   "tie": false,
+   "time": "2:06.90",
+   "status": null,
+   "key": "VABR|sawyer|tucker|17",
+   "seed": "2:06.20",
+   "drop": 0.7,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 82,
+   "tie": false,
+   "time": "2:13.08",
+   "status": null,
+   "key": "VABR|allen|parker|14",
+   "seed": "2:20.47",
+   "drop": -7.39,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 90,
+   "tie": false,
+   "time": "2:13.86",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:15.26",
+   "drop": -1.4,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 100,
+   "tie": false,
+   "time": "2:15.25",
+   "status": null,
+   "key": "VABR|james|garrison|17",
+   "seed": "2:23.91",
+   "drop": -8.66,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": [
+    {
+     "label": "USRY",
+     "name": "Upper Southeast Regional YMCA (2026 cuts)",
+     "cut": "2:15.69",
+     "provisional": true
+    }
+   ]
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 106,
+   "tie": false,
+   "time": "2:16.65",
+   "status": null,
+   "key": "VABR|king|lucas|16",
+   "seed": "2:12.30",
+   "drop": 4.35,
+   "cuts_met": [],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 108,
+   "tie": false,
+   "time": "2:17.08",
+   "status": null,
+   "key": "VABR|huffman|remington|13",
+   "seed": "2:17.34",
+   "drop": -0.26,
+   "cuts_met": [
+    "USRY"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 414,
+   "event_name": "Boys 13 & Over 200 IM",
+   "round": "prelims",
+   "final": null,
+   "place": 119,
+   "tie": false,
+   "time": "2:20.02",
+   "status": null,
+   "key": "VABR|handy|riley|17",
+   "seed": "2:17.15",
+   "drop": 2.87,
+   "cuts_met": [],
+   "new_cuts": []
+  },
+  {
+   "event": 405,
+   "event_name": "Girls 13 & Over 200 Backstroke",
+   "round": "finals",
+   "final": "B",
+   "place": 12,
+   "tie": false,
+   "time": "2:08.45",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:11.43",
+   "drop": -2.98,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "finals",
+   "final": "A",
+   "place": 5,
+   "tie": false,
+   "time": "1:53.56",
+   "status": null,
+   "key": "VABR|mizuba|max|17",
+   "seed": "1:52.00",
+   "drop": 1.56,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "finals",
+   "final": "B",
+   "place": 16,
+   "tie": false,
+   "time": "1:59.97",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "1:57.52",
+   "drop": 2.45,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 406,
+   "event_name": "Boys 13 & Over 200 Backstroke",
+   "round": "finals",
+   "final": "D",
+   "place": 25,
+   "tie": false,
+   "time": "2:01.65",
+   "status": null,
+   "key": "VABR|queen|oliver|13",
+   "seed": "2:04.60",
+   "drop": -2.95,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 407,
+   "event_name": "Girls 12 & Under 100 Freestyle",
+   "round": "finals",
+   "final": null,
+   "place": 7,
+   "tie": false,
+   "time": "1:00.37",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "1:02.15",
+   "drop": -1.78,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "1:00.49",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 17,
+   "tie": false,
+   "time": "52.36",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "53.73",
+   "drop": -1.37,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 409,
+   "event_name": "Girls 13 & Over 100 Freestyle",
+   "round": "finals",
+   "final": "C",
+   "place": 18,
+   "tie": false,
+   "time": "52.82",
+   "status": null,
+   "key": "VABR|livingston|bea|16",
+   "seed": "54.26",
+   "drop": -1.44,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": [
+    {
+     "label": "Y Nats",
+     "name": "2027 YMCA Short Course Nationals",
+     "cut": "53.79",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "finals",
+   "final": "A",
+   "place": 6,
+   "tie": false,
+   "time": "46.70",
+   "status": null,
+   "key": "VABR|biscotte|carter|17",
+   "seed": "47.72",
+   "drop": -1.02,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 410,
+   "event_name": "Boys 13 & Over 100 Freestyle",
+   "round": "finals",
+   "final": "B",
+   "place": 16,
+   "tie": false,
+   "time": "50.80",
+   "status": null,
+   "key": "VABR|thompson|aspen|17",
+   "seed": "48.35",
+   "drop": 2.45,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "finals",
+   "final": "A",
+   "place": 3,
+   "tie": false,
+   "time": "2:07.83",
+   "status": null,
+   "key": "VABR|stephenson|eva|15",
+   "seed": "2:08.71",
+   "drop": -0.88,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VSI Sr",
+    "Y Nats"
+   ],
+   "new_cuts": []
+  },
+  {
+   "event": 413,
+   "event_name": "Girls 13 & Over 200 IM",
+   "round": "finals",
+   "final": "D",
+   "place": 25,
+   "tie": false,
+   "time": "2:14.98",
+   "status": null,
+   "key": "VABR|queen|mallory|13",
+   "seed": "2:19.36",
+   "drop": -4.38,
+   "cuts_met": [
+    "USRY",
+    "YOTA",
+    "VA AG",
+    "VSI Sr"
+   ],
+   "new_cuts": [
+    {
+     "label": "VA AG",
+     "name": "Virginia Swimming Age Group Champs 2025\u20132028",
+     "cut": "2:17.49",
+     "provisional": false
+    },
+    {
+     "label": "VSI Sr",
+     "name": "VSI Senior Champs 2025\u20132028",
+     "cut": "2:15.49",
+     "provisional": false
+    }
+   ]
+  },
+  {
+   "event": 415,
+   "event_name": "Girls 12 & Under 200 IM",
+   "round": "finals",
+   "final": null,
+   "place": 5,
+   "tie": false,
+   "time": "2:28.61",
+   "status": null,
+   "key": "VABR|honaker|shae|11",
+   "seed": "2:33.61",
+   "drop": -5.0,
+   "cuts_met": [
+    "USRY",
+    "YOTA"
+   ],
+   "new_cuts": []
+  }
+ ],
+ "relays": [
+  {
+   "event": 101,
+   "event_name": "Girls 13 & Over 200 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 6,
+   "time": "1:49.04",
+   "status": null,
+   "legs": [
+    {
+     "name": "Mallory Queen",
+     "age": 13
+    },
+    {
+     "name": "Eva Stephenson",
+     "age": 15
+    },
+    {
+     "name": "Kennedy Sturgill",
+     "age": 17
+    },
+    {
+     "name": "Maddie Howes",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 101,
+   "event_name": "Girls 13 & Over 200 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 21,
+   "time": "1:54.52",
+   "status": null,
+   "legs": [
+    {
+     "name": "Riley Miller",
+     "age": 15
+    },
+    {
+     "name": "Macy McMahon",
+     "age": 17
+    },
+    {
+     "name": "Bea Livingston",
+     "age": 16
+    },
+    {
+     "name": "Devon Perkins",
+     "age": 15
+    }
+   ]
+  },
+  {
+   "event": 102,
+   "event_name": "Boys 13 & Over 200 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 4,
+   "time": "1:34.79",
+   "status": null,
+   "legs": [
+    {
+     "name": "Max Mizuba",
+     "age": 17
+    },
+    {
+     "name": "Tucker Sawyer",
+     "age": 17
+    },
+    {
+     "name": "Carter Biscotte",
+     "age": 17
+    },
+    {
+     "name": "Aspen Thompson",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 102,
+   "event_name": "Boys 13 & Over 200 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 17,
+   "time": "1:42.63",
+   "status": null,
+   "legs": [
+    {
+     "name": "Oliver Queen",
+     "age": 13
+    },
+    {
+     "name": "Riley Handy",
+     "age": 17
+    },
+    {
+     "name": "Jack Lawrence",
+     "age": 17
+    },
+    {
+     "name": "Garrison James",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 203,
+   "event_name": "Girls 13 & Over 200 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 14,
+   "time": "1:42.09",
+   "status": null,
+   "legs": [
+    {
+     "name": "Devon Perkins",
+     "age": 15
+    },
+    {
+     "name": "Mallory Queen",
+     "age": 13
+    },
+    {
+     "name": "Izzy Supanich",
+     "age": 13
+    },
+    {
+     "name": "Riley Miller",
+     "age": 15
+    }
+   ]
+  },
+  {
+   "event": 204,
+   "event_name": "Boys 13 & Over 200 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 20,
+   "time": "1:32.21",
+   "status": null,
+   "legs": [
+    {
+     "name": "Jack Lawrence",
+     "age": 17
+    },
+    {
+     "name": "Beau Sturgill",
+     "age": 14
+    },
+    {
+     "name": "Bryce Woodford",
+     "age": 18
+    },
+    {
+     "name": "Garrison James",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 203,
+   "event_name": "Girls 13 & Over 200 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 4,
+   "time": "1:37.91",
+   "status": null,
+   "legs": [
+    {
+     "name": "Eva Stephenson",
+     "age": 15
+    },
+    {
+     "name": "Bea Livingston",
+     "age": 16
+    },
+    {
+     "name": "Kennedy Sturgill",
+     "age": 17
+    },
+    {
+     "name": "Maddie Howes",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 204,
+   "event_name": "Boys 13 & Over 200 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 4,
+   "time": "1:26.33",
+   "status": null,
+   "legs": [
+    {
+     "name": "Max Mizuba",
+     "age": 17
+    },
+    {
+     "name": "Carter Biscotte",
+     "age": 17
+    },
+    {
+     "name": "Aspen Thompson",
+     "age": 17
+    },
+    {
+     "name": "Tucker Sawyer",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 323,
+   "event_name": "Girls 13 & Over 400 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 23,
+   "time": "3:51.09",
+   "status": null,
+   "legs": [
+    {
+     "name": "Kennedy Sturgill",
+     "age": 17
+    },
+    {
+     "name": "Mallory Queen",
+     "age": 13
+    },
+    {
+     "name": "Riley Miller",
+     "age": 15
+    },
+    {
+     "name": "Devyn Scales",
+     "age": 15
+    }
+   ]
+  },
+  {
+   "event": 324,
+   "event_name": "Boys 13 & Over 400 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 24,
+   "time": "3:28.89",
+   "status": null,
+   "legs": [
+    {
+     "name": "Bryce Woodford",
+     "age": 18
+    },
+    {
+     "name": "Tucker Sawyer",
+     "age": 17
+    },
+    {
+     "name": "Beau Sturgill",
+     "age": 14
+    },
+    {
+     "name": "Lucas King",
+     "age": 16
+    }
+   ]
+  },
+  {
+   "event": 323,
+   "event_name": "Girls 13 & Over 400 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 10,
+   "time": "3:40.88",
+   "status": null,
+   "legs": [
+    {
+     "name": "Bea Livingston",
+     "age": 16
+    },
+    {
+     "name": "Eva Stephenson",
+     "age": 15
+    },
+    {
+     "name": "Devon Perkins",
+     "age": 15
+    },
+    {
+     "name": "Izzy Supanich",
+     "age": 13
+    }
+   ]
+  },
+  {
+   "event": 324,
+   "event_name": "Boys 13 & Over 400 Freestyle Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 4,
+   "time": "3:12.69",
+   "status": null,
+   "legs": [
+    {
+     "name": "Aspen Thompson",
+     "age": 17
+    },
+    {
+     "name": "Carter Biscotte",
+     "age": 17
+    },
+    {
+     "name": "Max Mizuba",
+     "age": 17
+    },
+    {
+     "name": "Jack Lawrence",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 417,
+   "event_name": "Girls 13 & Over 400 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 11,
+   "time": "4:05.17",
+   "status": null,
+   "legs": [
+    {
+     "name": "Riley Miller",
+     "age": 15
+    },
+    {
+     "name": "Eva Stephenson",
+     "age": 15
+    },
+    {
+     "name": "Bea Livingston",
+     "age": 16
+    },
+    {
+     "name": "Devon Perkins",
+     "age": 15
+    }
+   ]
+  },
+  {
+   "event": 418,
+   "event_name": "Boys 13 & Over 400 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "A",
+   "place": 6,
+   "time": "3:32.50",
+   "status": null,
+   "legs": [
+    {
+     "name": "Max Mizuba",
+     "age": 17
+    },
+    {
+     "name": "Bryce Woodford",
+     "age": 18
+    },
+    {
+     "name": "Carter Biscotte",
+     "age": 17
+    },
+    {
+     "name": "Aspen Thompson",
+     "age": 17
+    }
+   ]
+  },
+  {
+   "event": 418,
+   "event_name": "Boys 13 & Over 400 Medley Relay",
+   "round": "timed",
+   "final": null,
+   "relay": "B",
+   "place": 17,
+   "time": "3:43.39",
+   "status": null,
+   "legs": [
+    {
+     "name": "Oliver Queen",
+     "age": 13
+    },
+    {
+     "name": "Tucker Sawyer",
+     "age": 17
+    },
+    {
+     "name": "Jack Lawrence",
+     "age": 17
+    },
+    {
+     "name": "Garrison James",
+     "age": 17
+    }
+   ]
+  }
+ ],
+ "unread": 0,
+ "printed": "2026-12-14T10:53",
+ "note": "Unofficial \u2014 from the meet's live results (printed Dec 14); the host's official results win.",
+ "source": "one-time conversion of the Smart Heat Sheet results export (not a HY-TEK PDF)"
+}
